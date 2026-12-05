@@ -26,7 +26,7 @@ faq:
   - q: "Does SEO still matter now that people use AI search?"
     a: "Yes. Google says its AI features, like AI Overviews and AI Mode, are rooted in its core Search ranking and quality systems. Good SEO is still the base."
   - q: "Do I need AEO, GEO or an llms.txt file?"
-    a: "Google says optimizing for AI search is still SEO. It also says you do not need llms.txt files or special markup to appear in Google Search. Clear pages, helpful content and a site Google can crawl matter more. Our SEO and AEO services treat it as one plan."
+    a: "Google says optimizing for AI search is still SEO. It also says you do not need llms.txt files or special markup to appear in Google Search. Clear pages, helpful content and a site Google can crawl matter more. Our [SEO and AEO services](/services/seo-aeo-services) treat it as one plan."
   - q: "How can I check if my brand shows up in AI answers?"
     a: "Ask AI tools the questions your buyers ask and note who gets named. For Google, Search Console has a generative AI performance report and an Insights report. Our free audit covers eight platforms through Google but not AI answers yet."
   - q: "Do reviews and Reddit or Quora posts help brand visibility?"

@@ -1,6 +1,7 @@
 // A blog post: split header (category, title, author, date | cover to the edge) with the diamond band, a single
 // reading column, optional FAQs, then the contact form and the site footer. BlogPosting/Breadcrumb/FAQ schema.
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 
 import { categoryOf, formatDate, getPost, getPosts, postUrl, relatedPosts } from "@/lib/blog";
@@ -35,6 +36,30 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     twitter: { card: "summary_large_image", title: post.metaTitle || post.title, description: post.description, images: [imageOf(post.cover)] },
   };
 }
+
+const MD_LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+const stripMdLinks = (s: string) => s.replace(MD_LINK, "$1");
+const renderFaqAnswer = (s: string): ReactNode[] => {
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const m of s.matchAll(MD_LINK)) {
+    const idx = m.index ?? 0;
+    if (idx > last) parts.push(s.slice(last, idx));
+    const [, label, rawHref] = m;
+    const href = /^(https?:|\/)/i.test(rawHref) ? rawHref : "#";
+    const external = /^https?:\/\//i.test(href) && !href.startsWith(SITE_URL);
+    parts.push(
+      external ? (
+        <a key={idx} href={href} target="_blank" rel="noopener noreferrer">{label}</a>
+      ) : (
+        <a key={idx} href={href.replace(SITE_URL, "") || "/"}>{label}</a>
+      ),
+    );
+    last = idx + m[0].length;
+  }
+  if (last < s.length) parts.push(s.slice(last));
+  return parts;
+};
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
   const post = getPost((await params).slug);
@@ -71,7 +96,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         ],
       },
       ...(post.faq.length
-        ? [{ "@type": "FAQPage", mainEntity: post.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }]
+        ? [{ "@type": "FAQPage", mainEntity: post.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: stripMdLinks(f.a) } })) }]
         : []),
     ],
   });
@@ -123,7 +148,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 {post.faq.map((f) => (
                   <div key={f.q} className="bl-faq-item">
                     <h3>{f.q}</h3>
-                    <p>{f.a}</p>
+                    <p>{renderFaqAnswer(f.a)}</p>
                   </div>
                 ))}
               </section>
