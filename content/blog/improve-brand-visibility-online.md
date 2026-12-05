@@ -33,13 +33,6 @@ faq:
     a: "Real ones can. Google says a Google Business Profile can help local businesses appear in AI responses and other results. Fake reviews and bought mentions do not help. If you join a community, say who you work for."
   - q: "Can anyone guarantee a ranking or an AI mention?"
     a: "No. Google does not accept payment to rank pages higher. Nobody controls Google or AI tools. A good partner reports what can be measured and says so when it cannot be."
-sources:
-  - label: "How Google Search works"
-    url: "https://developers.google.com/search/docs/fundamentals/how-search-works"
-  - label: "Optimizing for generative AI features"
-    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
-  - label: "Ahrefs AI Overview brand correlation study"
-    url: "https://ahrefs.com/blog/ai-overview-brand-correlation/"
 ---
 
 Search your brand name on Google. Then ask an AI tool about it. What comes back may surprise you. This guide shows you how to improve brand visibility online in 2027 with seven moves. Each one has a ten minute check you can run today.
