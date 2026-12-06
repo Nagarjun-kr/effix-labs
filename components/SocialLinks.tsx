@@ -5,7 +5,7 @@ type SocialProfile = { name: string; href: string; icon: ReactNode };
 const profiles: SocialProfile[] = [
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/company/effix-labs/posts/?viewAsMember=true",
+    href: "https://www.linkedin.com/company/effix-labs/",
     icon: <><path fill="#0A66C2" d="M5.4 9.1h3.2v10.3H5.4zM7 4.1a1.85 1.85 0 1 0 0 3.7 1.85 1.85 0 0 0 0-3.7Zm3.5 5h3.1v1.4h.04c.43-.82 1.48-1.68 3.04-1.68 3.25 0 3.85 2.14 3.85 4.92v5.66h-3.23v-5.02c0-1.2-.02-2.73-1.67-2.73-1.68 0-1.94 1.3-1.94 2.65v5.1H10.5V9.1Z" /></>,
   },
   {

@@ -26,7 +26,12 @@ export const ORG = {
     postalCode: "", // TODO: add PIN code
     addressCountry: "IN",
   },
-  sameAs: [] as string[], // TODO: add official profile URLs (LinkedIn, Google Business Profile, etc.)
+  sameAs: [
+    "https://www.linkedin.com/company/effix-labs/",
+    "https://www.facebook.com/profile.php?id=61596665678362",
+    "https://www.instagram.com/effixlabs/",
+    "https://www.youtube.com/channel/UC5LO8LT7fJ-__CEfCIMAIHw",
+  ],
 };
 
 type Json = Record<string, unknown>;
