@@ -4,7 +4,7 @@ import LegacyScripts from "@/components/LegacyScripts";
 import ServiceFaq, { faqPageLd, type FaqItem } from "@/components/ServiceFaq";
 import ServicePricing from "@/components/ServicePricing";
 import { ORG_ID, ldString } from "@/lib/site";
-import { SiteFooter } from "@/app/about/chrome";
+import { SiteFooter, SiteNav } from "@/app/about/chrome";
 import "@/app/about/about.css";
 import "../google-business-profile/page.css";
 import "../google-business-profile/gx.css";
@@ -13,14 +13,14 @@ import "./cw.css";
 import "./cw-flow.css";
 
 export const metadata: Metadata = {
-  "title": "Content Writing Services in India | Effix Labs",
-  "description": "Content writing services for brands across India and Bengaluru: SEO blogs, website copy, service pages and more. Human-written, fact-checked, SEO-ready.",
+  "title": "SEO & AEO Content Writing Services | Effix Labs",
+  "description": "Articles that answer real customer questions, written by experienced writers and fact-checked. Built to rank on Google and earn citations in AI answers.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/content-writing"
   },
   "openGraph": {
-    "title": "Content Writing Services in India | Effix Labs",
-    "description": "Content writing services for brands across India and Bengaluru: SEO blogs, website copy, service pages and more. Human-written, fact-checked, SEO-ready.",
+    "title": "SEO & AEO Content Writing Services | Effix Labs",
+    "description": "Articles that answer real customer questions, written by experienced writers and fact-checked. Built to rank on Google and earn citations in AI answers.",
     "url": "https://effixlabs.in/services/content-writing",
     "type": "website",
     "images": [
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Content Writing Services in India | Effix Labs",
-    "description": "Content writing services for brands across India and Bengaluru: SEO blogs, website copy, service pages and more. Human-written, fact-checked, SEO-ready.",
+    "title": "SEO & AEO Content Writing Services | Effix Labs",
+    "description": "Articles that answer real customer questions, written by experienced writers and fact-checked. Built to rank on Google and earn citations in AI answers.",
     "images": [
       "https://effixlabs.in/images/services/service-04-content-writing.jpg"
     ]
@@ -208,38 +208,7 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON_LD }} />
-      <a href="#main" className="skip-link">Skip to content</a>
-      <header className="site-header">
-        {" "}
-        <div className="header-inner">
-          {" "}
-          <a href="/" className="brand-logo-wrap" aria-label="Effix Labs Home">
-            <svg className="effix-logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M12 2L2 12L12 22L22 12L12 2Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round"></path>
-              <path d="M12 7.5L7.5 12L12 16.5L16.5 12L12 7.5Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round"></path>
-            </svg>
-            <span className="brand-name">{"Effix Labs"}</span>
-          </a>
-          {" "}
-          <a href="/#services" className="back-services-btn" aria-label="Back to Services Cards">
-            {" "}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              {" "}
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              {" "}
-              <polyline points="12 19 5 12 12 5"></polyline>
-              {" "}
-            </svg>
-            {" "}
-            <span>
-              {"Back to Services"}
-            </span>
-            {" "}
-          </a>
-          {" "}
-        </div>
-        {" "}
-      </header>
+      <SiteNav />
       <main id="main" className="gx-page rm-page cw-page">
         {/* ================= HERO ================= */}
         <section className="gx-hero" id="hero">

@@ -4,7 +4,7 @@ import LegacyScripts from "@/components/LegacyScripts";
 import ServiceFaq, { faqPageLd, type FaqItem } from "@/components/ServiceFaq";
 import ServicePricing from "@/components/ServicePricing";
 import { ORG_ID, ldString } from "@/lib/site";
-import { SiteFooter } from "@/app/about/chrome";
+import { SiteFooter, SiteNav } from "@/app/about/chrome";
 import "@/app/about/about.css";
 import "../google-business-profile/page.css";
 import "../google-business-profile/gx.css";
@@ -12,14 +12,14 @@ import "./rm.css";
 import "./rq.css";
 
 export const metadata: Metadata = {
-  "title": "Reddit Marketing Services in India | Effix Labs",
-  "description": "Reddit marketing services for brands across India and Bengaluru. Authentic community engagement, Reddit Ads and AI search visibility. Talk to our team.",
+  "title": "Reddit Marketing Agency for AI Search | Effix Labs",
+  "description": "Join the Reddit conversations Google and AI tools draw on. Disclosed accounts, rule-compliant answers and monthly reporting from Effix Labs.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/reddit-marketing"
   },
   "openGraph": {
-    "title": "Reddit Marketing Services in India | Effix Labs",
-    "description": "Reddit marketing services for brands across India and Bengaluru. Authentic community engagement, Reddit Ads and AI search visibility. Talk to our team.",
+    "title": "Reddit Marketing Agency for AI Search | Effix Labs",
+    "description": "Join the Reddit conversations Google and AI tools draw on. Disclosed accounts, rule-compliant answers and monthly reporting from Effix Labs.",
     "url": "https://effixlabs.in/services/reddit-marketing",
     "type": "website",
     "images": [
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Reddit Marketing Services in India | Effix Labs",
-    "description": "Reddit marketing services for brands across India and Bengaluru. Authentic community engagement, Reddit Ads and AI search visibility. Talk to our team.",
+    "title": "Reddit Marketing Agency for AI Search | Effix Labs",
+    "description": "Join the Reddit conversations Google and AI tools draw on. Disclosed accounts, rule-compliant answers and monthly reporting from Effix Labs.",
     "images": [
       "https://effixlabs.in/images/services/reddit-marketing-hero.jpg"
     ]
@@ -229,38 +229,7 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON_LD }} />
-      <a href="#main" className="skip-link">Skip to content</a>
-      <header className="site-header">
-        {" "}
-        <div className="header-inner">
-          {" "}
-          <a href="/" className="brand-logo-wrap" aria-label="Effix Labs Home">
-            <svg className="effix-logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M12 2L2 12L12 22L22 12L12 2Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round"></path>
-              <path d="M12 7.5L7.5 12L12 16.5L16.5 12L12 7.5Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round"></path>
-            </svg>
-            <span className="brand-name">{"Effix Labs"}</span>
-          </a>
-          {" "}
-          <a href="/#services" className="back-services-btn" aria-label="Back to Services Cards">
-            {" "}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              {" "}
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              {" "}
-              <polyline points="12 19 5 12 12 5"></polyline>
-              {" "}
-            </svg>
-            {" "}
-            <span>
-              {"Back to Services"}
-            </span>
-            {" "}
-          </a>
-          {" "}
-        </div>
-        {" "}
-      </header>
+      <SiteNav />
       <main id="main" className="gx-page rm-page">
         {/* ================= HERO ================= */}
         <section className="gx-hero" id="hero">

@@ -4,7 +4,7 @@ import LegacyScripts from "@/components/LegacyScripts";
 import ServiceFaq, { faqPageLd, type FaqItem } from "@/components/ServiceFaq";
 import ServicePricing from "@/components/ServicePricing";
 import { ORG_ID, ldString } from "@/lib/site";
-import { SiteFooter } from "@/app/about/chrome";
+import { SiteFooter, SiteNav } from "@/app/about/chrome";
 import "@/app/about/about.css";
 import "../google-business-profile/page.css";
 import "../google-business-profile/gx.css";
@@ -12,14 +12,14 @@ import "../reddit-marketing/rm.css";
 import "./wd.css";
 
 export const metadata: Metadata = {
-  "title": "Website Design & Development Services in India | Effix Labs",
-  "description": "Website design & development services across India and Bengaluru: custom, mobile-first websites, e-commerce stores and redesigns built for speed and SEO.",
+  "title": "Website Design & Development in India | Effix Labs",
+  "description": "Modern, responsive, SEO-ready websites built to perform on Google and in AI search. Designed and developed by Effix Labs for businesses across India.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/website-design-development"
   },
   "openGraph": {
-    "title": "Website Design & Development Services in India | Effix Labs",
-    "description": "Website design & development services across India and Bengaluru: custom, mobile-first websites, e-commerce stores and redesigns built for speed and SEO.",
+    "title": "Website Design & Development in India | Effix Labs",
+    "description": "Modern, responsive, SEO-ready websites built to perform on Google and in AI search. Designed and developed by Effix Labs for businesses across India.",
     "url": "https://effixlabs.in/services/website-design-development",
     "type": "website",
     "images": [
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Website Design & Development Services in India | Effix Labs",
-    "description": "Website design & development services across India and Bengaluru: custom, mobile-first websites, e-commerce stores and redesigns built for speed and SEO.",
+    "title": "Website Design & Development in India | Effix Labs",
+    "description": "Modern, responsive, SEO-ready websites built to perform on Google and in AI search. Designed and developed by Effix Labs for businesses across India.",
     "images": [
       "https://effixlabs.in/images/services/service-05-web-dev.jpg"
     ]
@@ -164,38 +164,7 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON_LD }} />
-      <a href="#main" className="skip-link">Skip to content</a>
-      <header className="site-header">
-        {" "}
-        <div className="header-inner">
-          {" "}
-          <a href="/" className="brand-logo-wrap" aria-label="Effix Labs Home">
-            <svg className="effix-logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M12 2L2 12L12 22L22 12L12 2Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round"></path>
-              <path d="M12 7.5L7.5 12L12 16.5L16.5 12L12 7.5Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round"></path>
-            </svg>
-            <span className="brand-name">{"Effix Labs"}</span>
-          </a>
-          {" "}
-          <a href="/#services" className="back-services-btn" aria-label="Back to Services Cards">
-            {" "}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              {" "}
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              {" "}
-              <polyline points="12 19 5 12 12 5"></polyline>
-              {" "}
-            </svg>
-            {" "}
-            <span>
-              {"Back to Services"}
-            </span>
-            {" "}
-          </a>
-          {" "}
-        </div>
-        {" "}
-      </header>
+      <SiteNav />
       <main id="main" className="gx-page rm-page wd-page">
         {/* ================= HERO ================= */}
         <section className="gx-hero wd-hero" id="hero">
