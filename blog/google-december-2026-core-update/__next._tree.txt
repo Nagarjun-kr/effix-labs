@@ -10,4 +10,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"google-december-2026-core-update","s":["rss.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":131136,"c":"$Q2"}]]
-0:{"b":"kGzl7paJqr2AzYnNodtI9","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"tDZgcc5i5HZca9hVoJNv9","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
