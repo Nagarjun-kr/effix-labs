@@ -300,13 +300,18 @@ export default function Page() {
             </div>
             {" "}
             {" "}
-            <h1 className="hero-title">
+            <h1 className="hero-kicker">
+              {"SEO & AEO Services to Get Your Brand Found on Google and in AI Search"}
+            </h1>
+            {" "}
+            {" "}
+            <p className="hero-title">
               {" Get "}
               <span className="accent-italic">
                 {"found"}
               </span>
               {" where your customers search. "}
-            </h1>
+            </p>
             {" "}
             {" "}
             <p className="hero-supporting-text">
