@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 
 import { categoryOf, formatDate, getPost, getPosts, postUrl, relatedPosts } from "@/lib/blog";
-import { SITE_URL, ldString } from "@/lib/site";
+import { SITE_URL, ldString, webPageLd } from "@/lib/site";
 import { SiteFooter, SiteNav } from "../../about/chrome";
 import ContactForm from "../contact-form";
 import { CategoryChip, Cover, DiamondBand } from "../parts";
@@ -70,6 +70,12 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const ld = ldString({
     "@context": "https://schema.org",
     "@graph": [
+      webPageLd({
+        url,
+        name: post.metaTitle || `${post.title} | Effix Labs`,
+        description: post.description,
+        mainEntityId: `${url}#article`,
+      }),
       {
         "@type": "BlogPosting",
         "@id": `${url}#article`,

@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 
 import { CATEGORIES, getPosts, postUrl } from "@/lib/blog";
-import { SITE_URL, ldString } from "@/lib/site";
+import { SITE_URL, ldString, webPageLd } from "@/lib/site";
 import { SiteFooter, SiteNav } from "../about/chrome";
 import TopicFilter from "./filter";
 import { DiamondBand, PostCard } from "./parts";
@@ -28,6 +28,7 @@ export default function BlogPage() {
   const ld = ldString({
     "@context": "https://schema.org",
     "@graph": [
+      webPageLd({ url: `${SITE_URL}/blog`, name: TITLE, description: DESC, mainEntityId: `${SITE_URL}/blog#blog` }),
       {
         "@type": "Blog",
         "@id": `${SITE_URL}/blog#blog`,

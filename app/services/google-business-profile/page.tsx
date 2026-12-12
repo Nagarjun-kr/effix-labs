@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import LegacyScripts from "@/components/LegacyScripts";
 import ServiceFaq, { faqPageLd, type FaqItem } from "@/components/ServiceFaq";
 import ServicePricing from "@/components/ServicePricing";
-import { ORG_ID, ldString } from "@/lib/site";
+import { ORG_ID, ldString, webPageLd } from "@/lib/site";
 import { SiteFooter, SiteNav } from "@/app/about/chrome";
 import "@/app/about/about.css";
 import "./page.css";
@@ -196,7 +196,14 @@ const BREADCRUMB_LD = {
   ]
 };
 
-const JSON_LD = ldString([SERVICE_LD, faqPageLd(FAQS), BREADCRUMB_LD]);
+const WEBPAGE_LD = webPageLd({
+  url: SERVICE_LD.url,
+  name: metadata.title as string,
+  description: metadata.description as string,
+  mainEntityId: SERVICE_LD["@id"],
+});
+
+const JSON_LD = ldString([WEBPAGE_LD, SERVICE_LD, faqPageLd(FAQS), BREADCRUMB_LD]);
 
 export default function Page() {
   return (

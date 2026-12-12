@@ -71,6 +71,25 @@ export function websiteLd(): Json {
   };
 }
 
+export function webPageLd(opts: {
+  url: string;
+  name: string;
+  description: string;
+  mainEntityId?: string;
+}): Json {
+  return clean({
+    "@type": "WebPage",
+    "@id": `${opts.url}#webpage`,
+    url: opts.url,
+    name: opts.name,
+    description: opts.description,
+    inLanguage: "en-IN",
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    publisher: { "@id": ORG_ID },
+    mainEntity: opts.mainEntityId ? { "@id": opts.mainEntityId } : undefined,
+  });
+}
+
 /** Serialise JSON-LD safely for an inline <script> tag. */
 export function ldString(data: Json | Json[]): string {
   const body = Array.isArray(data) ? { "@context": "https://schema.org", "@graph": data } : { "@context": "https://schema.org", ...data };

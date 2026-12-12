@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 
 import DiscoverClient from "./discover-client";
+import { SITE_URL, ldString, webPageLd } from "@/lib/site";
 import "./discover.css";
 
 const TITLE = "Effix Discover: Free Visibility Audit | Effix Labs";
@@ -17,9 +18,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: ["https://effixlabs.in/images/og-home.jpg"] },
 };
 
+const LD = ldString(webPageLd({ url: `${SITE_URL}/discover`, name: TITLE, description: DESC }));
+
 export default function DiscoverPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: LD }} />
       <DiscoverClient />
     </>
   );

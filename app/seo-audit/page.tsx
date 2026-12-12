@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 
 import SeoAuditClient from "./seo-audit-client";
+import { SITE_URL, ldString, webPageLd } from "@/lib/site";
 import "./audit.css";
 import "./dashboard.css";
 
@@ -16,9 +17,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: ["https://effixlabs.in/images/og-home.jpg"] },
 };
 
+const LD = ldString(webPageLd({ url: `${SITE_URL}/seo-audit`, name: TITLE, description: DESC }));
+
 export default function SeoAuditPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: LD }} />
       <SeoAuditClient />
     </>
   );
