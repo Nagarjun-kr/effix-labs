@@ -11,14 +11,14 @@ import MegaNav from "@/components/MegaNav";
 import SocialLinks from "@/components/SocialLinks";
 
 export const metadata: Metadata = {
-  "title": "Is Your Brand Not Appearing in AI Search? | Run Free Audit",
-  "description": "Your competitors may be showing up and you are not. See where your brand appears on Google across 8 platforms. Free audit by Effix Labs. No login",
+  "title": "Effix Labs | SEO & AEO Services + Free Visibility Audit",
+  "description": "Effix Labs is an SEO & AEO agency helping businesses in India get found on Google and cited by AI tools. Run a free brand visibility audit, no login.",
   "alternates": {
     "canonical": "https://effixlabs.in/"
   },
   "openGraph": {
-    "title": "Is Your Brand Not Appearing in AI Search? | Run Free Audit",
-    "description": "Your competitors may be showing up and you are not. See where your brand appears on Google across 8 platforms. Free audit by Effix Labs. No login",
+    "title": "Effix Labs | SEO & AEO Services + Free Visibility Audit",
+    "description": "Effix Labs is an SEO & AEO agency helping businesses in India get found on Google and cited by AI tools. Run a free brand visibility audit, no login.",
     "url": "https://effixlabs.in/",
     "type": "website",
     "siteName": "Effix Labs",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Is Your Brand Not Appearing in AI Search? | Run Free Audit",
-    "description": "Your competitors may be showing up and you are not. See where your brand appears on Google across 8 platforms. Free audit by Effix Labs. No login",
+    "title": "Effix Labs | SEO & AEO Services + Free Visibility Audit",
+    "description": "Effix Labs is an SEO & AEO agency helping businesses in India get found on Google and cited by AI tools. Run a free brand visibility audit, no login.",
     "images": ["https://effixlabs.in/images/og-home.jpg"]
   }
 };
