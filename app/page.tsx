@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     "title": "Effix Labs | SEO & AEO Services + Free Visibility Audit",
     "description": "Effix Labs is an SEO & AEO agency helping businesses in India get found on Google and cited by AI tools. Run a free brand visibility audit, no login.",
     "images": ["https://effixlabs.in/images/og-home.jpg"]
+  },
+  "other": {
+    "business-profile-verification": "FdBVlh-r05ZzwCFB4d92lHfooPTBWmrwLgzC5SN5SbI"
   }
 };
 
