@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "images": ["https://effixlabs.in/images/og-home.jpg"]
   },
   "other": {
-    "business-profile-verification": "FdBVlh-r05ZzwCFB4d92lHfooPTBWmrwLgzC5SN5SbI"
+    "business-profile-verification": "sr50dK3yt2v8W_J0t2CsRv6ou1b-XJPSqZjUKM3uw2M"
   }
 };
 
