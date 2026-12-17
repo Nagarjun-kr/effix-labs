@@ -8,4 +8,4 @@
 :HL["/_next/static/chunks/09ef5x0rqn6pi.css","style"]
 :HL["/images/search-everywhere.webp","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"Rc79wLGdZ3uI0ma1BhnuS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"5SYS8zrvksQcx1WNLRe7b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
