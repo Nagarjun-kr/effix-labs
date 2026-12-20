@@ -116,7 +116,7 @@ Plan for a wait. [Google's own ranking history](https://status.search.google.com
 3. **Show up where people ask.** Reddit and Quora can help if you say who you are and follow each community's rules.
 4. **Check your visibility every month.** Our free [EFFIX Discover audit](/discover) looks at Google organic results for your brand and flags the gaps. It takes about a minute and needs no signup.
 
-Want help with any of this? See our [services](/#services) or [talk to us](/contact).
+Want help with any of this? See our [SEO & AEO services](/services/seo-aeo-services) or [talk to us](/contact).
 
 ## Conclusion: Use the Wait Well
 
