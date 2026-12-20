@@ -33,6 +33,7 @@
 
 /* card */
 .bl-card { display: flex; flex-direction: column; }
+.bl-card[hidden], .bl-none[hidden] { display: none; }
 .bl-card-cover { display: block; border-radius: 14px; overflow: hidden; }
 .bl-card-cover .bl-cover { aspect-ratio: 16 / 9; border-radius: 14px; transition: transform 0.6s var(--ease); }
 .bl-card:hover .bl-card-cover .bl-cover { transform: scale(1.03); }
