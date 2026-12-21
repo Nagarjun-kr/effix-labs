@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import LegacyScripts from "@/components/LegacyScripts";
 import ServiceFaq, { faqPageLd, type FaqItem } from "@/components/ServiceFaq";
 import ServicePricing from "@/components/ServicePricing";
-import { ORG_ID, ldString, webPageLd } from "@/lib/site";
+import { ldString, webPageLd } from "@/lib/site";
 import { SiteFooter, SiteNav } from "@/app/about/chrome";
 import "@/app/about/about.css";
 import "../google-business-profile/page.css";
@@ -11,29 +11,30 @@ import "../google-business-profile/gx.css";
 import "./rm.css";
 import "./rq.css";
 
+const PAGE_TITLE = "Reddit Marketing Agency & Services in India | Effix Labs";
+const PAGE_DESC =
+  "Reddit marketing services in India by Effix Labs: subreddit research, helpful posts, AMAs and Reddit Ads from disclosed accounts. Plans from ₹9,999 a month.";
+const PAGE_URL = "https://effixlabs.in/services/reddit-marketing";
+
 export const metadata: Metadata = {
-  "title": "Reddit Marketing Agency for AI Search | Effix Labs",
-  "description": "Join the Reddit conversations Google and AI tools draw on. Disclosed accounts, rule-compliant answers and monthly reporting from Effix Labs.",
-  "alternates": {
-    "canonical": "https://effixlabs.in/services/reddit-marketing"
+  title: PAGE_TITLE,
+  description: PAGE_DESC,
+  alternates: {
+    canonical: PAGE_URL,
   },
-  "openGraph": {
-    "title": "Reddit Marketing Agency for AI Search | Effix Labs",
-    "description": "Join the Reddit conversations Google and AI tools draw on. Disclosed accounts, rule-compliant answers and monthly reporting from Effix Labs.",
-    "url": "https://effixlabs.in/services/reddit-marketing",
-    "type": "website",
-    "images": [
-      "https://effixlabs.in/images/services/reddit-marketing-hero.jpg"
-    ]
+  openGraph: {
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    url: PAGE_URL,
+    type: "website",
+    images: ["https://effixlabs.in/images/services/reddit-marketing-hero.jpg"],
   },
-  "twitter": {
-    "card": "summary_large_image",
-    "title": "Reddit Marketing Agency for AI Search | Effix Labs",
-    "description": "Join the Reddit conversations Google and AI tools draw on. Disclosed accounts, rule-compliant answers and monthly reporting from Effix Labs.",
-    "images": [
-      "https://effixlabs.in/images/services/reddit-marketing-hero.jpg"
-    ]
-  }
+  twitter: {
+    card: "summary_large_image",
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
+    images: ["https://effixlabs.in/images/services/reddit-marketing-hero.jpg"],
+  },
 };
 
 const SCRIPTS = [
@@ -43,194 +44,135 @@ const SCRIPTS = [
   "/scripts/lenis.min.js",
   "/js/google-business-profile/02.js",
   "/js/google-business-profile/03.js",
-  "/js/reddit-marketing/page.js"
+  "/js/reddit-marketing/page.js",
 ];
 
 const FAQS: FaqItem[] = [
   {
-    "q": "What are Reddit marketing services?",
-    "a": [
-      "Reddit marketing services help a brand build visibility and trust on Reddit: researching the communities your customers use, joining relevant threads with genuinely helpful answers, publishing community-native posts, running AMAs and Reddit Ads, and monitoring what people say about your brand."
-    ]
+    q: "What are Reddit marketing services?",
+    a: [
+      "Reddit marketing services help a brand build visibility and trust on Reddit through subreddit research, helpful comments and posts, AMAs, Reddit Ads and reputation monitoring.",
+    ],
   },
   {
-    "q": "Do you use fake accounts or buy upvotes?",
-    "a": [
-      "No. We never use bots, bought or aged accounts, vote manipulation or undisclosed sock-puppet accounts. Reddit’s rules prohibit spam and vote manipulation, and communities are quick to expose it. We work through clearly identified accounts that you own.",
-      " See Reddit’s guidance on ",
-      {
-        "text": "spam",
-        "href": "https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam"
-      },
-      " and ",
-      {
-        "text": "vote manipulation",
-        "href": "https://support.reddithelp.com/hc/en-us/articles/360043066412"
-      },
-      "."
-    ]
+    q: "How much does Reddit marketing cost in India?",
+    a: [
+      "Our Reddit Visibility Starter plan starts at ₹9,999 a month. Larger retainers, with more subreddits, AMAs, a branded community or Reddit Ads, are priced after a free Reddit review.",
+    ],
   },
   {
-    "q": "Is marketing on Reddit allowed?",
-    "a": [
-      "Yes, when it’s transparent and follows the rules. Brands can take part in discussions, run Reddit Ads and host their own communities. Each subreddit sets its own rules on self-promotion, so we check them before posting anything.",
-      " Read the ",
-      {
-        "text": "Reddit Rules",
-        "href": "https://redditinc.com/policies/reddit-rules"
-      },
-      " and Reddit’s own ",
-      {
-        "text": "Reddit for Business",
-        "href": "https://www.business.reddit.com/"
-      },
-      " guidance."
-    ]
+    q: "Do you use fake accounts or buy upvotes?",
+    a: [
+      "No. We only post from clearly identified brand accounts that you own, and we never buy upvotes or use bots.",
+    ],
   },
   {
-    "q": "How long does Reddit marketing take to show results?",
-    "a": [
-      "You can see early signals, such as useful conversations, mentions and referral visits, within the first month or two. Meaningful results usually build over three months or more, as your brand account earns trust and threads keep ranking in search."
-    ]
+    q: "Is marketing on Reddit allowed?",
+    a: [
+      "Yes, when it is transparent and follows Reddit's rules and each subreddit's own rules. We check those rules before we post anything.",
+    ],
   },
   {
-    "q": "Will Reddit marketing help my brand show up in ChatGPT and Google AI Overviews?",
-    "a": [
-      "It can help. AI assistants and Google’s AI features often draw on public Reddit discussions, so positive, accurate mentions in the right threads support your visibility. No one can guarantee what an AI tool will say, so we track and report it honestly."
-    ]
+    q: "How long until results appear?",
+    a: [
+      "Most brands see early signals, such as replies, upvotes and referral visits, in one to two months. Meaningful results in search and leads usually take three months or more.",
+    ],
   },
   {
-    "q": "Do you offer Reddit marketing services in Bengaluru?",
-    "a": [
-      "Yes. Effix Labs works with startups and businesses in Bengaluru (Bangalore), including SaaS, fintech, D2C and local service brands, and we can meet in person where needed."
-    ]
+    q: "Will Reddit marketing help with ChatGPT and Google AI Overviews?",
+    a: [
+      "It can help, because AI tools often draw on public Reddit discussions. No agency can guarantee AI citations, and we don't either.",
+    ],
   },
   {
-    "q": "Can you run Reddit Ads for us?",
-    "a": [
-      "Yes. We plan, write and manage Reddit Ads campaigns targeted by community and interest, and combine them with organic participation where that works better together.",
-      " Learn more at ",
-      {
-        "text": "Advertise on Reddit",
-        "href": "https://www.business.reddit.com/advertise"
-      },
-      " and the ",
-      {
-        "text": "Reddit Ads Help Center",
-        "href": "https://business.reddithelp.com/"
-      },
-      "."
-    ]
+    q: "Do you work with clients across India?",
+    a: [
+      "Yes. We're based in Bengaluru and work with brands across India, remotely or in person in Bengaluru where needed.",
+    ],
   },
   {
-    "q": "Can you create and moderate a branded subreddit?",
-    "a": [
-      "Yes. We can set up your own community, write its rules, and moderate it so customers have a trusted place to ask questions and share experiences.",
-      " Moderation follows Reddit’s ",
-      {
-        "text": "Moderator Code of Conduct",
-        "href": "https://redditinc.com/policies/moderator-code-of-conduct"
-      },
-      "."
-    ]
+    q: "Can you run Reddit Ads for an Indian business?",
+    a: [
+      "Yes. We plan, write and manage Reddit Ads campaigns for Indian and international audiences, on their own or alongside organic work.",
+    ],
   },
   {
-    "q": "What happens if someone posts something negative about my brand?",
-    "a": [
-      "We spot it quickly through monitoring and help you respond calmly, factually and openly from your brand account. Deleting or burying criticism never works on Reddit, but a good public response often earns respect."
-    ]
+    q: "Can you create and moderate a branded subreddit?",
+    a: [
+      "Yes. We set up a subreddit you own and moderate it under Reddit's Moderator Code of Conduct.",
+    ],
   },
   {
-    "q": "Who owns the Reddit accounts?",
-    "a": [
-      "You do. Brand and team accounts are created for and owned by your business, so everything you build stays with you."
-    ]
+    q: "What if someone posts something negative about my brand?",
+    a: [
+      "We respond calmly and factually from your disclosed account, report posts that break the rules, and keep monitoring. Trying to bury criticism usually backfires.",
+    ],
   },
   {
-    "q": "How much do Reddit marketing services cost?",
-    "a": [
-      "Reddit marketing starts at ₹9,999 per month for an initial starter scope. Full monthly packages vary depending on how many communities we cover, posting volume, and whether you need Reddit Ads or a branded subreddit. We recommend a clear scope after an initial review of your brand on Reddit."
-    ]
-  }
+    q: "Who owns the Reddit accounts?",
+    a: [
+      "You do. Every account we set up belongs to you, and you keep it if we stop working together.",
+    ],
+  },
+  {
+    q: "How do you report results?",
+    a: [
+      "You get a monthly report covering mentions, sentiment, referral traffic, leads where they can be tracked, and AI search citations.",
+    ],
+  },
 ];
+
+const ORG_LD = {
+  "@type": "Organization",
+  "@id": "https://effixlabs.in/#org",
+  name: "Effix Labs",
+  url: "https://effixlabs.in/",
+  email: "hello@effixlabs.in",
+  founder: { "@type": "Person", name: "Nagarjun" },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Bengaluru",
+    addressRegion: "Karnataka",
+    addressCountry: "IN",
+  },
+  sameAs: [
+    "https://www.linkedin.com/in/nagarjuna-k-r-977ba1329",
+    "https://www.instagram.com/effixlabs",
+  ],
+};
 
 const SERVICE_LD = {
   "@type": "Service",
-  "@id": "https://effixlabs.in/services/reddit-marketing#service",
-  "name": "Reddit Marketing Services",
-  "serviceType": "Reddit marketing, community engagement and Reddit Ads management",
-  "provider": {
-    "@id": ORG_ID
-  },
-  "areaServed": [
-    {
-      "@type": "Country",
-      "name": "India"
-    },
-    {
-      "@type": "City",
-      "name": "Bengaluru",
-      "alternateName": "Bangalore",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Karnataka"
-      }
-    },
-    {
-      "@type": "Place",
-      "name": "Worldwide"
-    }
-  ],
-  "description": "Reddit marketing services for brands across India and Bengaluru: Reddit audit and social listening, subreddit research, helpful disclosed engagement, AMAs, branded subreddits, Reddit Ads, reputation monitoring and AI search visibility.",
-  "image": "https://effixlabs.in/images/services/reddit-marketing-hero.jpg",
-  "url": "https://effixlabs.in/services/reddit-marketing",
-  "offers": {
+  "@id": `${PAGE_URL}#service`,
+  name: "Reddit Marketing Services in India",
+  serviceType: "Reddit marketing",
+  url: PAGE_URL,
+  provider: { "@id": "https://effixlabs.in/#org" },
+  areaServed: [{ "@type": "Country", name: "India" }],
+  offers: {
     "@type": "Offer",
-    "priceCurrency": "INR",
-    "price": "9999",
-    "priceSpecification": {
-      "@type": "UnitPriceSpecification",
-      "priceCurrency": "INR",
-      "price": "9999",
-      "unitText": "MONTH"
-    },
-    "description": "Starting at ₹9,999 per month; full monthly Reddit marketing packages vary based on communities, volume and client scope.",
-    "url": "https://effixlabs.in/services/reddit-marketing#pricing"
-  }
+    name: "Reddit Visibility Starter",
+    price: "9999",
+    priceCurrency: "INR",
+  },
 };
 
 const BREADCRUMB_LD = {
   "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://effixlabs.in/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Services",
-      "item": "https://effixlabs.in/#services"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Reddit Marketing Services",
-      "item": "https://effixlabs.in/services/reddit-marketing"
-    }
-  ]
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://effixlabs.in/" },
+    { "@type": "ListItem", position: 2, name: "Reddit Marketing", item: PAGE_URL },
+  ],
 };
 
 const WEBPAGE_LD = webPageLd({
-  url: SERVICE_LD.url,
-  name: metadata.title as string,
-  description: metadata.description as string,
+  url: PAGE_URL,
+  name: PAGE_TITLE,
+  description: PAGE_DESC,
   mainEntityId: SERVICE_LD["@id"],
 });
 
-const JSON_LD = ldString([WEBPAGE_LD, SERVICE_LD, faqPageLd(FAQS), BREADCRUMB_LD]);
+const JSON_LD = ldString([WEBPAGE_LD, ORG_LD, SERVICE_LD, BREADCRUMB_LD, faqPageLd(FAQS)]);
 
 export default function Page() {
   return (
@@ -238,21 +180,20 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON_LD }} />
       <SiteNav />
       <main id="main" className="gx-page rm-page">
-        {/* ================= HERO ================= */}
+        {/* ================= 1. HERO ================= */}
         <section className="gx-hero" id="hero">
           <div className="gx-wrap gx-hero-inner">
             <h1 className="gx-hero-title">
-              {"Reddit "}<em>{"Marketing"}</em>{" Services"}
+              {"Reddit "}<em>{"Marketing"}</em>{" Services in India"}
             </h1>
-            <p className="gx-hero-sub">{"Be part of the conversations that shape buying decisions."}</p>
             <p className="gx-hero-lede">
-              {"Before people buy, they ask Reddit. “Which CRM is actually worth it?” “Best dentist in Indiranagar?” “Is this brand legit?” Effix Labs helps brands across India, and especially in Bengaluru, show up in those threads with useful, transparent participation that communities respect."}
+              {"Before people buy, they ask Reddit. Is this tool worth it? Which fintech app do you trust? Any good dentist in Indiranagar? Effix Labs is a Reddit marketing agency in Bengaluru that helps brands across India join those conversations honestly, from disclosed accounts you own, and turns helpful answers into traffic, leads and mentions in Google and AI search. No bots, no bought upvotes, no hidden brand accounts."}
             </p>
+            <p className="gx-hero-trust">{"Plans from ₹9,999 a month."}</p>
             <div className="gx-hero-ctas">
               <a href="#contact" className="gx-btn gx-btn-dark">{"Talk to us"}<span aria-hidden="true">{" →"}</span></a>
               <a href="#included" className="gx-btn gx-btn-ghost">{"See what’s included"}</a>
             </div>
-            <p className="gx-hero-trust">{"No bots · No bought upvotes · No undisclosed brand accounts"}</p>
           </div>
 
           {/* Cinematic hero banner */}
@@ -268,8 +209,8 @@ export default function Page() {
                 <span className="rm-cloud rm-cloud-1"><i></i><i></i><i></i></span>
                 <span className="rm-cloud rm-cloud-2"><i></i><i></i><i></i></span>
                 <span className="rm-cloud rm-cloud-3"><i></i><i></i><i></i></span>
-                <div className="rm-badge" role="img" aria-label="Reddit logo with an upvote">
-                  <img className="rm-logo" src="/images/services/reddit-logo.webp" width={450} height={450} alt="Reddit logo" decoding="async" />
+                <div className="rm-badge" role="img" aria-label="Reddit marketing services in India: Reddit logo with an upvote">
+                  <img className="rm-logo" src="/images/services/reddit-logo.webp" width={450} height={450} alt="Reddit marketing services in India: Reddit logo with an upvote" decoding="async" />
                   <span className="rm-upvote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l7.5 8.5H15V20H9v-7.5H4.5z" fill="#ff4500"></path></svg></span>
                 </div>
                 <span className="rm-badge-shadow"></span>
@@ -289,7 +230,7 @@ export default function Page() {
           </div>
         </div>
 
-        {/* ================= WHAT IS ================= */}
+        {/* ================= 2. WHAT IS ================= */}
         <section className="gx-section" id="what-is">
           <div className="gx-wrap gx-split">
             <div>
@@ -298,28 +239,24 @@ export default function Page() {
             </div>
             <div className="gx-split-body">
               <p className="gx-statement">
-                {"Reddit marketing services help a brand earn visibility and trust inside Reddit communities: finding the threads where your customers ask questions, joining in with genuinely useful answers, publishing posts that fit each community, and running Reddit Ads where they make sense."}
+                {"Reddit marketing services help a brand build visibility and trust inside the communities where its buyers talk. That means finding the right threads, answering questions usefully, publishing native posts, hosting AMAs and running Reddit Ads."}
               </p>
-              <p className="gx-p">{"Done well, it builds word-of-mouth at scale. Done badly, with fake accounts or bought upvotes, it gets brands banned and called out. We only do the first kind."}</p>
-              <ul className="gx-chips" aria-label="What Reddit marketing covers">
-                <li>{"Community & subreddit research"}</li><li>{"Social listening"}</li><li>{"Helpful, disclosed comments"}</li><li>{"Community-native posts"}</li><li>{"AMAs"}</li><li>{"Reddit Ads"}</li><li>{"Reputation monitoring"}</li><li>{"AI search visibility"}</li>
-              </ul>
+              <p className="gx-p">{"Done well, it works like word of mouth. Done badly, with fake accounts or bought upvotes, it gets posts removed and accounts banned. We only do the first kind."}</p>
             </div>
           </div>
         </section>
 
-        {/* ================= SPLIT 1 · PROBLEMS ================= */}
+        {/* ================= 3. COMMON PROBLEMS WE FIX (MERGED) ================= */}
         <section className="gx-section gx-tint rm-split-sec" id="problems">
           <div className="gx-wrap rm-split">
             <div className="rm-split-copy">
-              <span className="gx-label">{"Sound familiar?"}</span>
-              <h2 className="gx-h2">{"A Reddit marketing agency that fixes "}<em>{"these problems"}</em></h2>
-              <p className="rm-split-sub">{"Does this sound like you?"}</p>
+              <span className="gx-label">{"Problems we solve"}</span>
+              <h2 className="gx-h2">{"Common Reddit problems "}<em>{"we fix"}</em></h2>
               <ul className="rm-bullets">
-                <li>{"We tried Reddit, but our posts get "}<b>{"removed"}</b>{" and our accounts get "}<b>{"banned"}</b>{" or reported as spam."}</li>
-                <li>{"Search "}<b>{"[our brand]"}</b>{" on Reddit and the top thread is "}<b>{"“Is [brand] a scam?”"}</b>{". That’s our biggest worry."}</li>
-                <li>{"Reddit shapes how we show up in "}<b>{"AI answers"}</b>{", but we don’t know how to get mentioned in "}<b>{"ChatGPT or Google’s AI results"}</b>{"."}</li>
-                <li>{"We don’t know how to "}<b>{"speak Reddit’s language"}</b>{" without sounding like an ad, or getting banned."}</li>
+                <li><b>{"Posts removed or accounts banned:"}</b>{" we read each subreddit's rules first and post only from disclosed accounts."}</li>
+                <li><b>{"A thread asking \"Is [brand] a scam?\" ranks for your name:"}</b>{" we respond openly, report posts that break the rules, and keep monitoring."}</li>
+                <li><b>{"Your brand is missing from ChatGPT and Google AI answers:"}</b>{" we add genuinely useful answers to the threads those tools tend to draw on."}</li>
+                <li><b>{"Your posts sound like ads:"}</b>{" people on our team write value-first replies in plain language, and you approve the messaging."}</li>
               </ul>
             </div>
             <div className="rm-card rm-card-pain" aria-hidden="true">
@@ -338,49 +275,12 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= SPLIT 2 · HOW WE FIX ================= */}
-        <section className="gx-section rm-split-sec" id="fix">
-          <div className="gx-wrap rm-split rm-split-rev">
-            <div className="rm-split-copy">
-              <span className="gx-label">{"Our answer"}</span>
-              <h2 className="gx-h2">{"Here’s how we fix "}<em>{"these problems."}</em></h2>
-              <p className="rm-split-sub">{"The problems founders and marketers tell us about, and what we do."}</p>
-              <ul className="rm-bullets">
-                <li>{"We write "}<b>{"value-first, story-led content"}</b>{" that fits each subreddit’s culture. No ads, no shortcuts, written by people."}</li>
-                <li>{"We "}<b>{"respond openly"}</b>{" to negative threads with facts, report posts that break the rules, and build "}<b>{"accurate, positive discussions"}</b>{" that people actually find. Monitoring catches new issues early."}</li>
-                <li>{"We create Reddit content that’s "}<b>{"useful enough to be referenced"}</b>{" by Google and AI tools."}</li>
-                <li>{"We handle Reddit "}<b>{"end to end"}</b>{": research → content → posting → engagement → monitoring → reporting. You’re updated every month."}</li>
-              </ul>
-            </div>
-            <div className="rm-card rm-card-sys" aria-hidden="true">
-              <p className="rm-sys-title"><bdi data-t={"The system we use to fix them"}></bdi></p>
-              <div className="rm-sys-grid">
-                <div className="rm-node"><span className="rm-node-ico"><bdi data-t={"⌕"}></bdi></span><b><bdi data-t={"Subreddit research"}></bdi></b><small><bdi data-t={"Where buyers ask"}></bdi></small></div>
-                <span className="rm-dash" ></span>
-                <div className="rm-node"><span className="rm-node-ico"><bdi data-t={"✎"}></bdi></span><b><bdi data-t={"Story-led content"}></bdi></b><small><bdi data-t={"Fits the community"}></bdi></small></div>
-                <div className="rm-node"><span className="rm-node-ico rm-ico-warn"><bdi data-t={"!"}></bdi></span><b><bdi data-t={"Monitor & respond"}></bdi></b><small><bdi data-t={"Negative threads handled"}></bdi></small></div>
-                <span className="rm-dash"></span>
-                <div className="rm-node"><span className="rm-node-ico"><bdi data-t={"✦"}></bdi></span><b><bdi data-t={"Built for AI & Google"}></bdi></b><small><bdi data-t={"Threads that get found"}></bdi></small></div>
-              </div>
-              <div className="rm-sys-chart">
-                <div className="rm-sys-chart-head"><span><bdi data-t={"Brand mentions"}></bdi></span><em><bdi data-t={"Illustrative"}></bdi></em></div>
-                <div className="rm-sys-bars"><i style={{ ["--h" as string]: "22%" }}></i><i style={{ ["--h" as string]: "30%" }}></i><i style={{ ["--h" as string]: "28%" }}></i><i style={{ ["--h" as string]: "44%" }}></i><i style={{ ["--h" as string]: "52%" }}></i><i style={{ ["--h" as string]: "66%" }}></i><i style={{ ["--h" as string]: "78%" }}></i></div>
-              </div>
-              <div className="rm-pipe">
-                <span><bdi data-t={"Research"}></bdi></span><i><bdi data-t={"›"}></bdi></i><span><bdi data-t={"Content"}></bdi></span><i><bdi data-t={"›"}></bdi></i><span><bdi data-t={"Posting"}></bdi></span><i><bdi data-t={"›"}></bdi></i><span><bdi data-t={"Engagement"}></bdi></span><i><bdi data-t={"›"}></bdi></i><span><bdi data-t={"Reporting"}></bdi></span>
-              </div>
-              <p className="rm-sys-foot"><bdi data-t={"End-to-end system"}></bdi></p>
-            </div>
-          </div>
-        </section>
-
-
-        {/* ================= WHY NOW — "search like a buyer" interactive demo ================= */}
-        <section className="gx-section gx-tint rq-sec" id="why">
+        {/* ================= 4. WHY REDDIT MATTERS ================= */}
+        <section className="gx-section rq-sec" id="why">
           <div className="gx-wrap">
             <div className="gx-head">
-              <span className="gx-label rq-label">{"Why Reddit matters now"}</span>
-              <h2 className="gx-h2">{"Reddit now shapes "}<em>{"three places buyers look."}</em></h2>
+              <span className="gx-label rq-label">{"Why Reddit matters"}</span>
+              <h2 className="gx-h2">{"Why Reddit matters for Google, "}<em>{"AI search and buyer trust"}</em></h2>
               <p className="gx-lead">{"Pick a question a buyer might ask, then see where the answers come from."}</p>
             </div>
             <div className="rq" id="rqPlay">
@@ -403,7 +303,7 @@ export default function Page() {
                     <div className="rq-r a"><b></b><i></i></div><div className="rq-r b"><b></b><i></i></div>
                     <div className="rq-rd"><span className="rq-ico"><bdi data-t={"r/"}></bdi></span><div><em><bdi data-t={"reddit.com › r/startups"} className="rq-s1"></bdi></em><strong><bdi data-t={"Which CRM do small teams actually use?"} className="rq-t1"></bdi></strong></div></div>
                   </div>
-                  <div className="rq-body"><span className="rq-step" aria-hidden="true"><bdi data-t={"01 · SEARCH"}></bdi></span><h3 className="rq-t">{"Google search results"}</h3><p className="rq-q">{"Reddit threads regularly appear for “best”, “vs” and “review” searches."}</p><p className="rq-p">{"A helpful answer in a thread that already ranks can keep sending interested people your way for months."}</p><div className="rq-meter"><span className="rq-dots" aria-hidden="true"><i></i><i></i><i></i></span>{"Buyer intent: "}<strong>{"high"}</strong></div></div>
+                  <div className="rq-body"><span className="rq-step" aria-hidden="true"><bdi data-t={"01 · SEARCH"}></bdi></span><h3 className="rq-t">{"Google search results"}</h3><p className="rq-p">{"Reddit threads often appear for 'best', 'vs' and 'review' searches. A helpful answer in a thread that ranks can keep sending visitors for as long as the thread ranks."}</p></div>
                 </article>
                 <article className="rq-pane">
                   <div className="rq-scene rq-ai" aria-hidden="true">
@@ -411,7 +311,7 @@ export default function Page() {
                     <div className="rq-ans"><span className="rq-spark"><bdi data-t={"✦"}></bdi></span><span className="rq-ans-t"><bdi data-t={""} className="rq-t2"></bdi></span></div>
                     <div className="rq-cite"><span className="rq-ico"><bdi data-t={"r/"}></bdi></span><bdi data-t={"Sources · reddit.com"}></bdi></div>
                   </div>
-                  <div className="rq-body"><span className="rq-step" aria-hidden="true"><bdi data-t={"02 · ASK AI"}></bdi></span><h3 className="rq-t">{"AI answers"}</h3><p className="rq-q">{"AI assistants and Google’s AI features draw on public Reddit discussions."}</p><p className="rq-p">{"Google signed a deal in 2024 to use Reddit content for AI training, reported by Reuters at about $60M a year. What Reddit says about your category can shape what AI says about it."}</p><div className="rq-meter"><span className="rq-dots" aria-hidden="true"><i></i><i></i><i></i></span>{"Growing fast: "}<strong>{"yes"}</strong></div></div>
+                  <div className="rq-body"><span className="rq-step" aria-hidden="true"><bdi data-t={"02 · ASK AI"}></bdi></span><h3 className="rq-t">{"AI answers"}</h3><p className="rq-p">{"AI assistants and Google's AI features draw on public Reddit discussions."}</p></div>
                 </article>
                 <article className="rq-pane">
                   <div className="rq-scene rq-th" aria-hidden="true">
@@ -423,7 +323,7 @@ export default function Page() {
                     <div className="rq-cm c1"><i></i><bdi data-t={"We tried three. The simple one won because people actually used it."} className="rq-c1"></bdi></div>
                     <div className="rq-cm c2"><i></i><bdi data-t={"Check the pricing once you add seats."} className="rq-c2"></bdi></div>
                   </div>
-                  <div className="rq-body"><span className="rq-step" aria-hidden="true"><bdi data-t={"03 · READ THE THREAD"}></bdi></span><h3 className="rq-t">{"Peer trust"}</h3><p className="rq-q">{"People add “reddit” to searches because they want honest opinions, not ads."}</p><p className="rq-p">{"Real users comparing real experiences carry more weight than any landing page. That’s why authenticity isn’t optional."}</p><div className="rq-meter"><span className="rq-dots" aria-hidden="true"><i></i><i></i><i></i></span>{"Trust signal: "}<strong>{"strong"}</strong></div></div>
+                  <div className="rq-body"><span className="rq-step" aria-hidden="true"><bdi data-t={"03 · READ THE THREAD"}></bdi></span><h3 className="rq-t">{"Peer trust"}</h3><p className="rq-p">{"Many people add 'reddit' to their searches to find honest opinions. They use it to research products, compare alternatives and read real experiences before they buy."}</p></div>
                 </article>
               </div>
               <p className="rq-verdict" aria-hidden="true"><bdi data-t={"Same question. Reddit showed up in all three places."}></bdi><b><bdi data-t={"3 / 3"}></bdi></b></p>
@@ -432,37 +332,7 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= SPLIT 3 · WHY BRANDS MOVE ================= */}
-        <section className="gx-section rm-split-sec" id="outcomes">
-          <div className="gx-wrap rm-split">
-            <div className="rm-split-copy">
-              <span className="gx-label">{"The shift"}</span>
-              <h2 className="gx-h2">{"Why brands are moving "}<em>{"to Reddit"}</em></h2>
-              <p className="rm-split-sub">{"Reddit isn’t just a social network. It’s where buying decisions get made."}</p>
-              <p className="rm-split-lead">{"People use Reddit to:"}</p>
-              <ul className="rm-bullets rm-bullets-plain">
-                <li>{"Research products and services"}</li>
-                <li>{"Compare alternatives and get recommendations"}</li>
-                <li>{"Read real experiences and reviews"}</li>
-                <li>{"Ask buying questions and get honest answers"}</li>
-              </ul>
-            </div>
-            <div className="rm-card rm-card-why" aria-hidden="true">
-              <p className="rm-why-title"><bdi data-t={"Why Reddit?"}></bdi></p>
-              <p className="rm-why-sub"><bdi data-t={"A go-to place for buying research."}></bdi></p>
-              <div className="rm-why-icons">
-                <div className="rm-bubble rm-b1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round"><circle cx="11" cy="11" r="6.5"></circle><path d="M20 20l-4-4M8.5 11l1.8 1.8 3.4-3.6"></path></svg></span><b><bdi data-t={"Research"}></bdi></b></div>
-                <div className="rm-bubble rm-b2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M10 7L5 12l5 5M14 7l5 5-5 5"></path></svg></span><b><bdi data-t={"Compare"}></bdi></b></div>
-                <div className="rm-bubble rm-b3"><span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="7" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="17" cy="12" r="1.8"></circle></svg></span><b><bdi data-t={"Ask"}></bdi></b></div>
-                <div className="rm-bubble rm-b4"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l2.3 4.8 5.2.7-3.8 3.6.9 5.2L12 15.8 7.4 18.3l.9-5.2-3.8-3.6 5.2-.7z"></path></svg></span><b><bdi data-t={"Reviews"}></bdi></b></div>
-              </div>
-              <div className="rm-why-thread"><span className="rm-sub"><bdi data-t={"r/yourindustry"}></bdi></span><b><bdi data-t={"Honest opinions? Thinking of switching."}></bdi></b><span className="rm-meta"><bdi data-t={"▲ 96 · 41 comments"}></bdi></span></div>
-            </div>
-          </div>
-        </section>
-
-
-        {/* ================= MISTAKES TABLE ================= */}
+        {/* ================= 5. MISTAKES TABLE ================= */}
         <section className="gx-section gx-tint" id="mistakes">
           <div className="gx-wrap">
             <div className="gx-head">
@@ -487,7 +357,7 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= WHAT'S INCLUDED ================= */}
+        {/* ================= 6. WHAT'S INCLUDED ================= */}
         <section className="gx-section" id="included">
           <div className="gx-wrap">
             <div className="gx-head gx-head-left">
@@ -501,7 +371,7 @@ export default function Page() {
               <li><span className="gx-svc-n" aria-hidden="true">{"04"}</span><h3 className="gx-svc-t">{"Helpful comments & native posts"}</h3><p>{"Genuinely useful answers and original posts from clearly identified brand or team accounts that you own, always within "}<a className="rm-ext" href="https://redditinc.com/policies/reddit-rules" target="_blank" rel="noopener noreferrer">{"Reddit’s rules"}</a>{"."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"05"}</span><h3 className="gx-svc-t">{"AMAs & launches"}</h3><p>{"Ask-Me-Anything sessions and launch posts planned with moderators, where communities allow them. See the "}<a className="rm-ext" href="https://www.reddit.com/r/IAmA/wiki/index/" target="_blank" rel="noopener noreferrer">{"r/IAmA guidelines"}</a>{"."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"06"}</span><h3 className="gx-svc-t">{"Branded subreddit setup & moderation"}</h3><p>{"Your own community, set up and moderated so customers have a place to ask, share and help each other, following Reddit’s "}<a className="rm-ext" href="https://redditinc.com/policies/moderator-code-of-conduct" target="_blank" rel="noopener noreferrer">{"Moderator Code of Conduct"}</a>{"."}</p></li>
-              <li><span className="gx-svc-n" aria-hidden="true">{"07"}</span><h3 className="gx-svc-t">{"Reddit Ads management"}</h3><p>{"Targeted campaigns by community and interest, with creative written for Reddit, not recycled from other platforms. Built in "}<a className="rm-ext" href="https://ads.reddit.com/" target="_blank" rel="noopener noreferrer">{"Reddit Ads Manager"}</a>{" following the "}<a className="rm-ext" href="https://business.reddithelp.com/" target="_blank" rel="noopener noreferrer">{"Reddit Ads Help Center"}</a>{"."}</p></li>
+              <li><span className="gx-svc-n" aria-hidden="true">{"07"}</span><h3 className="gx-svc-t">{"Reddit Ads management"}</h3><p>{"Reddit Ads management for Indian and international audiences. Built in "}<a className="rm-ext" href="https://ads.reddit.com/" target="_blank" rel="noopener noreferrer">{"Reddit Ads Manager"}</a>{" following the "}<a className="rm-ext" href="https://business.reddithelp.com/" target="_blank" rel="noopener noreferrer">{"Reddit Ads Help Center"}</a>{"."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"08"}</span><h3 className="gx-svc-t">{"Reputation & sentiment monitoring"}</h3><p>{"Alerts on brand mentions and fast, calm responses when a thread turns critical, using tools such as "}<a className="rm-ext" href="https://www.business.reddit.com/pro" target="_blank" rel="noopener noreferrer">{"Reddit Pro"}</a>{"."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"09"}</span><h3 className="gx-svc-t">{"Reddit SEO & AI search visibility"}</h3><p>{"Focus on threads that rank in Google and appear in AI answers, linked to your wider "}<a href="/services/seo-aeo-services">{"SEO & AEO"}</a>{" work."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"10"}</span><h3 className="gx-svc-t">{"Monthly reporting"}</h3><p>{"Mentions, sentiment, referral traffic and AI citations, explained in plain language. Not just upvotes."}</p></li>
@@ -509,8 +379,8 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= PROCESS ================= */}
-        <section className="gx-section" id="process">
+        {/* ================= 7. PROCESS ================= */}
+        <section className="gx-section gx-tint" id="process">
           <div className="gx-wrap">
             <div className="gx-head">
               <span className="gx-label">{"Our process"}</span>
@@ -557,8 +427,8 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= COMPARISON ================= */}
-        <section className="gx-section gx-tint" id="comparison">
+        {/* ================= 10. COMPARISON ================= */}
+        <section className="gx-section" id="comparison">
           <div className="gx-wrap">
             <div className="gx-head">
               <span className="gx-label">{"How we’re different"}</span>
@@ -580,53 +450,34 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= WHO ================= */}
-        <section className="gx-section" id="audience">
+        {/* ================= 11. REDDIT MARKETING SERVICES IN INDIA (MERGED) ================= */}
+        <section className="gx-section gx-tint" id="audience">
           <div className="gx-wrap gx-split">
             <div>
-              <span className="gx-label">{"Who we help"}</span>
-              <h2 className="gx-h2">{"Reddit marketing for brands "}<em>{"across India"}</em></h2>
-              <p className="gx-p">{"From early-stage startups to established brands, wherever your buyers research before they decide."}</p>
+              <span className="gx-label">{"India & Bengaluru"}</span>
+              <h2 className="gx-h2">{"Reddit marketing services "}<em>{"in India"}</em></h2>
+              <p className="gx-p">{"We run Reddit marketing for startups and brands across India, from Bengaluru and Mumbai to Delhi NCR, Hyderabad and Pune. We know the Indian communities, like r/india, r/bangalore, r/developersIndia and r/IndiaInvestments, and the global subreddits where Indian SaaS, D2C and fintech brands find buyers abroad. Some city subreddits don't allow promotion at all, so we check every community's rules before we post."}</p>
+              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"Based in Bengaluru"}</h3>
+              <p className="gx-p">{"We're in the same time zone as your team, so we can reply to threads quickly and meet in person in Bengaluru when it helps."}</p>
             </div>
-            <ul className="gx-industries">
-              <li><b>{"SaaS & tech startups"}</b><span>{"Comparisons, alternatives and “what do you use?” threads"}</span></li>
-              <li><b>{"D2C & ecommerce brands"}</b><span>{"Product reviews, “is it worth it?” and recommendations"}</span></li>
-              <li><b>{"Fintech & finance"}</b><span>{"Trust-heavy questions where transparency matters most"}</span></li>
-              <li><b>{"Edtech & courses"}</b><span>{"Students and professionals comparing options"}</span></li>
-              <li><b>{"Health & wellness"}</b><span>{"Careful, compliant participation in sensitive topics"}</span></li>
-              <li><b>{"Gaming & consumer tech"}</b><span>{"Communities with strong opinions and loyal fans"}</span></li>
-              <li><b>{"B2B services"}</b><span>{"Founders and teams asking for vendor advice"}</span></li>
-              <li><b>{"Local businesses"}</b><span>{"City communities asking for recommendations"}</span></li>
-            </ul>
-          </div>
-        </section>
-
-        {/* ================= BENGALURU ================= */}
-        <section className="gx-section gx-tint" id="bengaluru">
-          <div className="gx-wrap gx-split">
             <div>
-              <span className="gx-label">{"Local focus · Bengaluru"}</span>
-              <h2 className="gx-h2">{"Reddit marketing services in "}<em>{"Bengaluru"}</em></h2>
-              <p className="gx-p">{"Bengaluru (Bangalore) is India’s startup capital, and its founders, engineers and buyers are some of the most active Reddit users in the country. They compare tools, ask for vendor advice and discuss local services every day."}</p>
-              <p className="gx-p">{"We help Bengaluru startups and businesses take part in those conversations properly: in national communities for their industry and, where the rules allow it, in local city communities, always as a clearly identified brand."}</p>
-            </div>
-            <div className="gx-blr">
-              <div className="gx-blr-card">
-                <span className="gx-label">{"Bengaluru industries we support"}</span>
-                <ul className="gx-blr-areas" aria-label="Bengaluru industries">
-                  <li>{"SaaS"}</li><li>{"Fintech"}</li><li>{"D2C brands"}</li><li>{"Edtech"}</li><li>{"Healthtech"}</li><li>{"AI startups"}</li><li>{"Developer tools"}</li><li>{"Coworking"}</li><li>{"Restaurants & cafés"}</li><li>{"Clinics"}</li><li>{"Real estate"}</li><li>{"…and more"}</li>
-                </ul>
-              </div>
-              <ul className="gx-blr-points">
-                <li><b>{"India-first community research"}</b><span>{"The national and city communities where your Indian buyers actually ask."}</span></li>
-                <li><b>{"Respect for local rules"}</b><span>{"Many city communities restrict promotion. We follow them, every time."}</span></li>
-                <li><b>{"Same time zone, same context"}</b><span>{"Fast replies when a thread about your brand starts moving."}</span></li>
+              <h3 className="gx-h3" style={{ marginBottom: "14px" }}>{"Industries we work with"}</h3>
+              <ul className="gx-industries">
+                <li><b>{"SaaS and tech startups"}</b><span>{"Comparisons, alternatives and “what do you use?” threads"}</span></li>
+                <li><b>{"D2C and ecommerce"}</b><span>{"Product reviews, “is it worth it?” and recommendations"}</span></li>
+                <li><b>{"Fintech"}</b><span>{"Trust-heavy questions where transparency matters most"}</span></li>
+                <li><b>{"Edtech"}</b><span>{"Students and professionals comparing options"}</span></li>
+                <li><b>{"Health and wellness, including clinics"}</b><span>{"Careful, compliant participation in sensitive topics"}</span></li>
+                <li><b>{"Gaming and consumer tech"}</b><span>{"Communities with strong opinions and loyal fans"}</span></li>
+                <li><b>{"B2B services"}</b><span>{"Founders and teams asking for vendor advice"}</span></li>
+                <li><b>{"Real estate"}</b><span>{"Local neighbourhood and buyer questions"}</span></li>
+                <li><b>{"Local businesses"}</b><span>{"City communities asking for recommendations"}</span></li>
               </ul>
             </div>
           </div>
         </section>
 
-        {/* ================= WHY EFFIX ================= */}
+        {/* ================= 12. WHY EFFIX ================= */}
         <section className="gx-section gx-dark" id="why-effix">
           <div className="gx-wrap">
             <div className="gx-head gx-head-left">
@@ -644,6 +495,7 @@ export default function Page() {
           </div>
         </section>
 
+        {/* ================= 13. PRICING ================= */}
         <ServicePricing
           tinted
           titlePlain="Transparent "
@@ -683,7 +535,7 @@ export default function Page() {
           footnote="All work uses disclosed accounts owned by your brand. Full monthly pricing is scoped after an initial Reddit review."
         />
 
-        {/* ================= FAQ ================= */}
+        {/* ================= 14. FAQ ================= */}
         <section className="gx-section" id="faq">
           <div className="gx-wrap gx-faq-grid">
             <div className="gx-faq-intro">
@@ -710,6 +562,7 @@ export default function Page() {
           </div>
         </section>
 
+        {/* ================= 15. CONTACT ================= */}
         <section className="cta-section" id="contact">
           {" "}
           <div className="container">
@@ -739,30 +592,20 @@ export default function Page() {
                 <div className="gx-cta-facts">
                   {" "}
                   <div>
-                    
-                    <strong>
-                      {"Direct Email:"}
-                    </strong>
-                    {" "}
-                    <a href="mailto:hello@effixlabs.in">
-                      {"hello@effixlabs.in"}
-                    </a>
+                    <strong>{"Direct Email:"}</strong>{" "}
+                    <a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>
                   </div>
                   {" "}
                   <div>
-                    
-                    <strong>
-                      {"Response Time:"}
-                    </strong>
-                    {" Within 1 business day"}
+                    <strong>{"Location:"}</strong>{" Bengaluru, Karnataka"}
                   </div>
                   {" "}
                   <div>
-                    
-                    <strong>
-                      {"Privacy:"}
-                    </strong>
-                    {" We never share or sell your business information"}
+                    <strong>{"Response Time:"}</strong>{" Within 1 business day"}
+                  </div>
+                  {" "}
+                  <div>
+                    <strong>{"Privacy:"}</strong>{" We never share or sell your business information"}
                   </div>
                   {" "}
                 </div>

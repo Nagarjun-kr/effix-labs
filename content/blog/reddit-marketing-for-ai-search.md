@@ -108,4 +108,4 @@ Skip it if you can't be open about who is posting. Skip it if nobody discusses y
 
 Reddit will not replace your website or your SEO. It adds the one thing they can't: real people talking about you in public. Done openly and with patience, Reddit marketing for AI search gives AI tools more accurate material to work with.
 
-Effix Labs runs Reddit work end to end, from research to monthly reporting, using disclosed accounts that you own. [Talk to us about Reddit marketing](/contact) or start with the [free visibility audit](/#audit) on our home page. Effix Labs is independent and not affiliated with Reddit, Inc.
+Effix Labs is a [Reddit marketing agency](/services/reddit-marketing) that runs Reddit work end to end, from research to monthly reporting, using disclosed accounts that you own. [Talk to us about Reddit marketing](/contact) or start with the [free visibility audit](/#audit) on our home page. Effix Labs is independent and not affiliated with Reddit, Inc.
