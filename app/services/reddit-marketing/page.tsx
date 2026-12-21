@@ -49,12 +49,6 @@ const SCRIPTS = [
 
 const FAQS: FaqItem[] = [
   {
-    q: "What are Reddit marketing services?",
-    a: [
-      "Reddit marketing services help a brand build visibility and trust on Reddit through subreddit research, helpful comments and posts, AMAs, Reddit Ads and reputation monitoring.",
-    ],
-  },
-  {
     q: "How much does Reddit marketing cost in India?",
     a: [
       "Our Reddit Visibility Starter plan starts at ₹9,999 a month. Larger retainers, with more subreddits, AMAs, a branded community or Reddit Ads, are priced after a free Reddit review.",
@@ -85,21 +79,9 @@ const FAQS: FaqItem[] = [
     ],
   },
   {
-    q: "Do you work with clients across India?",
-    a: [
-      "Yes. We're based in Bengaluru and work with brands across India, remotely or in person in Bengaluru where needed.",
-    ],
-  },
-  {
     q: "Can you run Reddit Ads for an Indian business?",
     a: [
       "Yes. We plan, write and manage Reddit Ads campaigns for Indian and international audiences, on their own or alongside organic work.",
-    ],
-  },
-  {
-    q: "Can you create and moderate a branded subreddit?",
-    a: [
-      "Yes. We set up a subreddit you own and moderate it under Reddit's Moderator Code of Conduct.",
     ],
   },
   {
@@ -124,12 +106,6 @@ const FAQS: FaqItem[] = [
     q: "How do I choose a Reddit marketing agency?",
     a: [
       "Ask to see their past threads and accounts, check that every account is disclosed, ask how they follow subreddit rules, and look for reporting on traffic and leads, not just upvotes. Avoid anyone who sells upvotes or aged accounts.",
-    ],
-  },
-  {
-    q: "Should I hire a Reddit marketing agency or do it in-house?",
-    a: [
-      "In-house works if someone on your team can spend time on Reddit every day and knows its culture. An agency makes sense when you need research, consistent posting and reporting without hiring for it.",
     ],
   },
   {
@@ -217,7 +193,7 @@ export default function Page() {
               {"Reddit "}<em>{"Marketing"}</em>{" Services in India"}
             </h1>
             <p className="gx-hero-lede">
-              {"Before people buy, they ask Reddit. Is this tool worth it? Which fintech app do you trust? Any good dentist in Indiranagar? Effix Labs is a Reddit marketing agency in Bengaluru that helps brands across India join those conversations honestly, from disclosed accounts you own, and turns helpful answers into traffic, leads and mentions in Google and AI search. No bots, no bought upvotes, no hidden brand accounts."}
+              {"Effix Labs offers Reddit marketing services in India for brands that want to be found where buyers ask for honest advice. We research the subreddits your customers use, answer their questions from a disclosed brand account that you own, and report what that brings in: visits, leads and mentions in Google and AI search. We follow Reddit's rules and each community's rules, and we never use bots, bought upvotes or hidden accounts."}
             </p>
             <p className="gx-hero-trust">{"Plans from ₹9,999 a month."}</p>
             <div className="gx-hero-ctas">
