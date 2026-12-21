@@ -120,6 +120,36 @@ const FAQS: FaqItem[] = [
       "You get a monthly report covering mentions, sentiment, referral traffic, leads where they can be tracked, and AI search citations.",
     ],
   },
+  {
+    q: "How do I choose a Reddit marketing agency?",
+    a: [
+      "Ask to see their past threads and accounts, check that every account is disclosed, ask how they follow subreddit rules, and look for reporting on traffic and leads, not just upvotes. Avoid anyone who sells upvotes or aged accounts.",
+    ],
+  },
+  {
+    q: "Should I hire a Reddit marketing agency or do it in-house?",
+    a: [
+      "In-house works if someone on your team can spend time on Reddit every day and knows its culture. An agency makes sense when you need research, consistent posting and reporting without hiring for it.",
+    ],
+  },
+  {
+    q: "Do you use aged or high-karma accounts?",
+    a: [
+      "No. Bought or rented accounts are a common reason brands get banned. We build karma on your own disclosed brand account through genuinely useful posts and replies.",
+    ],
+  },
+  {
+    q: "Can you remove negative Reddit threads from Google?",
+    a: [
+      "Usually not. Only Reddit or a subreddit's moderators can remove a post, and only if it breaks the rules. We respond openly, report posts that break the rules, and help accurate, useful threads about your brand rank alongside it.",
+    ],
+  },
+  {
+    q: "Is Reddit marketing worth it for small businesses?",
+    a: [
+      "It can be, if your buyers already ask questions on Reddit. Our Starter plan at ₹9,999 a month is built for small teams that want to test it.",
+    ],
+  },
 ];
 
 const ORG_LD = {
@@ -534,6 +564,20 @@ export default function Page() {
           ]}
           footnote="All work uses disclosed accounts owned by your brand. Full monthly pricing is scoped after an initial Reddit review."
         />
+
+        {/* ================= REDDIT MARKETING GUIDES ================= */}
+        <section className="gx-section" id="guides" style={{ paddingBottom: 0 }}>
+          <div className="gx-wrap">
+            <div className="gx-head gx-head-left">
+              <span className="gx-label">{"Guides"}</span>
+              <h2 className="gx-h2">{"Reddit marketing "}<em>{"guides"}</em></h2>
+            </div>
+            <div className="gx-related">
+              {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+              <a href="/blog/reddit-marketing-for-ai-search"><span aria-hidden="true">{"01"}</span>{"How Does Reddit Marketing Help Brands Appear in AI Search"}<i aria-hidden="true"><bdi data-t={"→"}></bdi></i></a>
+            </div>
+          </div>
+        </section>
 
         {/* ================= 14. FAQ ================= */}
         <section className="gx-section" id="faq">
