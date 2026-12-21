@@ -24,7 +24,10 @@ RewriteRule ^services/google-business-profile-growth(\.html|/index\.html|/)?$ /s
 RewriteRule ^services/reddit-quora-(visibility|marketing)(\.html|/index\.html|/)?$ /services/reddit-marketing [R=301,L]
 RewriteRule ^services/ai(-assisted)?-blog-seo(\.html|/index\.html|/)?$ /services/content-writing [R=301,L]
 RewriteRule ^services/ai-search-visibility(\.html|/index\.html|/)?$ /services/seo-aeo-services [R=301,L]
+RewriteRule ^services/seo-aeo(\.html|/index\.html|/)?$ /services/seo-aeo-services [R=301,L]
 RewriteRule ^services/([a-z-]+)/index\.html$ /services/$1 [R=301,L]
+# Case study alias -> /casestudy/
+RewriteRule ^case-study(/.*)?$ /casestudy/$1 [R=301,L]
 # Old address of the SEO audit tool page
 RewriteRule ^seo-agency(/(.*))?$ /seo-audit-tool/$2 [R=301,L]
 
