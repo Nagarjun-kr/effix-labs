@@ -23,7 +23,9 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
   const posts = getPosts();
-  const topics = CATEGORIES.map((c) => ({ slug: c.slug, name: c.name, count: posts.filter((p) => p.category === c.slug).length }));
+  const topics = CATEGORIES
+    .map((c) => ({ slug: c.slug, name: c.name, count: posts.filter((p) => p.category === c.slug).length }))
+    .filter((t) => t.count > 0);
 
   const ld = ldString({
     "@context": "https://schema.org",

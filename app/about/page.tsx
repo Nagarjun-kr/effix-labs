@@ -123,7 +123,7 @@ export default function AboutPage() {
                 <p className="wx-first">I’m Nagarjun, the founder of Effix Labs. I came into this work through search: how people look for things, what Google decides to show them, and why some businesses get picked while equally good ones stay invisible. The more I learned about SEO and performance marketing, the clearer one pattern became. Visibility rarely depends on how good a business is. It depends on whether that business is clear, consistent and present in the places people actually look.</p>
                 <p>Search has never been new to me: I grew up with search, online communities and now AI tools as a normal part of everyday decisions. I don’t treat them as trends to sell. I treat them as the new front door of every business.</p>
                 <blockquote>“I built every page, every service and Effix Discover myself, because I wanted Effix Labs to show what it believes, not just say it.”</blockquote>
-                <p>Building Effix Labs has meant long nights of writing, designing, testing and rebuilding. Every page on this website, every service and the free Effix Discover tool came out of that work.</p>
+                <p>Building Effix Labs has meant long nights of writing, designing, testing and rebuilding. Every page on this website, every service and the free Effix Discover tool came out of that work. Every client engagement is led directly by Nagarjun, working alongside vetted specialist writers and editors when content or research calls for extra hands.</p>
               </div>
             </div>
           </div>

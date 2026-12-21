@@ -129,6 +129,17 @@ const HOME_FAQS: FaqItem[] = [
     ]
   },
   {
+    "q": "How much do Effix Labs services cost?",
+    "a": [
+      "Monthly retainers start at ₹7,999/month for Google Business Profile optimisation and content writing, ₹9,999/month for Reddit marketing, and ₹10,000/month for SEO & AEO services. Custom websites start at ₹10,000 one-time. See our ",
+      {
+        "text": "services overview",
+        "href": "/services"
+      },
+      " for full details."
+    ]
+  },
+  {
     "q": "How do I contact Effix Labs?",
     "a": [
       "Email ",
@@ -502,7 +513,7 @@ export default function Page() {
                 </div>
                 {" "}
                 <p className="services-subheading-editorial">
-                  {"Five ways we help you get found."}
+                  {"Five ways we help you get found. Plans start at ₹7,999/month."}
                 </p>
                 {" "}
                 <div className="services-scroll-indicator" id="servicesScrollIndicator" aria-hidden="true">

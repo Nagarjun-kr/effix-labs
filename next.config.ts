@@ -8,6 +8,7 @@ const dupes: Record<string, string> = {
   "ai-blog-seo": "content-writing",
   "ai-assisted-blog-seo": "content-writing",
   "ai-search-visibility": "seo-aeo-services",
+  "seo-aeo": "seo-aeo-services",
 };
 const services = [
   "google-business-profile",
@@ -35,6 +36,7 @@ const nextConfig: NextConfig = {
 async function redirects() {
     const r = [
       { source: "/index.html", destination: "/", permanent: true },
+      { source: "/case-study", destination: "/casestudy/", permanent: true },
       ...Object.entries(dupes).flatMap(([from, to]) => [
         { source: `/services/${from}`, destination: `/services/${to}`, permanent: true },
         { source: `/services/${from}.html`, destination: `/services/${to}`, permanent: true },

@@ -15,13 +15,13 @@ cover: /images/blog/google-december-2026-core-update-cover.webp
 cover_alt: "Google December 2026 Core Update: Your 2027 SEO Plan"
 author: Effix Labs
 date: "2026-12-12T09:00:00Z"
-updated: "2026-12-12T09:00:00Z"
+updated: "2026-12-22T00:40:00Z"
 draft: false
 takeaways:
   - "Do not wait for this update to begin. Save your numbers today and make your best pages answer long, real questions in full."
 faq:
   - q: "Has the Google December 2026 core update started?"
-    a: "Not as of December 12. Google announced it on November 24 and said it is scheduled for December. It will post a rollout note on the Search Status Dashboard when it begins."
+    a: "Yes. Google's December 2026 core update ran from December 2 to December 18, 2026, taking 16 days to complete on the Search Status Dashboard."
   - q: "What is the December core update about?"
     a: "Google says it improves how its systems understand and rank content, including longer and more complex questions. It also improves personalized results for people with personalization turned on."
   - q: "Is a core update the same as a spam update?"
@@ -51,16 +51,16 @@ sources:
     url: "https://keywordseverywhere.com/news/google-algorithm-updates/december-2026-core-update/"
 ---
 
-The Google December 2026 core update is on its way, but it has not started yet. This post keeps two things apart: what Google confirmed and what we think. It also gives you a plan you can finish before the new year.
+The Google December 2026 core update ran from December 2 to December 18, 2026. This post keeps two things apart: what Google confirmed and what we think. It also gives you a plan you can finish before the new year.
 
 ## Update Log
 
 We keep this section current. Dates come from Google's [Search Status Dashboard](https://status.search.google.com/).
 
-- **December 12, 2026:** Announced but not started. Latest reports show no rollout note yet.
-- **Rollout start:** Not posted yet.
-- **Rollout end:** Not posted yet.
-- **What we saw:** We will add real data here after the rollout ends.
+- **December 18, 2026:** Rollout completed after 16 days.
+- **Rollout start:** December 2, 2026 (retroactively posted on the dashboard on December 16).
+- **Rollout end:** December 18, 2026.
+- **What we saw:** A separate spam update also ran concurrently on December 8 and 9, 2026.
 
 ## What Google Confirmed About This Update
 
