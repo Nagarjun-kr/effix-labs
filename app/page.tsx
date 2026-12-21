@@ -105,7 +105,7 @@ const HOME_FAQS: FaqItem[] = [
     "a": [
       "Through clearly identified accounts, with client relationships disclosed and each community’s rules followed. We focus on useful, relevant answers and never use undisclosed promotion. See our ",
       {
-        "text": "Reddit marketing",
+        "text": "Reddit marketing services in India",
         "href": "/services/reddit-marketing"
       },
       " approach."
@@ -557,7 +557,7 @@ export default function Page() {
                   </a>
                   {" "}
                   {" "}
-                  <a href="/services/reddit-marketing" className="service-artwork-card" data-index="1" data-service-id="reddit-quora" aria-label="Reddit Marketing">
+                  <a href="/services/reddit-marketing" className="service-artwork-card" data-index="1" data-service-id="reddit-quora" aria-label="Reddit marketing services in India">
                     {" "}
                     <div className="service-poster-wrapper">
                       {" "}
@@ -576,7 +576,7 @@ export default function Page() {
                     <div className="visually-hidden" style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", border: "0" }}>
                       {" "}
                       <h3>
-                        {"Reddit Marketing"}
+                        {"Reddit marketing services in India"}
                       </h3>
                       {" "}
                       <p>
@@ -1873,7 +1873,7 @@ export default function Page() {
                 {" "}
                 <li>
                   <a href="/services/reddit-marketing">
-                    {"Reddit Marketing"}
+                    {"Reddit marketing services in India"}
                   </a>
                 </li>
                 {" "}
