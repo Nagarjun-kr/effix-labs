@@ -80,7 +80,7 @@ Google’s free blog tool, quick to set up. Body links are often reported as dof
 
 ### 5. [Substack](https://substack.com/)
 
-Free to publish articles and newsletters. A November 2026 check found body links without nofollow, while comment and Notes links carried it.
+Free to publish articles and email newsletters with a built-in reader network. A November 2026 check found body links on established publications without `nofollow`, while comment and Notes links carried it. Note that brand-new or unverified Substack accounts often receive temporary `rel="nofollow"` tags as an anti-spam filter until the publication builds trust, so always inspect your live post before counting on link equity.
 
 ### 6. [LinkedIn Articles](https://www.linkedin.com/article/new/)
 
