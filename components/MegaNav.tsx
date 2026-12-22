@@ -172,7 +172,7 @@ export default function MegaNav({ current, hideBelow = 1000 }: { current?: "abou
       <ul className="mm-list">
         <li><a href="/about" className="mm-link" aria-current={current === "about" ? "page" : undefined} onPointerEnter={() => hide(90)}>About</a></li>
         <li><a href="/blog" className="mm-link" aria-current={current === "blog" ? "page" : undefined} onPointerEnter={() => hide(90)}>Blog</a></li>
-        {trigger("services", "/#services", "Services")}
+        {trigger("services", "/services", "Services")}
         {trigger("work", "/casestudy/", "Work")}
         <li><a href="/contact" className="mm-link" aria-current={current === "contact" ? "page" : undefined} onPointerEnter={() => hide(90)}>Contact</a></li>
       </ul>

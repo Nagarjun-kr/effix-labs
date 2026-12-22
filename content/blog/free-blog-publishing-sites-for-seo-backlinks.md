@@ -54,9 +54,9 @@ The tag is only half the story. A link on a page real people read beats a dofoll
 | [LiveJournal](https://www.livejournal.com/) | 59 | 67 | 1% | Test it |
 | [Blogger](https://www.blogger.com/) | 92 | 85 | 1% | Often dofollow |
 | [Substack](https://substack.com/) | 92 | 78 | 7% | Body links often dofollow |
-| [WriteUpCafe](https://writeupcafe.com/) | 62 | 55 | 2% | Test it |
-| [LivePositively](https://www.livepositively.com/) | 60 | 56 | n/a | Test it |
-| [SooperArticles](https://www.sooperarticles.com/) | 63 | 56 | 3% | Test it |
+| [LinkedIn Articles](https://www.linkedin.com/article/new/) | 99 | 84 | 1% | Nofollow |
+| [Hashnode](https://hashnode.com/) | 81 | 65 | 2% | Mixed (Test it) |
+| [Quora (Spaces & Posts)](https://www.quora.com/) | 93 | 78 | 1% | Nofollow / UGC |
 | [DEV](https://dev.to/) | 84 | 69 | 1 to 5% | Mixed |
 | [Zupyak](https://www.zupyak.com/) | 54 | 52 | 8% | Test it |
 
@@ -82,17 +82,17 @@ Google’s free blog tool, quick to set up. Body links are often reported as dof
 
 Free to publish articles and newsletters. A November 2026 check found body links without nofollow, while comment and Notes links carried it.
 
-### 6. [WriteUpCafe](https://writeupcafe.com/)
+### 6. [LinkedIn Articles](https://www.linkedin.com/article/new/)
 
-Free publishing for general articles. Free accounts allow 5 write-ups a month, so save it for your best pieces.
+Any [LinkedIn](https://www.linkedin.com/) member can publish long-form articles directly from their personal profile or company page. Links inside the article body carry a `nofollow` tag, so they will not pass direct PageRank. However, LinkedIn articles rank quickly in Google for brand and niche queries, sit right next to your professional credentials, and give AI search engines strong entity signals about who you are and what your business does.
 
-### 7. [LivePositively](https://www.livepositively.com/)
+### 7. [Hashnode](https://hashnode.com/)
 
-Free contributor publishing, but editors review every post. Write something useful in a calm, clear tone, not a sales pitch.
+[Hashnode](https://hashnode.com/) is a free blogging platform built for tech, SaaS, and digital product writers. You can publish on a free `hashnode.dev` subdomain or connect a custom domain for free. Link attributes vary depending on account trust and domain setup, so inspect your live post to check them. It also supports canonical URLs out of the box, making it safe for syndicating technical tutorials or case studies without creating duplicate-content issues.
 
-### 8. [SooperArticles](https://www.sooperarticles.com/)
+### 8. [Quora (Spaces & Posts)](https://www.quora.com/)
 
-Free sign-up and a simple editor. Editors review each article first. Publishing usually takes one to two weeks.
+[Quora](https://www.quora.com/) lets you publish standalone blog-style posts inside dedicated topic Spaces alongside answering reader questions. Outbound links carry `rel="nofollow ugc"`, meaning they act as hints rather than ranking shortcuts. Still, Quora threads frequently appear in Google search results and get cited heavily by AI assistants, making it one of the highest-leverage platforms for referral traffic and brand discovery.
 
 ### 9. [DEV](https://dev.to/)
 
@@ -107,10 +107,10 @@ Free community publishing with a B2B lean. Sign up with email or Google. Good fo
 These five bonus sites give you more places to be found. Readers can spot your name and click through. AI crawlers can find a trusted page that names your brand and what you do. Even nofollow links can help with that. Run the link test on each.
 
 - **[WordPress.com](https://wordpress.com/):** Free site on a wordpress.com address, with ads shown. Link rules vary, so test them. DA 94, PA 81.
-- **[LinkedIn Articles](https://www.linkedin.com/):** Any member can publish. Links are nofollow, but the post sits beside your name and company. DA 99, PA 84, spam 1%.
-- **[Hashnode](https://hashnode.com/):** Free plan for tech and product posts on a hashnode.dev address. Link tags are reported as mixed, so test it. DA 81, PA 65, spam 2%.
 - **[HackerNoon](https://hackernoon.com/):** Free for individuals, with human editor review. Brands pay for brand posts, so write as a person. DA 83, PA 67, spam 3%.
 - **[Vocal Media](https://vocal.media/):** Free creator account for story-style writing. You need to connect Stripe to publish. DA 77, PA 62, spam 8%.
+- **[GitHub Pages / Gists](https://pages.github.com/):** Free hosting for technical guides, checklists, and open-source resources on a high-authority domain (DA 96).
+- **[Behance](https://www.behance.net/) / [Dribbble](https://dribbble.com/) (Project Case Studies):** Ideal if your blog post includes visual workflows, UI designs, or infographics you can embed as a visual case study with a link back to your full guide.
 
 ## How to Use Free Blog Publishing Sites Without Hurting Your SEO
 

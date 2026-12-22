@@ -23,7 +23,7 @@ export function SiteNav({ current }: { current?: "about" | "blog" | "contact" })
         <nav aria-label="Mobile">
           <a href="/about" aria-current={current === "about" ? "page" : undefined}>About</a>
           <a href="/blog" aria-current={current === "blog" ? "page" : undefined}>Blog</a>
-          <a href="/#services">Services</a>
+          <a href="/services">Services</a>
           <a href="/casestudy/">Case Study</a>
           <a href="/seo-audit-tool/">SEO Audit Platform</a>
           <a href="/contact" aria-current={current === "contact" ? "page" : undefined}>Contact</a>

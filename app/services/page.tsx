@@ -5,7 +5,7 @@ import { ORG_ID, SITE_URL, ldString, webPageLd } from "@/lib/site";
 import { SiteFooter, SiteNav } from "../about/chrome";
 import "../about/about.css";
 
-const TITLE = "Digital Marketing, SEO & AEO Services in India | Effix Labs";
+const TITLE = "Digital Marketing Services and Pricing | Effix Labs";
 const DESC =
   "Explore Effix Labs services: Google Business Profile optimisation, Reddit marketing, SEO & AEO, content writing, and website design & development. Plans from ₹7,999/month.";
 const URL = `${SITE_URL}/services`;
@@ -47,7 +47,7 @@ const SERVICES = [
   {
     href: "/services/seo-aeo-services",
     title: "SEO & AEO Services",
-    price: "From ₹10,000 / month",
+    price: "SEO from ₹10,000/mo · With AEO from ₹15,000/mo",
     text: "Rank higher on Google and get cited when people ask AI tools like ChatGPT and Perplexity.",
     icon: "seo" as const,
   },
@@ -101,7 +101,7 @@ export default function ServicesPage() {
             <div className="ab-hero-in">
               <span className="ab-label">Services</span>
               <h1>
-                Five ways we help you <em>get found</em>
+                Our Services and <em>Pricing</em>
               </h1>
               <p className="ab-lede">
                 Led directly by founder Nagarjun alongside vetted specialist writers and editors, every service starts with evidence of where your brand shows up today.

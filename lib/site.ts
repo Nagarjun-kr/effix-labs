@@ -50,6 +50,12 @@ export function organizationLd(): Json {
     logo: ORG.logo,
     image: ORG.logo,
     email: ORG.email,
+    founder: {
+      "@type": "Person",
+      name: "Nagarjun",
+      url: `${SITE_URL}/about`,
+      sameAs: "https://www.linkedin.com/in/nagarjuna-k-r-977ba1329/",
+    },
     telephone: ORG.telephone,
     address: clean({ "@type": "PostalAddress", ...ORG.address }),
     areaServed: [
