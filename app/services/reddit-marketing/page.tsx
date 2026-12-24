@@ -590,7 +590,7 @@ export default function Page() {
               <div><span className="gx-why-n" aria-hidden="true">{"04"}</span><h3 className="gx-h3">{"Connected to search"}</h3><p className="gx-p-sm">{"Reddit work linked with "}<a href="/services/seo-aeo-services">{"SEO & AEO"}</a>{", "}<a href="/services/content-writing">{"content"}</a>{" and "}<a href="/services/google-business-profile">{"local visibility"}</a>{"."}</p></div>
               <div><span className="gx-why-n" aria-hidden="true">{"05"}</span><h3 className="gx-h3">{"Honest reporting"}</h3><p className="gx-p-sm">{"We report what we can measure, and say so when we can’t."}</p></div>
             </div>
-            <p className="gx-disclaimer">{"You work directly with our founder, Nagarjun, on strategy and every key message."}</p>
+            <p className="gx-disclaimer">{"Our founder, Nagarjun, leads your strategy and approves every key message, supported by a small team that handles research, monitoring and replies."}</p>
             <p className="gx-disclaimer">{"Effix Labs is an independent agency, not affiliated with or endorsed by Reddit, Inc."}</p>
           </div>
         </section>

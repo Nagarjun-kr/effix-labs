@@ -69,7 +69,7 @@ const FAQS: FaqItem[] = [
   {
     "q": "How are you different from other content agencies?",
     "a": [
-      "You see real ranking data, you approve every brief, every piece is edited and fact-checked by us, our plans show exactly what you get, and you work directly with the founder."
+      "You see real ranking data, you approve every brief, every piece is edited and fact-checked by us, our plans show exactly what you get, and you work directly with our founder, backed by a small team."
     ]
   },
   {
@@ -374,7 +374,7 @@ export default function Page() {
               </li>
               <li>
                 <h3><b>{"Never speaking to the person doing the work"}</b></h3>
-                <span>{"You work directly with our founder, Nagarjun."}</span>
+                <span>{"Our founder, Nagarjun, leads every project and is your main contact, supported by a small team of writers and editors."}</span>
               </li>
             </ul>
           </div>

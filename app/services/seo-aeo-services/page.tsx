@@ -12,14 +12,14 @@ import "../reddit-marketing/rm.css";
 import "./sa.css";
 
 export const metadata: Metadata = {
-  "title": "SEO & AEO Services in India | Effix Labs",
-  "description": "Rank higher on Google and get cited in AI answers. Effix Labs delivers technical SEO, structured data and answer-ready content. Start with a free audit.",
+  "title": "SEO & AEO Services for US & Indian Businesses | Effix Labs",
+  "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page, earned link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/seo-aeo-services"
   },
   "openGraph": {
-    "title": "SEO & AEO Services in India | Effix Labs",
-    "description": "Rank higher on Google and get cited in AI answers. Effix Labs delivers technical SEO, structured data and answer-ready content. Start with a free audit.",
+    "title": "SEO & AEO Services for US & Indian Businesses | Effix Labs",
+    "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page, earned link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
     "url": "https://effixlabs.in/services/seo-aeo-services",
     "type": "website",
     "images": [
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "SEO & AEO Services in India | Effix Labs",
-    "description": "Rank higher on Google and get cited in AI answers. Effix Labs delivers technical SEO, structured data and answer-ready content. Start with a free audit.",
+    "title": "SEO & AEO Services for US & Indian Businesses | Effix Labs",
+    "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page, earned link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
     "images": [
       "https://effixlabs.in/images/services/service-03-seo-aeo.jpg"
     ]
@@ -60,12 +60,6 @@ const FAQS: FaqItem[] = [
     ]
   },
   {
-    "q": "Do you offer SEO & AEO services in Bangalore?",
-    "a": [
-      "Yes. Effix Labs works with startups, SaaS companies, clinics, real estate firms, D2C brands and local businesses in Bangalore (Bengaluru), and we can meet in person where needed. We also work with businesses across India and abroad."
-    ]
-  },
-  {
     "q": "How long do SEO & AEO take to show results?",
     "a": [
       "Technical fixes and content updates can show early movement within weeks, but meaningful ranking and citation gains usually take three to six months, depending on your site, competition and how much content needs work."
@@ -86,7 +80,39 @@ const FAQS: FaqItem[] = [
   {
     "q": "How much do SEO & AEO services cost?",
     "a": [
-      "Core SEO services start at ₹10,000 per month. If you want Answer Engine Optimisation (AEO) included for AI search visibility across Google AI Overviews, ChatGPT and Perplexity, it is an additional ₹5,000 per month (₹15,000 per month combined). Larger sites or competitive markets are scoped after reviewing your website."
+      "SEO Foundation is $499 a month for US businesses or ₹14,999 a month for Indian businesses. SEO + AEO is $699 or ₹19,999 a month. Larger sites and competitive markets are quoted after we review your website."
+    ]
+  },
+  {
+    "q": "Do you work with US businesses?",
+    "a": [
+      "Yes. We work remotely with US businesses. Email us at ",
+      { "text": "hello@effixlabs.in", "href": "mailto:hello@effixlabs.in" },
+      ", and you can book a Google Meet call with our founder whenever you need one. US clients pay by PayPal."
+    ]
+  },
+  {
+    "q": "Why are you cheaper than US SEO agencies?",
+    "a": [
+      "We're based in India, so our costs are lower. The work follows the same standards: technical fixes, useful content, earned links and honest monthly reporting."
+    ]
+  },
+  {
+    "q": "Is link building included?",
+    "a": [
+      "Yes. SEO Foundation includes 5 quality citations or profile links a month. SEO + AEO adds one guest article or earned mention a month on a relevant site."
+    ]
+  },
+  {
+    "q": "Do you buy backlinks?",
+    "a": [
+      "No. Buying links breaks Google's spam policies and can get your site demoted. We only build links through real listings, useful guest content and genuine mentions."
+    ]
+  },
+  {
+    "q": "Do you work with businesses across India?",
+    "a": [
+      "Yes. We work with businesses across India and can meet in person in Bengaluru when it helps."
     ]
   }
 ];
@@ -109,47 +135,63 @@ const SERVICE_LD = {
       "name": "India"
     },
     {
-      "@type": "City",
-      "name": "Bengaluru",
-      "alternateName": "Bangalore",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Karnataka"
-      }
-    },
-    {
-      "@type": "Place",
-      "name": "Worldwide"
+      "@type": "Country",
+      "name": "United States"
     }
   ],
-  "description": "SEO & AEO services for businesses across India and Bangalore (Bengaluru): technical SEO and AI crawlability, keyword and question research, answer-first content optimisation, schema markup, entity and authority building, and rank and AI visibility tracking across Google, AI Overviews, ChatGPT, Perplexity, Gemini and Bing.",
+  "description": "SEO & AEO services for businesses in the United States and India: technical SEO, on-page optimisation, earned link building and AI search visibility across Google, AI Overviews, ChatGPT, Perplexity, Gemini and Bing.",
   "url": "https://effixlabs.in/services/seo-aeo-services",
   "offers": [
     {
       "@type": "Offer",
-      "name": "Core SEO Services",
-      "priceCurrency": "INR",
-      "price": "10000",
+      "name": "SEO Foundation (US)",
+      "priceCurrency": "USD",
+      "price": "499",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "priceCurrency": "INR",
-        "price": "10000",
+        "priceCurrency": "USD",
+        "price": "499",
         "unitText": "MONTH"
       },
       "url": "https://effixlabs.in/services/seo-aeo-services#pricing"
     },
     {
       "@type": "Offer",
-      "name": "SEO + AEO Combined",
+      "name": "SEO Foundation (India)",
       "priceCurrency": "INR",
-      "price": "15000",
+      "price": "14999",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
         "priceCurrency": "INR",
-        "price": "15000",
+        "price": "14999",
         "unitText": "MONTH"
       },
-      "description": "Core SEO starting at ₹10,000/month plus ₹5,000/month AEO add-on.",
+      "url": "https://effixlabs.in/services/seo-aeo-services#pricing"
+    },
+    {
+      "@type": "Offer",
+      "name": "SEO + AEO (AI Search) (US)",
+      "priceCurrency": "USD",
+      "price": "699",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "priceCurrency": "USD",
+        "price": "699",
+        "unitText": "MONTH"
+      },
+      "url": "https://effixlabs.in/services/seo-aeo-services#pricing"
+    },
+    {
+      "@type": "Offer",
+      "name": "SEO + AEO (AI Search) (India)",
+      "priceCurrency": "INR",
+      "price": "19999",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "priceCurrency": "INR",
+        "price": "19999",
+        "unitText": "MONTH"
+      },
       "url": "https://effixlabs.in/services/seo-aeo-services#pricing"
     }
   ]
@@ -202,13 +244,13 @@ export default function Page() {
             </h1>
             <p className="gx-hero-sub">{"Rank on Google. Get cited in AI answers."}</p>
             <p className="gx-hero-lede">
-              {"People now search in two places: classic Google results and AI answers from Google’s AI Overviews, ChatGPT, Perplexity and Gemini. Effix Labs provides SEO & AEO services that make your business easy to find, easy to understand and easy to recommend in both, for brands across India and in Bangalore."}
+              {"People now search in two places: classic Google results and AI answers from Google's AI Overviews, ChatGPT, Perplexity and Gemini. Effix Labs provides SEO & AEO services for businesses in the United States and India, covering technical SEO, on-page optimisation, earned link building and AI search visibility, so your business is easy to find, understand and recommend."}
             </p>
             <div className="gx-hero-ctas">
               <a href="#contact" className="gx-btn gx-btn-dark">{"Talk to us"}<span aria-hidden="true">{" →"}</span></a>
               <a href="#lanes" className="gx-btn gx-btn-ghost">{"See how it works"}</a>
             </div>
-            <p className="gx-hero-trust">{"Technical SEO · Answer-first content · Schema · AI visibility tracking"}</p>
+            <p className="gx-hero-trust">{"Plans from $499 a month (US) or ₹14,999 a month (India)."}</p>
           </div>
 
           {/* Hero banner — emerald radar scene (visual left, copy right) */}
@@ -238,6 +280,72 @@ export default function Page() {
                 <a href="#lanes" className="sa-b-btn">{"See how it works"}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"></path></svg></a>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* ================= PROOF ================= */}
+        <section className="gx-section gx-tint" id="proof">
+          <div className="gx-wrap">
+            <div className="gx-head">
+              <span className="gx-label sa-label">{"Proof"}</span>
+              <h2 className="gx-h2">{"Our own site ranks. "}<em>{"Here's the proof."}</em></h2>
+              <p className="gx-lead">{"We use the same process on our own website. These numbers are from our Google Search Console (last 3 months, to December 2026)."}</p>
+            </div>
+            <div className="gx-table-wrap" role="region" aria-label="Google Search Console rankings for Effix Labs pages" tabIndex={0}>
+              <table className="gx-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{"Page"}</th>
+                    <th scope="col">{"Search term"}</th>
+                    <th scope="col">{"Average Google position"}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>{"Homepage"}</td>
+                    <td data-label="Search term">{"all search terms"}</td>
+                    <td data-label="Average Google position">{"4.6 (18.1% click rate)"}</td>
+                  </tr>
+                  <tr>
+                    <td>{"Blog: Google December 2026 core update"}</td>
+                    <td data-label="Search term">{"dec core update"}</td>
+                    <td data-label="Average Google position">{"5.2"}</td>
+                  </tr>
+                  <tr>
+                    <td>{"Blog: Google December 2026 core update"}</td>
+                    <td data-label="Search term">{"google december core update"}</td>
+                    <td data-label="Average Google position">{"6.3"}</td>
+                  </tr>
+                  <tr>
+                    <td>{"Blog: Reddit marketing for AI search"}</td>
+                    <td data-label="Search term">{"reddit marketing for ai search"}</td>
+                    <td data-label="Average Google position">{"8.8"}</td>
+                  </tr>
+                  <tr>
+                    <td>{"Service page: Content writing"}</td>
+                    <td data-label="Search term">{"all search terms"}</td>
+                    <td data-label="Average Google position">{"8.6"}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="gx-table-wrap" style={{ marginTop: "20px" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/services/search-console-top-pages.webp"
+                alt="Google Search Console showing Effix Labs' top pages with their clicks, impressions and average Google positions."
+                width={2000}
+                height={604}
+                loading="lazy"
+                decoding="async"
+                style={{ display: "block", width: "100%", height: "auto" }}
+              />
+            </div>
+            <p className="gx-source">
+              {"Our first website went from zero to over 300 Google impressions within 4 weeks of foundational SEO work. "}
+              <a href="/casestudy/">{"See the case study"}</a>
+            </p>
+            <p className="gx-source">{"These are results on our own sites. Your results depend on your website, your competition and your market, so we never promise a fixed position. What we do promise is the same process and honest numbers every month."}</p>
           </div>
         </section>
 
@@ -307,9 +415,10 @@ export default function Page() {
             <div className="sa-services">
               <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"></path><path d="M9 12l2 2 4-4"></path></svg></span><h3>{"Technical SEO & AI crawlability"}</h3><p>{"Site speed, indexing, crawl errors, mobile experience and clean HTML, plus checking that search and AI crawlers can reach your key pages. See "}<a className="rm-ext" href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener noreferrer">{"robots.txt"}</a>{" and "}<a className="rm-ext" href="https://platform.openai.com/docs/bots" target="_blank" rel="noopener noreferrer">{"OpenAI’s crawlers"}</a>{"."}</p></article>
               <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="6.5"></circle><path d="M20 20l-4-4"></path><path d="M9.5 9.2a1.8 1.8 0 1 1 2.3 1.7c-.5.2-.8.6-.8 1.1"></path></svg></span><h3>{"Keyword & question research"}</h3><p>{"The keywords people type and the questions they ask AI tools and “People also ask”, mapped to the right page."}</p></article>
-              <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d="M4 6h16M4 12h10M4 18h7"></path></svg></span><h3>{"Answer-first content optimisation"}</h3><p>{"Pages that lead with a direct answer, then the detail: headings, lists, tables and FAQs that both readers and AI can use. Written with our "}<a href="/services/content-writing">{"content writing"}</a>{" team."}</p></article>
-              <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d="M8 4L3 12l5 8M16 4l5 8-5 8"></path></svg></span><h3>{"Schema & structured data"}</h3><p>{"Organization, LocalBusiness, Service, FAQ, Product and Article markup so search engines understand your pages. See Google’s "}<a className="rm-ext" href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" target="_blank" rel="noopener noreferrer">{"structured data guide"}</a>{"."}</p></article>
+              <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d="M4 6h16M4 12h10M4 18h7"></path></svg></span><h3>{"Answer-first content optimisation"}</h3><p>{"Pages that lead with a direct answer, then the detail: headings, lists, tables and FAQs that both readers and AI can use. Written with our "}<a href="/services/content-writing">{"content writing service"}</a>{"."}</p></article>
+              <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d="M8 4L3 12l5 8M16 4l5 8-5 8"></path></svg></span><h3>{"Schema & structured data"}</h3><p>{"Organization, LocalBusiness, Service, Product, Article and Breadcrumb markup so search engines understand your pages. Structured data supports rich results in Google; no special markup is needed for AI features. See Google's "}<a className="rm-ext" href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" target="_blank" rel="noopener noreferrer">{"structured data guide"}</a>{"."}</p></article>
               <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="7" r="3"></circle><circle cx="5" cy="18" r="2.5"></circle><circle cx="19" cy="18" r="2.5"></circle><path d="M10.5 9.5L6.5 16M13.5 9.5l4 6.5M7.5 18h9"></path></svg></span><h3>{"Entity & authority building"}</h3><p>{"Consistent brand details across your site, profiles and directories, plus genuine mentions on trusted sites, "}<a href="/services/google-business-profile">{"Google Business Profile"}</a>{" and "}<a href="/services/reddit-marketing">{"Reddit SEO and AI search visibility"}</a>{"."}</p></article>
+              <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="7" r="3"></circle><circle cx="5" cy="18" r="2.5"></circle><circle cx="19" cy="18" r="2.5"></circle><path d="M10.5 9.5L6.5 16M13.5 9.5l4 6.5M7.5 18h9"></path></svg></span><h3>{"Off-page SEO & earned link building"}</h3><p>{"Quality business citations and profile links, plus guest articles and genuine mentions on relevant, trusted sites. We never buy links or use link farms, because paid links break Google's spam policies and can hurt your rankings."}</p></article>
               <article className="sa-svc"><span className="sa-svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d="M4 20h16"></path><path d="M7 16v-4M12 16V8M17 16V5"></path></svg></span><h3>{"Rank & AI visibility tracking"}</h3><p>{"Monthly reporting on rankings, clicks, AI citations and brand mentions, using "}<a className="rm-ext" href="https://search.google.com/search-console/about" target="_blank" rel="noopener noreferrer">{"Google Search Console"}</a>{" and prompt tracking across AI tools."}</p></article>
             </div>
           </div>
@@ -333,26 +442,24 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= BANGALORE ================= */}
+        {/* ================= US & INDIA ================= */}
         <section className="gx-section" id="bangalore">
           <div className="gx-wrap gx-split">
             <div>
-              <span className="gx-label sa-label">{"Local focus · Bangalore"}</span>
-              <h2 className="gx-h2">{"SEO & AEO services in "}<em>{"Bangalore"}</em></h2>
-              <p className="gx-p">{"Bangalore (Bengaluru) is one of India’s most competitive search markets. Startups, SaaS companies, clinics, real estate firms and D2C brands all compete for the same searches, and increasingly for the same AI recommendations."}</p>
-              <p className="gx-p">{"We help Bangalore businesses rank for local and national searches, appear in “near me” and map results, and get named when buyers ask AI tools for recommendations in the city."}</p>
+              <span className="gx-label sa-label">{"US & India"}</span>
+              <h2 className="gx-h2">{"SEO & AEO for "}<em>{"US and Indian businesses"}</em></h2>
+              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"For US businesses"}</h3>
+              <p className="gx-p">{"We help US startups, SaaS companies, local service businesses and online stores rank in Google and appear in AI answers, at a fraction of what many US agencies charge. We work remotely from India. Email us at "}<a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>{" and we'll reply within one business day, or book a Google Meet call with our founder, Nagarjun."}</p>
+              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"For Indian businesses"}</h3>
+              <p className="gx-p">{"We help startups, SaaS, fintech, D2C brands, clinics, real estate firms and professional services rank for local and national searches across India, and get named when buyers ask AI tools for recommendations."}</p>
             </div>
             <div className="gx-blr">
               <div className="gx-blr-card">
-                <span className="gx-label sa-label">{"Bangalore businesses we help"}</span>
-                <ul className="gx-blr-areas sa-areas" aria-label="Bangalore industries">
-                  <li>{"SaaS"}</li><li>{"Fintech"}</li><li>{"D2C brands"}</li><li>{"AI startups"}</li><li>{"Clinics"}</li><li>{"Real estate"}</li><li>{"Edtech"}</li><li>{"Restaurants"}</li><li>{"Professional services"}</li><li>{"…and more"}</li>
+                <span className="gx-label sa-label">{"Industries we work with"}</span>
+                <ul className="gx-blr-areas sa-areas" aria-label="Industries we work with">
+                  <li>{"SaaS"}</li><li>{"Fintech"}</li><li>{"D2C and ecommerce"}</li><li>{"AI startups"}</li><li>{"Clinics"}</li><li>{"Real estate"}</li><li>{"Edtech"}</li><li>{"Restaurants"}</li><li>{"Professional services"}</li><li>{"…and more"}</li>
                 </ul>
               </div>
-              <ul className="gx-blr-points">
-                <li><b>{"Local + national"}</b><span>{"Rank in Koramangala, Whitefield and HSR, and across India."}</span></li>
-                <li><b>{"Local AI recommendations"}</b><span>{"Clear entity details so AI tools recommend you for city searches."}</span></li>
-              </ul>
             </div>
           </div>
         </section>
@@ -365,35 +472,48 @@ export default function Page() {
             {
               badge: "Core SEO",
               name: "SEO Foundation",
-              price: "₹10,000",
-              unit: "/ month · starting",
-              summary: "Technical SEO, on-page optimisation and search console tracking to rank in Google.",
+              price: "$499 / ₹14,999",
+              unit: "/ month",
+              summary: "US: $499/month | India: ₹14,999/month",
               items: [
-                "Technical crawlability, indexing & Core Web Vitals checks",
-                "Keyword research & on-page title/meta optimisation",
-                "Internal linking & structured data basics",
-                "Monthly Google Search Console & ranking report",
+                "Technical SEO: crawlability, indexing and Core Web Vitals checks",
+                "Keyword research and on-page optimisation of titles, meta descriptions and headings",
+                "Internal linking and structured data",
+                "Off-page: 5 quality business citations or profile links a month",
+                "Monthly Google Search Console and ranking report",
               ],
-              ctaText: "Start with Core SEO →",
+              ctaText: "Start with SEO Foundation →",
             },
             {
-              badge: "SEO + ₹5,000 AEO Add-On",
+              badge: "SEO + AEO",
               name: "SEO + AEO (AI Search)",
-              price: "₹15,000",
-              unit: "/ month · starting",
-              summary: "Everything in Core SEO plus +₹5,000/month for Answer Engine Optimisation across AI tools.",
+              price: "$699 / ₹19,999",
+              unit: "/ month",
+              summary: "US: $699/month | India: ₹19,999/month",
               items: [
-                "Everything in Core SEO (₹10,000/month)",
-                "Answer-first content structuring & FAQ schema",
-                "Entity & citation optimisation for AI Overviews & ChatGPT",
-                "Monthly prompt tracking across ChatGPT, Perplexity & Gemini",
+                "Everything in SEO Foundation",
+                "Answer-first content structuring",
+                "Entity and citation optimisation for AI Overviews and ChatGPT",
+                "Off-page: 1 guest article or earned mention on a relevant site a month",
+                "Monthly prompt tracking across ChatGPT, Perplexity and Gemini",
               ],
               ctaText: "Get SEO + AEO →",
               highlight: true,
             },
           ]}
-          footnote="Want AEO added to an existing SEO plan? The AEO layer is +₹5,000/month. Larger sites are quoted after review."
+          footnote="Want AEO added to an existing SEO plan? The AEO layer is +$200/month (US) or +₹5,000/month (India). Larger sites and competitive markets are quoted after review. No long-term lock-in. You can stop anytime with 15 days' notice. US clients pay securely by PayPal."
         />
+
+        {/* ================= PRICING DISCLAIMER ================= */}
+        <section className="gx-section" id="pricing-disclaimer" style={{ paddingTop: 0, paddingBottom: "64px" }}>
+          <div className="gx-wrap">
+            <div className="gx-note" style={{ marginTop: 0 }}>
+              <p className="gx-p-sm">
+                <strong>{"Please note:"}</strong>{" Google and AI companies decide rankings and citations, so no one can guarantee a #1 position or an AI mention. Guest articles and mentions depend on each publisher's approval, so we can't guarantee placement on any specific site. We never buy links or use tactics that break Google's rules, and we report real progress every month, good or bad."}
+              </p>
+            </div>
+          </div>
+        </section>
 
         {/* ================= FAQ ================= */}
         <section className="gx-section sa-tint" id="faq">
@@ -437,15 +557,21 @@ export default function Page() {
                 </div>
                 {" "}
                 <h2 className="cta-title">
-                  {" Get Found on Google "}
+                  {" Get found on Google "}
                   <em>
-                    {"and in AI Answers."}
+                    {"and in AI answers"}
                   </em>
                   {" "}
                 </h2>
                 {" "}
                 <p className="cta-desc">
-                  {" Tell us about your website, your market and the searches you want to win. We’ll reply within one business day with our first observations and next steps. "}
+                  {" Tell us about your website, your market (US or India) and the searches you want to win. We'll reply within one business day with our first observations and next steps. "}
+                </p>
+                {" "}
+                <p className="cta-desc">
+                  {" Prefer email? Write to us at "}
+                  <a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>
+                  {". "}
                 </p>
                 {" "}
                 <div className="gx-cta-facts">
@@ -542,7 +668,7 @@ export default function Page() {
                     <option value="SEO and AEO">{"SEO & AEO together"}</option>
                     <option value="SEO only">{"SEO (Google rankings)"}</option>
                     <option value="AEO only">{"AEO (AI answers & citations)"}</option>
-                    <option value="Local SEO Bangalore">{"Local SEO in Bangalore"}</option>
+                    <option value="Local SEO">{"Local SEO"}</option>
                     <option value="Not sure yet">{"Not sure yet"}</option>
                   </select>
                   {" "}

@@ -14,14 +14,14 @@ import "./gb-banner.css";
 import "./gb-process.css";
 
 export const metadata: Metadata = {
-  "title": "Google Business Profile Optimisation | Effix Labs",
-  "description": "Help nearby customers find you on Google Search and Maps. Effix Labs optimises your Google Business Profile with real reviews and honest reporting.",
+  "title": "Google My Business (GMB) Optimisation Services in India | Effix Labs",
+  "description": "Google My Business (GMB) optimisation and management in India. Rank higher on Google Maps with genuine reviews, regular posts and honest reporting. From ₹7,999/month.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/google-business-profile"
   },
   "openGraph": {
-    "title": "Google Business Profile Optimisation | Effix Labs",
-    "description": "Help nearby customers find you on Google Search and Maps. Effix Labs optimises your Google Business Profile with real reviews and honest reporting.",
+    "title": "Google My Business (GMB) Optimisation Services in India | Effix Labs",
+    "description": "Google My Business (GMB) optimisation and management in India. Rank higher on Google Maps with genuine reviews, regular posts and honest reporting. From ₹7,999/month.",
     "url": "https://effixlabs.in/services/google-business-profile",
     "type": "website",
     "images": [
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Google Business Profile Optimisation | Effix Labs",
-    "description": "Help nearby customers find you on Google Search and Maps. Effix Labs optimises your Google Business Profile with real reviews and honest reporting.",
+    "title": "Google My Business (GMB) Optimisation Services in India | Effix Labs",
+    "description": "Google My Business (GMB) optimisation and management in India. Rank higher on Google Maps with genuine reviews, regular posts and honest reporting. From ₹7,999/month.",
     "images": [
       "https://effixlabs.in/images/services/service-01-gbp.jpg"
     ]
@@ -48,6 +48,24 @@ const SCRIPTS = [
 ];
 
 const FAQS: FaqItem[] = [
+  {
+    "q": "Is Google My Business the same as Google Business Profile?",
+    "a": [
+      "Yes. Google renamed Google My Business (GMB) to Google Business Profile in 2021. Many people still call it GMB, and it's the same free listing on Google Search and Maps."
+    ]
+  },
+  {
+    "q": "Do you offer GMB management services in India?",
+    "a": [
+      "Yes. We optimise and manage Google My Business profiles for businesses across India, from single shops and clinics to multi-location brands. Our Growth plan starts at ₹7,999 a month."
+    ]
+  },
+  {
+    "q": "How can I rank my business higher on Google Maps?",
+    "a": [
+      "Choose the most specific category, complete every part of your profile, keep your details consistent across the web, post updates regularly, and get genuine reviews and reply to all of them. Google also weighs distance from the searcher, which no one can control."
+    ]
+  },
   {
     "q": "Do you offer Google Business Profile optimisation services in Bengaluru?",
     "a": [
@@ -81,7 +99,7 @@ const FAQS: FaqItem[] = [
   {
     "q": "Why is my business not showing on Google Maps?",
     "a": [
-      "Common reasons are an unverified or suspended profile, a category that doesn’t match the search, incomplete information, inconsistent details across the web, or strong nearby competitors. Our audit shows which of these apply to you."
+      "Common reasons are an unverified or suspended profile, a category that doesn’t match the search, incomplete information, inconsistent details across the web, or strong nearby competitors. Our audit shows which of these apply to you. Improving these is how you rank higher on Google Maps over time."
     ]
   },
   {
@@ -117,7 +135,7 @@ const FAQS: FaqItem[] = [
   {
     "q": "How much do Google Business Profile optimisation services cost?",
     "a": [
-      "Google Business Profile optimisation and management starts at ₹7,999 per month for a single location, covering profile audit, category and service updates, review response support, regular posts and monthly reporting. Multi-location profiles or custom scopes are quoted after an initial review."
+      "Our Growth plan is ₹7,999 per month for a single location. It includes a full audit, 8 Google Posts a month, up to 10 new photos a month, a reply to every review and a monthly report. Multi-location profiles are quoted after an initial review."
     ]
   },
   {
@@ -167,7 +185,7 @@ const SERVICE_LD = {
       "price": "7999",
       "unitText": "MONTH"
     },
-    "description": "Starting at ₹7,999 per month for single-location Google Business Profile optimisation and management.",
+    "description": "₹7,999 per month for a single location: full profile audit, 8 Google Posts a month, up to 10 new photos a month, a reply to every review, edit monitoring and a monthly report.",
     "url": "https://effixlabs.in/services/google-business-profile#pricing"
   }
 };
@@ -217,9 +235,9 @@ export default function Page() {
             <h1 className="gx-hero-title">
               {"Google Business Profile "}<em>{"Optimisation"}</em>{" Services"}
             </h1>
-            <p className="gx-hero-sub">{"Get found where local customers are searching."}</p>
+            <p className="gx-hero-sub">{"Google My Business (GMB) optimisation to get found on Google Maps."}</p>
             <p className="gx-hero-lede">
-              {"Most people choose a local business without ever opening a website. They search, glance at the map, compare a few profiles and call. Effix Labs helps businesses in Bengaluru and across India make their Google Business Profile easier to find, easier to understand and easier to choose on Google Search and Maps."}
+              {"Most people choose a local business without ever opening a website. They search, glance at the map, compare a few profiles and call. Effix Labs helps businesses across India, from Bengaluru to every major city, make their Google Business Profile easier to find, easier to understand and easier to choose on Google Search and Maps."}
             </p>
             <div className="gx-hero-ctas">
               <a href="#contact" className="gx-btn gx-btn-dark">{"Talk to us"}<span aria-hidden="true">{" →"}</span></a>
@@ -282,7 +300,7 @@ export default function Page() {
           <div className="gx-wrap gx-split">
             <div>
               <span className="gx-label">{"What it is"}</span>
-              <h2 className="gx-h2">{"What is Google Business Profile "}<em>{"optimisation?"}</em></h2>
+              <h2 className="gx-h2">{"What is Google My Business (GMB) "}<em>{"optimisation?"}</em></h2>
             </div>
             <div className="gx-split-body">
               <p className="gx-statement">
@@ -405,6 +423,7 @@ export default function Page() {
             <div className="gx-head gx-head-left">
               <span className="gx-label">{"What’s included"}</span>
               <h2 className="gx-h2">{"Our Google Business Profile optimisation "}<em>{"services"}</em></h2>
+              <p className="gx-p" style={{ marginTop: "16px", maxWidth: "680px" }}>{"Google My Business was renamed Google Business Profile in 2021. Most people still call it GMB, and it's the same listing. Here's what our GMB management covers."}</p>
             </div>
             <ol className="gx-services">
               <li><span className="gx-svc-n" aria-hidden="true">{"01"}</span><h3 className="gx-svc-t">{"Full profile audit"}</h3><p>{"Every field reviewed against Google’s guidelines and against the competitors showing up for your most important searches."}</p></li>
@@ -412,11 +431,11 @@ export default function Page() {
               <li><span className="gx-svc-n" aria-hidden="true">{"03"}</span><h3 className="gx-svc-t">{"Category optimisation"}</h3><p>{"The most specific primary category and a small set of relevant additional categories, following Google’s guidance to use as few as possible."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"04"}</span><h3 className="gx-svc-t">{"Business information & NAP accuracy"}</h3><p>{"Name, address, phone, website, hours, special hours and service areas, kept consistent with your website and key directories."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"05"}</span><h3 className="gx-svc-t">{"Services, products & description"}</h3><p>{"A complete services list and a clear description written for customers, with no keyword stuffing, prices, promotions or links."}</p></li>
-              <li><span className="gx-svc-n" aria-hidden="true">{"06"}</span><h3 className="gx-svc-t">{"Photos, videos & visual content"}</h3><p>{"Genuine, high-quality photos of your premises, team, work and products, organised so customers know what to expect."}</p></li>
+              <li><span className="gx-svc-n" aria-hidden="true">{"06"}</span><h3 className="gx-svc-t">{"Photos, videos & visual content"}</h3><p>{"Genuine photos of your premises, team, work and products, organised so customers know what to expect. We never use stock or AI-generated photos on your profile."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"07"}</span><h3 className="gx-svc-t">{"Google Posts & profile updates"}</h3><p>{"Regular updates, offers and events that keep your profile active and give customers a reason to choose you now."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"08"}</span><h3 className="gx-svc-t">{"Review management support"}</h3><p>{"A simple, policy-compliant way to ask for reviews, plus professional replies to every review. We never buy, fake or incentivise reviews."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"09"}</span><h3 className="gx-svc-t">{"Website & landing-page alignment"}</h3><p>{"Matching details, local pages where useful and clear contact paths, so your "}<a href="/services/website-design-development">{"website"}</a>{" supports your profile."}</p></li>
-              <li><span className="gx-svc-n" aria-hidden="true">{"10"}</span><h3 className="gx-svc-t">{"Monitoring & monthly reporting"}</h3><p>{"Profile views, searches, calls, direction requests and website clicks, explained in plain language with clear next steps."}</p></li>
+              <li><span className="gx-svc-n" aria-hidden="true">{"10"}</span><h3 className="gx-svc-t">{"GMB management, monitoring & monthly reporting"}</h3><p>{"Profile views, searches, calls, direction requests and website clicks, explained in plain language with clear next steps."}</p></li>
             </ol>
           </div>
         </section>
@@ -511,6 +530,7 @@ export default function Page() {
               <div><span className="gx-why-n" aria-hidden="true">{"03"}</span><h3 className="gx-h3">{"Honest about results"}</h3><p className="gx-p-sm">{"Google controls rankings. We improve what you can control and report what we can measure."}</p></div>
               <div><span className="gx-why-n" aria-hidden="true">{"04"}</span><h3 className="gx-h3">{"Part of a wider plan"}</h3><p className="gx-p-sm">{"Your profile works best alongside a strong site, "}<a href="/services/content-writing">{"helpful content"}</a>{", "}<a href="/services/seo-aeo-services">{"AI search"}</a>{" and "}<a href="/services/reddit-marketing">{"online communities"}</a>{"."}</p></div>
               <div><span className="gx-why-n" aria-hidden="true">{"05"}</span><h3 className="gx-h3">{"Plain-language reporting"}</h3><p className="gx-p-sm">{"You always know what was done, and why."}</p></div>
+              <div><span className="gx-why-n" aria-hidden="true">{"06"}</span><h3 className="gx-h3">{"Founder-led, team-backed"}</h3><p className="gx-p-sm">{"Our founder, Nagarjun, leads every profile and is your main contact, supported by a small team that handles posts, photos and review replies."}</p></div>
             </div>
             <p className="gx-disclaimer">{"Effix Labs is an independent agency, not affiliated with or endorsed by Google."}</p>
           </div>
@@ -524,21 +544,23 @@ export default function Page() {
           tiers={[
             {
               badge: "Single Location",
-              name: "Google Business Profile Growth",
+              name: "GMB Growth (Google Business Profile)",
               price: "₹7,999",
-              unit: "/ month · starting",
+              unit: "/ month · single location",
               summary: "Complete setup, ongoing updates, review workflow and local visibility tracking.",
               items: [
-                "Full profile audit, categories, services & NAP accuracy",
-                "Regular Google Posts, photo refreshes & Q&A updates",
-                "Review request workflow & reply support",
-                "Monthly report on calls, clicks & direction requests",
+                "Full profile audit, categories, services and NAP accuracy",
+                "8 Google Posts a month",
+                "Up to 10 new photos a month, from photos you share with us",
+                "A reply to every review, plus a policy-compliant review request routine",
+                "Monitoring for public edits to your hours, phone and category",
+                "Monthly report on views, calls, website clicks and direction requests",
               ],
               ctaText: "Request a Profile Audit →",
               highlight: true,
             },
           ]}
-          footnote="No long-term lock-ins. Multi-location profiles are scoped after reviewing your locations."
+          footnote="No long-term lock-in. You can stop anytime with 15 days' notice. Multi-location profiles are quoted after we review your locations."
         />
 
         {/* ================= FAQ ================= */}
@@ -592,6 +614,12 @@ export default function Page() {
                 {" "}
                 <p className="cta-desc">
                   {" Find out exactly what’s holding your profile back. Tell us about your business and locations, and we’ll get back to you within one business day with clear next steps. No obligation. "}
+                </p>
+                {" "}
+                <p className="cta-desc">
+                  {" Prefer email? Write to us at "}
+                  <a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>
+                  {" with your business name, city and number of locations. "}
                 </p>
                 {" "}
                 <div className="gx-cta-facts">
