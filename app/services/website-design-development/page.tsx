@@ -12,14 +12,14 @@ import "../reddit-marketing/rm.css";
 import "./wd.css";
 
 export const metadata: Metadata = {
-  "title": "Website Design & Development in India | Effix Labs",
-  "description": "Modern, responsive, SEO-ready websites built to perform on Google and in AI search. Designed and developed by Effix Labs for businesses across India.",
+  "title": "Website Design & Development for US & Indian Businesses | Effix Labs",
+  "description": "Fast, mobile-friendly, SEO-ready websites for US and Indian businesses. Our own site scores 96 on mobile in Google PageSpeed. From $399 or ₹14,999.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/website-design-development"
   },
   "openGraph": {
-    "title": "Website Design & Development in India | Effix Labs",
-    "description": "Modern, responsive, SEO-ready websites built to perform on Google and in AI search. Designed and developed by Effix Labs for businesses across India.",
+    "title": "Website Design & Development for US & Indian Businesses | Effix Labs",
+    "description": "Fast, mobile-friendly, SEO-ready websites for US and Indian businesses. Our own site scores 96 on mobile in Google PageSpeed. From $399 or ₹14,999.",
     "url": "https://effixlabs.in/services/website-design-development",
     "type": "website",
     "images": [
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Website Design & Development in India | Effix Labs",
-    "description": "Modern, responsive, SEO-ready websites built to perform on Google and in AI search. Designed and developed by Effix Labs for businesses across India.",
+    "title": "Website Design & Development for US & Indian Businesses | Effix Labs",
+    "description": "Fast, mobile-friendly, SEO-ready websites for US and Indian businesses. Our own site scores 96 on mobile in Google PageSpeed. From $399 or ₹14,999.",
     "images": [
       "https://effixlabs.in/images/services/service-05-web-dev.jpg"
     ]
@@ -54,9 +54,41 @@ const FAQS: FaqItem[] = [
     ]
   },
   {
-    "q": "How much does website design and development cost in India?",
+    "q": "How much does a website cost?",
     "a": [
-      "Website design and development starts at ₹10,000 for a starter or single-page landing site. Multi-page business websites, CMS setups, e-commerce stores and custom Next.js builds are scoped and quoted upfront based on pages, features and integrations."
+      "A landing page is $399 for US businesses or ₹14,999 for Indian businesses. A 5 to 10 page business website starts at $999 or ₹39,999. Online stores and custom builds are quoted after scoping."
+    ]
+  },
+  {
+    "q": "Do you build websites for US businesses?",
+    "a": [
+      "Yes. We work remotely with US businesses. Email us at ",
+      { "text": "hello@effixlabs.in", "href": "mailto:hello@effixlabs.in" },
+      ", and you can book a Google Meet call with our founder whenever you need one. US clients pay by PayPal."
+    ]
+  },
+  {
+    "q": "Why are you cheaper than US web agencies?",
+    "a": [
+      "We're based in India, so our costs are lower. The standards are the same: fast, mobile-friendly, SEO-ready sites, tested before launch."
+    ]
+  },
+  {
+    "q": "Do you use AI to build websites?",
+    "a": [
+      "Yes, as a helper for wireframes, code drafts and testing. Our team makes every design decision, reviews every page and tests it on real devices before launch."
+    ]
+  },
+  {
+    "q": "How many revisions are included?",
+    "a": [
+      "Two rounds of revisions on landing pages and business websites. Custom builds include revisions as agreed in the quote."
+    ]
+  },
+  {
+    "q": "Can you show examples of your work?",
+    "a": [
+      "Our own website, effixlabs.in, is built the same way we build client sites. It scores 96 on mobile and 97 on desktop for performance in Google PageSpeed Insights."
     ]
   },
   {
@@ -110,28 +142,42 @@ const SERVICE_LD = {
       "name": "India"
     },
     {
-      "@type": "City",
-      "name": "Bengaluru",
-      "alternateName": "Bangalore",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "Karnataka"
-      }
-    },
-    {
-      "@type": "Place",
-      "name": "Worldwide"
+      "@type": "Country",
+      "name": "United States"
     }
   ],
-  "description": "Website design and development services for businesses across India and Bengaluru (Bangalore): custom website design, responsive website development, e-commerce development, landing pages, website redesign, and maintenance and support on WordPress, Shopify, WooCommerce, Webflow and Next.js.",
+  "description": "Website design and development services for businesses in the United States and India: landing pages, business websites, online stores and custom builds on WordPress, Shopify, WooCommerce and Next.js.",
   "url": "https://effixlabs.in/services/website-design-development",
-  "offers": {
-    "@type": "Offer",
-    "priceCurrency": "INR",
-    "price": "10000",
-    "description": "Starting at ₹10,000 for a starter or single-page website; multi-page and custom builds quoted by scope.",
-    "url": "https://effixlabs.in/services/website-design-development#pricing"
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Landing Page (US)",
+      "priceCurrency": "USD",
+      "price": "399",
+      "url": "https://effixlabs.in/services/website-design-development#pricing"
+    },
+    {
+      "@type": "Offer",
+      "name": "Landing Page (India)",
+      "priceCurrency": "INR",
+      "price": "14999",
+      "url": "https://effixlabs.in/services/website-design-development#pricing"
+    },
+    {
+      "@type": "Offer",
+      "name": "Business Website (US)",
+      "priceCurrency": "USD",
+      "price": "999",
+      "url": "https://effixlabs.in/services/website-design-development#pricing"
+    },
+    {
+      "@type": "Offer",
+      "name": "Business Website (India)",
+      "priceCurrency": "INR",
+      "price": "39999",
+      "url": "https://effixlabs.in/services/website-design-development#pricing"
+    }
+  ]
 };
 
 const BREADCRUMB_LD = {
@@ -181,13 +227,13 @@ export default function Page() {
             </h1>
             <p className="gx-hero-sub">{"Fast, mobile-first websites that look sharp, rank well and turn visitors into enquiries."}</p>
             <p className="gx-hero-lede">
-              {"Effix Labs offers website design and development services for businesses across India and in Bengaluru. We plan, design, build and launch custom websites, from business sites and landing pages to online stores, with SEO, speed and conversions built in from day one."}
+              {"We design and build fast, mobile-friendly, SEO-ready websites for businesses in the United States and India: landing pages, business websites, online stores and custom builds. Our founder, Nagarjun, leads every project with a small team of designers and developers. We use AI tools to move faster, and every page is reviewed, tested and launched by our team."}
             </p>
             <div className="gx-hero-ctas">
               <a href="#contact" className="gx-btn gx-btn-dark">{"Talk to us"}<span aria-hidden="true">{" →"}</span></a>
               <a href="#services" className="gx-btn gx-btn-ghost">{"See what we build"}</a>
             </div>
-            <p className="gx-hero-trust">{"Custom design · Mobile-first · SEO-ready · Fast loading"}</p>
+            <p className="gx-hero-trust">{"Landing pages from $399 (US) or ₹14,999 (India)."}</p>
           </div>
 
           {/* Hero banner — midnight blueprint scene: copy on top, exploded 3D layers below */}
@@ -214,6 +260,109 @@ export default function Page() {
                 <div className="wd-vitals"><b><bdi data-t={"Core Web Vitals"}></bdi></b><span><i></i><i></i><i></i><bdi data-t={"Good"}></bdi></span></div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* ================= PROOF ================= */}
+        <section className="gx-section gx-tint" id="proof">
+          <div className="gx-wrap">
+            <div className="gx-head">
+              <span className="gx-label wd-label">{"Proof"}</span>
+              <h2 className="gx-h2">{"Our own website is "}<em>{"the proof"}</em></h2>
+              <p className="gx-lead">{"We build every client site the same way we built effixlabs.in. Here's how it scores on Google PageSpeed Insights:"}</p>
+            </div>
+            <div className="gx-table-wrap" role="region" aria-label="Google PageSpeed Insights scores for effixlabs.in" tabIndex={0}>
+              <table className="gx-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{"Test"}</th>
+                    <th scope="col">{"Mobile"}</th>
+                    <th scope="col">{"Desktop"}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>{"Performance"}</td>
+                    <td data-label="Mobile">{"96"}</td>
+                    <td data-label="Desktop">{"97"}</td>
+                  </tr>
+                  <tr>
+                    <td>{"Accessibility"}</td>
+                    <td data-label="Mobile">{"97"}</td>
+                    <td data-label="Desktop">{"97"}</td>
+                  </tr>
+                  <tr>
+                    <td>{"Best Practices"}</td>
+                    <td data-label="Mobile">{"96"}</td>
+                    <td data-label="Desktop">{"96"}</td>
+                  </tr>
+                  <tr>
+                    <td>{"SEO"}</td>
+                    <td data-label="Mobile">{"100"}</td>
+                    <td data-label="Desktop">{"100"}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="gx-source">{"Our homepage also ranks on Google's first page, with an average position of 4.6 (Google Search Console, last 3 months to December 2026)."}</p>
+            <p className="gx-source">{"PageSpeed scores are lab tests on our own site, tested December 2026. Scores vary between tests and depend on each site's content, images, third-party tools and hosting."}</p>
+            <div className="gx-pricing-grid" style={{ maxWidth: "100%" }}>
+              <div className="gx-table-wrap">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/services/pagespeed-mobile-effixlabs.webp"
+                  alt="Google PageSpeed Insights mobile test of effixlabs.in: Performance 96, Accessibility 97, Best Practices 96, SEO 100"
+                  width={2000}
+                  height={1072}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ display: "block", width: "100%", height: "auto" }}
+                />
+              </div>
+              <div className="gx-table-wrap">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/services/pagespeed-desktop-effixlabs.webp"
+                  alt="Google PageSpeed Insights desktop test of effixlabs.in: Performance 97, Accessibility 97, Best Practices 96, SEO 100"
+                  width={2000}
+                  height={1046}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ display: "block", width: "100%", height: "auto" }}
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ================= AGENCIES VS US ================= */}
+        <section className="gx-section" id="why-effix">
+          <div className="gx-wrap">
+            <div className="gx-head gx-head-left">
+              <h2 className="gx-h2">{"What usually goes wrong with website projects, "}<em>{"and how we work instead"}</em></h2>
+            </div>
+            <ul className="gx-industries">
+              <li>
+                <h3><b>{"A slow template site that never ranks"}</b></h3>
+                <span>{"We build for speed and SEO from day one, and test every page in Google PageSpeed Insights before launch."}</span>
+              </li>
+              <li>
+                <h3><b>{"You don't own your website"}</b></h3>
+                <span>{"Once paid for, the domain, design, code, content and logins are yours."}</span>
+              </li>
+              <li>
+                <h3><b>{"The developer disappears after launch"}</b></h3>
+                <span>{"You get training, a handover, and an email address that answers within one business day."}</span>
+              </li>
+              <li>
+                <h3><b>{"A redesign wipes out your rankings"}</b></h3>
+                <span>{"We map old URLs to new ones with 301 redirects and check Google Search Console after launch."}</span>
+              </li>
+              <li>
+                <h3><b>{"Hidden costs"}</b></h3>
+                <span>{"Every quote is fixed upfront after scoping. Domain and hosting are billed by the provider, in your name."}</span>
+              </li>
+            </ul>
           </div>
         </section>
 
@@ -373,6 +522,19 @@ export default function Page() {
           </div>
         </section>
 
+        {/* ================= HOW WE USE AI ================= */}
+        <section className="gx-section" id="how-we-use-ai" style={{ paddingTop: 0 }}>
+          <div className="gx-wrap gx-split">
+            <div>
+              <span className="gx-label wd-label">{"AI & quality"}</span>
+              <h2 className="gx-h2">{"How we use AI, "}<em>{"honestly"}</em></h2>
+            </div>
+            <div className="gx-split-body">
+              <p className="gx-statement">{"We use AI tools to speed up wireframes, first drafts of code and testing. Every design decision is ours, and every page is reviewed, tested on real devices and approved by you before launch. You never get raw AI output."}</p>
+            </div>
+          </div>
+        </section>
+
         {/* ================= PLATFORMS — illustrated bento ================= */}
         <section className="gx-section gx-tint" id="platforms">
           <div className="gx-wrap">
@@ -414,14 +576,16 @@ export default function Page() {
           </div>
         </section>
 
-{/* ================= BENGALURU ================= */}
+{/* ================= US & INDIA ================= */}
         <section className="gx-section" id="bengaluru">
           <div className="gx-wrap gx-split">
             <div>
-              <span className="gx-label wd-label">{"Local focus · Bengaluru"}</span>
-              <h2 className="gx-h2">{"Website design company "}<em>{"in Bengaluru"}</em></h2>
-              <p className="gx-p">{"Bengaluru (Bangalore) businesses compete with some of India’s best-funded startups for attention online. Your website has to load fast on mobile data, explain your offer in seconds and make it easy to get in touch."}</p>
-              <p className="gx-p">{"We work with Bengaluru startups, clinics, real estate firms, restaurants and B2B companies, and can meet in person when it helps. For local visibility we pair your site with "}<a href="/services/google-business-profile">{"Google Business Profile optimisation"}</a>{" and "}<a href="/services/seo-aeo-services">{"SEO & AEO"}</a>{"."}</p>
+              <span className="gx-label wd-label">{"US & India"}</span>
+              <h2 className="gx-h2">{"Websites for "}<em>{"US and Indian businesses"}</em></h2>
+              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"For US businesses"}</h3>
+              <p className="gx-p">{"We work remotely with US startups, local service businesses and online stores. Email us at "}<a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>{" and we'll reply within one business day, or book a Google Meet call with our founder."}</p>
+              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"For Indian businesses"}</h3>
+              <p className="gx-p">{"We build websites for businesses across India, and can meet in person in Bengaluru when it helps."}</p>
             </div>
             <div className="gx-blr">
               <div className="gx-blr-card">
@@ -439,42 +603,67 @@ export default function Page() {
         </section>
 
         <ServicePricing
-          titlePlain="Transparent website "
+          titlePlain="Simple, fixed website "
           titleEm="pricing"
-          lead="Start with a fast, search-ready landing site or scope a full multi-page business build."
+          lead="Clear, fixed quotes upfront, from a fast landing page to a full business website or custom build."
           tiers={[
             {
-              badge: "Starter Site",
-              name: "Starter & Landing Page",
-              price: "₹10,000",
-              unit: "one-time · starting",
-              summary: "Fast, mobile-first single-page site built to convert enquiries and pass Core Web Vitals.",
+              badge: "Landing Page",
+              name: "Landing Page",
+              price: "$399 / ₹14,999",
+              unit: "one-time",
+              summary: "US: $399 | India: ₹14,999 (one-time)",
               items: [
-                "Responsive mobile-first UI & clean typography",
-                "Lead enquiry form & basic on-page SEO setup",
-                "Indexing, sitemap & metadata ready from launch",
-                "100% ownership of domain, code & logins",
+                "1 responsive page with a lead form",
+                "Basic on-page SEO, sitemap and metadata",
+                "Tested in Google PageSpeed Insights before launch",
+                "2 rounds of revisions",
+                "You own the domain, code and logins",
               ],
-              ctaText: "Request a Website Quote →",
+              ctaText: "Request a Landing Page →",
             },
             {
-              badge: "Business & Custom",
-              name: "Multi-Page / Custom Build",
-              price: "Custom",
-              unit: "scoped by pages & features",
-              summary: "Full multi-page sites, WordPress/Shopify stores or custom Next.js web applications.",
+              badge: "Business Website",
+              name: "Business Website",
+              price: "$999 / ₹39,999",
+              unit: "one-time · starting",
+              summary: "US: from $999 | India: from ₹39,999 (one-time)",
               items: [
-                "Custom UI/UX across service & product pages",
-                "CMS setup, CRM/payment integrations & schema",
-                "301 redirects for redesigns to protect rankings",
-                "Post-launch testing & team handover",
+                "5 to 10 pages with an editable CMS",
+                "Mobile-first design, contact forms and integrations",
+                "On-page SEO, schema and Google Search Console setup",
+                "301 redirects if we're replacing an old site",
+                "2 rounds of revisions, training and handover",
               ],
-              ctaText: "Discuss Your Build →",
+              ctaText: "Start a Business Website →",
               highlight: true,
             },
+            {
+              badge: "E-commerce & Custom",
+              name: "Online Store or Custom Build",
+              price: "Custom",
+              unit: "quote after scoping",
+              summary: "Quote after scoping",
+              items: [
+                "Shopify, WooCommerce or custom Next.js builds",
+                "Payment gateways, CRM and other integrations",
+              ],
+              ctaText: "Discuss Your Build →",
+            },
           ]}
-          footnote="Every quote is fixed upfront after scoping your pages, features and content needs."
+          footnote="Every quote is fixed upfront. Domain and hosting are billed by the provider, in your name. US clients pay securely by PayPal. Ongoing maintenance is quoted separately."
         />
+
+        {/* ================= PRICING DISCLAIMER ================= */}
+        <section className="gx-section" id="pricing-disclaimer" style={{ paddingTop: 0, paddingBottom: "64px" }}>
+          <div className="gx-wrap">
+            <div className="gx-note" style={{ marginTop: 0 }}>
+              <p className="gx-p-sm">
+                <strong>{"Please note:"}</strong>{" we aim for green PageSpeed scores on every site, but the final score depends on your content, images, third-party tools and hosting, so we can't promise an exact number. Google decides rankings, so no one can guarantee a position. We build every site to Google's guidelines and test it before launch."}
+              </p>
+            </div>
+          </div>
+        </section>
 
         {/* ================= FAQ ================= */}
         <section className="gx-section gx-tint" id="faq">
@@ -527,6 +716,12 @@ export default function Page() {
                 {" "}
                 <p className="cta-desc">
                   {" Tell us about your business and the website you have in mind. We’ll reply within one business day with ideas, a timeline and a quote. "}
+                </p>
+                {" "}
+                <p className="cta-desc">
+                  {" Prefer email? Write to us at "}
+                  <a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>
+                  {" with your business, your market (US or India) and what you need. "}
                 </p>
                 {" "}
                 <div className="gx-cta-facts">

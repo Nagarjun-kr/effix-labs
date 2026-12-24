@@ -131,7 +131,7 @@ const HOME_FAQS: FaqItem[] = [
   {
     "q": "How much do Effix Labs services cost?",
     "a": [
-      "Monthly retainers start at ₹7,999/month for Google Business Profile optimisation and content writing, and ₹9,999/month for Reddit marketing. SEO starts at ₹10,000 a month. SEO with AEO starts at ₹15,000 a month. Custom websites start at ₹10,000 one-time. See our ",
+      "Monthly retainers start at ₹7,999/month for Google Business Profile optimisation and ₹7,999/month for content writing (Starter, 4 blogs). Reddit marketing starts at ₹14,999/month (India) or $399/month (US). SEO starts at ₹14,999/month (India) or $499/month (US). SEO with AEO starts at ₹19,999/month (India) or $699/month (US). Websites start at ₹14,999 one-time (India) or $399 (US). See our ",
       {
         "text": "services overview",
         "href": "/services"

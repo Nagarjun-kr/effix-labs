@@ -309,7 +309,7 @@ export default function Page() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/services/search-console-december-core-update.webp"
-                alt="Google Search Console showing Effix Labs' December 2026 core update blog ranking in positions 5.2 to 9.4 for its target search terms."
+                alt="Google Search Console queries for the Effix Labs blog on the Google December 2026 core update, ranking at average positions 5.2 to 10.8"
                 width={2000}
                 height={852}
                 loading="lazy"
@@ -321,7 +321,7 @@ export default function Page() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/services/search-console-performance-overview.webp"
-                alt="Google Search Console performance overview for effixlabs.in over the last 3 months."
+                alt="Google Search Console performance for effixlabs.in over 3 months: 58 clicks, 988 impressions, 5.9% click rate"
                 width={2000}
                 height={1053}
                 loading="lazy"
@@ -333,7 +333,7 @@ export default function Page() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/services/search-console-top-pages.webp"
-                alt="Google Search Console showing Effix Labs' top pages with their clicks, impressions and average Google positions."
+                alt="Google Search Console top pages for effixlabs.in: homepage at average position 4.6, December core update blog at 8.8, Reddit marketing blog at 8.2"
                 width={2000}
                 height={604}
                 loading="lazy"

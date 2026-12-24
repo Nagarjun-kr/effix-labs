@@ -333,7 +333,7 @@ export default function Page() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/services/search-console-top-pages.webp"
-                alt="Google Search Console showing Effix Labs' top pages with their clicks, impressions and average Google positions."
+                alt="Google Search Console top pages for effixlabs.in: homepage at average position 4.6, December core update blog at 8.8, Reddit marketing blog at 8.2"
                 width={2000}
                 height={604}
                 loading="lazy"

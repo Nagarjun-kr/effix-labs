@@ -414,7 +414,7 @@ export default function Page() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/services/search-console-reddit-blog.webp"
-                  alt={'Google Search Console showing Effix Labs\' Reddit marketing guide at average position 8.8 for "reddit marketing for ai search".'}
+                  alt={'Google Search Console showing the Effix Labs Reddit marketing guide at average position 8.8 for "reddit marketing for ai search"'}
                   width={2000}
                   height={666}
                   loading="lazy"
