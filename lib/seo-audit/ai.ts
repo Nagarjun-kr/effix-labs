@@ -4,7 +4,7 @@ import type { AiInsights, Check } from "./types";
 const MODEL = process.env.GROQ_MODEL || "llama-3.1-8b-instant";
 
 function fallback(host: string, checks: Check[], scores: Record<string, number>): AiInsights {
-  const failed = checks.filter((c) => !c.passed);
+  const failed = checks.filter((c) => !c.passed && !c.info && c.code !== "llms-txt");
   const high = failed.filter((c) => c.severity === "high");
   const weakest = Object.entries(scores).sort((a, b) => a[1] - b[1])[0];
   const area = { technical: "technical SEO", content: "on-page content", ai: "AI visibility" }[weakest[0]] ?? weakest[0];
@@ -21,7 +21,7 @@ function fallback(host: string, checks: Check[], scores: Record<string, number>)
 export async function writeInsights(host: string, checks: Check[], scores: Record<string, number>): Promise<AiInsights> {
   const base = fallback(host, checks, scores);
   const key = process.env.GROQ_API_KEY;
-  const failed = checks.filter((c) => !c.passed).slice(0, 10);
+  const failed = checks.filter((c) => !c.passed && !c.info && c.code !== "llms-txt").slice(0, 10);
   if (!key || failed.length === 0) return base;
 
   const controller = new AbortController();

@@ -97,6 +97,22 @@ function normalizeCheck(c: Check): Check {
   return c;
 }
 
+function buildSummary(host: string, checks: Check[], failed: Check[], scores: Record<string, number>): string {
+  if (!failed.length) {
+    return `${host} passed all ${checks.length} checks. Keep titles, schema and content up to date as the site grows.`;
+  }
+  const high = failed.filter((c) => c.severity === "high");
+  const weakest = Object.entries(scores).sort((a, b) => a[1] - b[1])[0];
+  const area = { technical: "technical SEO", content: "on-page content", ai: "AI visibility" }[weakest[0]] ?? weakest[0];
+  return (
+    `${host} passed ${checks.length - failed.length} of ${checks.length} checks. ` +
+    (high.length
+      ? `Start with the ${high.length === 1 ? "high-priority issue" : `${high.length} high-priority issues`}: ${high.slice(0, 3).map((c) => c.title.toLowerCase()).join("; ")}. `
+      : "There are no high-priority problems. ") +
+    `The weakest area is ${area} (${weakest[1]}/100), so fixing those items will move the score most.`
+  );
+}
+
 function CheckList({ checks, fixes }: { checks: Check[]; fixes: Record<string, string> }) {
   const order = { high: 0, medium: 1, low: 2 };
   const normalized = checks.map(normalizeCheck);
@@ -324,6 +340,8 @@ export default function Dashboard({ report, onNewAudit, busy }: { report: AuditR
     mobileSpeed === null ? technical * 0.4 + content * 0.35 + ai * 0.25 : technical * 0.3 + content * 0.3 + ai * 0.2 + mobileSpeed * 0.2,
   );
   const failed = allChecks.filter((c) => !c.passed && !c.info && c.code !== "llms-txt");
+  const usedAiSummary = report.ai.generated && llmsRefund === 0;
+  const summary = usedAiSummary ? report.ai.summary : buildSummary(report.host, allChecks, failed, { technical, content, ai });
   const counts = { high: 0, medium: 0, low: 0 } as Record<Severity, number>;
   failed.forEach((c) => (counts[c.severity] += 1));
   const order = { high: 0, medium: 1, low: 2 };
@@ -404,8 +422,8 @@ export default function Dashboard({ report, onNewAudit, busy }: { report: AuditR
             <div className="sd-hero-text">
               <span className="sd-label">Overall score {mobileSpeed !== null ? "(includes mobile speed)" : speed.mobile?.status === "error" ? "(speed not included)" : "(speed test running)"}</span>
               <h2>{verdict(overall)}</h2>
-              <p>{report.ai.summary}</p>
-              {report.ai.generated && <small className="sd-muted">Summary written by AI from the checks above. Always confirm before acting.</small>}
+              <p>{summary}</p>
+              {usedAiSummary && <small className="sd-muted">Summary written by AI from the checks above. Always confirm before acting.</small>}
             </div>
             <div className="sd-prio">
               {(["high", "medium", "low"] as Severity[]).map((s) => (
