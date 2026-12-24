@@ -69,7 +69,7 @@ const FAQS: FaqItem[] = [
   {
     "q": "How are you different from other content agencies?",
     "a": [
-      "You see real ranking data, you approve every brief, a person writes every piece, our plans show exactly what you get, and you work directly with the founder."
+      "You see real ranking data, you approve every brief, every piece is edited and fact-checked by us, our plans show exactly what you get, and you work directly with the founder."
     ]
   },
   {
@@ -81,13 +81,13 @@ const FAQS: FaqItem[] = [
   {
     "q": "How long does one blog take?",
     "a": [
-      "[Add number] working days after you approve the brief."
+      "Each blog is delivered within 5 working days after you approve the brief. On the Starter plan, that's one blog a week. Need it sooner? Tell us, and we'll do our best to deliver faster."
     ]
   },
   {
     "q": "Do you use AI to write content?",
     "a": [
-      "We may use tools for research. A person writes, edits and fact-checks every piece."
+      "Yes, as a helper. We plan every piece ourselves: the keyword research, the brief and the angle. AI may help with drafting, then we edit, fact-check and add real experience before delivery. You never get raw AI output."
     ]
   },
   {
@@ -134,7 +134,7 @@ const SERVICE_LD = {
       "name": "Worldwide"
     }
   ],
-  "description": "SEO blog writing, article writing and service page writing for businesses across India. Every piece starts with keyword research and a brief you approve. A person writes it, we fact-check it, and we optimise it to rank on Google. Plans start at ₹7,999 per month for 4 blogs.",
+  "description": "SEO blog writing, article writing and service page writing for businesses across India. Every piece starts with keyword research and a brief you approve. We plan it, edit it, fact-check it and optimise it to rank on Google. Plans start at ₹7,999 per month for 4 blogs.",
   "url": "https://effixlabs.in/services/content-writing",
   "offers": [
     {
@@ -214,7 +214,7 @@ export default function Page() {
               {"Content "}<em>{"Writing"}</em>{" Services"}
             </h1>
             <p className="gx-hero-lede">
-              {"SEO blog writing, article writing and service page writing for businesses across India. Every piece starts with keyword research and a brief you approve. A person writes it, we fact-check it, and we optimise it to rank on Google. Plans start at ₹7,999 per month for 4 blogs."}
+              {"SEO blog writing, article writing and service page writing for businesses across India. Every piece starts with keyword research and a brief you approve. We plan it, edit it, fact-check it and optimise it to rank on Google. Plans start at ₹7,999 per month for 4 blogs."}
             </p>
             <div className="gx-hero-ctas">
               <a href="#contact" className="gx-btn gx-btn-dark">{"Get a content quote"}<span aria-hidden="true">{" →"}</span></a>
@@ -362,7 +362,7 @@ export default function Page() {
               </li>
               <li>
                 <h3><b>{"Mass-produced content nobody checks"}</b></h3>
-                <span>{"A person writes every piece. We fact-check it and cite sources."}</span>
+                <span>{"Every piece is planned, edited and fact-checked by us, with sources cited. No raw AI output."}</span>
               </li>
               <li>
                 <h3><b>{"Not knowing what you pay for"}</b></h3>
@@ -370,7 +370,7 @@ export default function Page() {
               </li>
               <li>
                 <h3><b>{"Long contracts"}</b></h3>
-                <span>{"No long-term lock-in. [Add notice period]"}</span>
+                <span>{"No long-term lock-in. You can stop anytime with 15 days' notice."}</span>
               </li>
               <li>
                 <h3><b>{"Never speaking to the person doing the work"}</b></h3>
@@ -426,7 +426,7 @@ export default function Page() {
               <ul className="rm-bullets">
                 <li>{"Keyword and search-intent research"}</li>
                 <li>{"A brief you approve before writing starts"}</li>
-                <li>{"Written by a person, then edited"}</li>
+                <li>{"Planned and edited by us, with AI used only as a drafting helper"}</li>
                 <li>{"Fact-checked, with sources cited"}</li>
                 <li>{"On-page SEO: title, meta description, headings and internal links"}</li>
                 <li>{"Plagiarism check"}</li>
@@ -481,7 +481,6 @@ export default function Page() {
               ctaText: "Get a content quote →",
             },
           ]}
-          footnote="[GST included / GST extra]"
         />
 
         {/* ================= PROCESS — the page writes itself (scrubber) ================= */}
@@ -495,7 +494,7 @@ export default function Page() {
                 <li className="cf-step is-on"><div className="cf-num" aria-hidden="true"><b><bdi data-t={"01"}></bdi></b><span><bdi data-t={"/ 06"}></bdi></span></div><h3 className="cf-t">{"Discovery"}</h3><p className="cf-d">{"a short call about your business, customers and tone of voice."}</p></li>
                 <li className="cf-step"><div className="cf-num" aria-hidden="true"><b><bdi data-t={"02"}></bdi></b><span><bdi data-t={"/ 06"}></bdi></span></div><h3 className="cf-t">{"Keyword research"}</h3><p className="cf-d">{"we find what your customers actually search for."}</p></li>
                 <li className="cf-step"><div className="cf-num" aria-hidden="true"><b><bdi data-t={"03"}></bdi></b><span><bdi data-t={"/ 06"}></bdi></span></div><h3 className="cf-t">{"Brief"}</h3><p className="cf-d">{"you approve the topic, keywords and outline."}</p></li>
-                <li className="cf-step"><div className="cf-num" aria-hidden="true"><b><bdi data-t={"04"}></bdi></b><span><bdi data-t={"/ 06"}></bdi></span></div><h3 className="cf-t">{"Writing"}</h3><p className="cf-d">{"a person writes the full piece."}</p></li>
+                <li className="cf-step"><div className="cf-num" aria-hidden="true"><b><bdi data-t={"04"}></bdi></b><span><bdi data-t={"/ 06"}></bdi></span></div><h3 className="cf-t">{"Writing"}</h3><p className="cf-d">{"we draft the full piece, using AI as a helper where useful."}</p></li>
                 <li className="cf-step"><div className="cf-num" aria-hidden="true"><b><bdi data-t={"05"}></bdi></b><span><bdi data-t={"/ 06"}></bdi></span></div><h3 className="cf-t">{"Editing and fact-checking"}</h3><p className="cf-d">{"every claim is checked."}</p></li>
                 <li className="cf-step"><div className="cf-num" aria-hidden="true"><b><bdi data-t={"06"}></bdi></b><span><bdi data-t={"/ 06"}></bdi></span></div><h3 className="cf-t">{"Delivery and tracking"}</h3><p className="cf-d">{"you get ready-to-publish content, and we track how it ranks."}</p></li>
               </ol>

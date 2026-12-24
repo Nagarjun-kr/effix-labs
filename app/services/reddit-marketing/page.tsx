@@ -11,9 +11,9 @@ import "../google-business-profile/gx.css";
 import "./rm.css";
 import "./rq.css";
 
-const PAGE_TITLE = "Reddit Marketing Agency & Services in India | Effix Labs";
+const PAGE_TITLE = "Reddit Marketing Agency for US & Indian Brands | Effix Labs";
 const PAGE_DESC =
-  "Reddit marketing services in India by Effix Labs: subreddit research, helpful posts, AMAs and Reddit Ads from disclosed accounts. Plans from ₹9,999 a month.";
+  "Reddit marketing for US and Indian brands: subreddit research, helpful comments and posts from disclosed accounts you own. From $399 or ₹14,999 a month.";
 const PAGE_URL = "https://effixlabs.in/services/reddit-marketing";
 
 export const metadata: Metadata = {
@@ -49,9 +49,35 @@ const SCRIPTS = [
 
 const FAQS: FaqItem[] = [
   {
-    q: "How much does Reddit marketing cost in India?",
+    q: "How much does Reddit marketing cost?",
     a: [
-      "Our Reddit Visibility Starter plan starts at ₹9,999 a month. Larger retainers, with more subreddits, AMAs, a branded community or Reddit Ads, are priced after a free Reddit review.",
+      "Our Starter plan is $399 a month for US brands or ₹14,999 a month for Indian brands, with up to 20 comments and 2 posts a month. Growth is $799 or ₹29,999 a month. Custom programmes are priced after a free Reddit review.",
+    ],
+  },
+  {
+    q: "Do you work with US companies?",
+    a: [
+      "Yes. We work remotely with US brands in US and global subreddits. Email us at ",
+      { text: "hello@effixlabs.in", href: "mailto:hello@effixlabs.in" },
+      ", and you can book a Google Meet call with our founder whenever you need one.",
+    ],
+  },
+  {
+    q: "Why are you cheaper than US Reddit agencies?",
+    a: [
+      "We're a founder-led team based in India, so our costs are lower. The work follows the same rules: disclosed accounts, value-first replies and honest reporting.",
+    ],
+  },
+  {
+    q: "Can I pay per comment?",
+    a: [
+      "We don't sell comments on their own, because volume without quality is the fastest way to get an account banned. You can add 10 extra comments once a month to any plan.",
+    ],
+  },
+  {
+    q: "Can my account get banned?",
+    a: [
+      "It can happen on Reddit, even with careful work. We reduce the risk by capping comments, following every community's rules and never posting promotional content. See the note under our pricing.",
     ],
   },
   {
@@ -105,7 +131,7 @@ const FAQS: FaqItem[] = [
   {
     q: "How do I choose a Reddit marketing agency?",
     a: [
-      "Ask to see their past threads and accounts, check that every account is disclosed, ask how they follow subreddit rules, and look for reporting on traffic and leads, not just upvotes. Avoid anyone who sells upvotes or aged accounts.",
+      "Ask how they disclose accounts, how they follow each subreddit's rules, how many comments they post a month, and what they report beyond upvotes. Avoid anyone who sells upvotes, aged accounts or unlimited comments.",
     ],
   },
   {
@@ -123,7 +149,7 @@ const FAQS: FaqItem[] = [
   {
     q: "Is Reddit marketing worth it for small businesses?",
     a: [
-      "It can be, if your buyers already ask questions on Reddit. Our Starter plan at ₹9,999 a month is built for small teams that want to test it.",
+      "It can be, if your buyers already ask questions on Reddit. Our Starter plan at $399 a month (US) or ₹14,999 a month (India) is built for small teams that want to test it.",
     ],
   },
 ];
@@ -150,17 +176,52 @@ const ORG_LD = {
 const SERVICE_LD = {
   "@type": "Service",
   "@id": `${PAGE_URL}#service`,
-  name: "Reddit Marketing Services in India",
+  name: "Reddit Marketing Services for US & Indian Brands",
   serviceType: "Reddit marketing",
   url: PAGE_URL,
   provider: { "@id": "https://effixlabs.in/#org" },
-  areaServed: [{ "@type": "Country", name: "India" }],
-  offers: {
-    "@type": "Offer",
-    name: "Reddit Visibility Starter",
-    price: "9999",
-    priceCurrency: "INR",
-  },
+  areaServed: [
+    { "@type": "Country", name: "India" },
+    { "@type": "Country", name: "United States" },
+  ],
+  offers: [
+    {
+      "@type": "Offer",
+      name: "Reddit Starter (US)",
+      price: "399",
+      priceCurrency: "USD",
+    },
+    {
+      "@type": "Offer",
+      name: "Reddit Starter (India)",
+      price: "14999",
+      priceCurrency: "INR",
+    },
+    {
+      "@type": "Offer",
+      name: "Reddit Growth (US)",
+      price: "799",
+      priceCurrency: "USD",
+    },
+    {
+      "@type": "Offer",
+      name: "Reddit Growth (India)",
+      price: "29999",
+      priceCurrency: "INR",
+    },
+    {
+      "@type": "Offer",
+      name: "Extra 10 comments add-on (US)",
+      price: "79",
+      priceCurrency: "USD",
+    },
+    {
+      "@type": "Offer",
+      name: "Extra 10 comments add-on (India)",
+      price: "2999",
+      priceCurrency: "INR",
+    },
+  ],
 };
 
 const BREADCRUMB_LD = {
@@ -190,15 +251,15 @@ export default function Page() {
         <section className="gx-hero" id="hero">
           <div className="gx-wrap gx-hero-inner">
             <h1 className="gx-hero-title">
-              {"Reddit "}<em>{"Marketing"}</em>{" Services in India"}
+              {"Reddit "}<em>{"Marketing"}</em>{" Services for US & Indian Brands"}
             </h1>
             <p className="gx-hero-lede">
-              {"Effix Labs offers Reddit marketing services in India for brands that want to be found where buyers ask for honest advice. We research the subreddits your customers use, answer their questions from a disclosed brand account that you own, and report what that brings in: visits, leads and mentions in Google and AI search. We follow Reddit's rules and each community's rules, and we never use bots, bought upvotes or hidden accounts."}
+              {"Effix Labs helps brands in the United States and India get found on Reddit, where buyers ask for honest advice. We research the subreddits your customers use, answer their questions from a disclosed brand account that you own, and report what it brings in: visits, leads and mentions in Google and AI search. No bots, no bought upvotes and no hidden accounts."}
             </p>
-            <p className="gx-hero-trust">{"Plans from ₹9,999 a month."}</p>
+            <p className="gx-hero-trust">{"Plans from $399 a month (US) or ₹14,999 a month (India)."}</p>
             <div className="gx-hero-ctas">
               <a href="#contact" className="gx-btn gx-btn-dark">{"Talk to us"}<span aria-hidden="true">{" →"}</span></a>
-              <a href="#included" className="gx-btn gx-btn-ghost">{"See what’s included"}</a>
+              <a href="#pricing" className="gx-btn gx-btn-ghost">{"See pricing"}</a>
             </div>
           </div>
 
@@ -262,7 +323,7 @@ export default function Page() {
                 <li><b>{"Posts removed or accounts banned:"}</b>{" we read each subreddit's rules first and post only from disclosed accounts."}</li>
                 <li><b>{"A thread asking \"Is [brand] a scam?\" ranks for your name:"}</b>{" we respond openly, report posts that break the rules, and keep monitoring."}</li>
                 <li><b>{"Your brand is missing from ChatGPT and Google AI answers:"}</b>{" we add genuinely useful answers to the threads those tools tend to draw on."}</li>
-                <li><b>{"Your posts sound like ads:"}</b>{" people on our team write value-first replies in plain language, and you approve the messaging."}</li>
+                <li><b>{"Your posts sound like ads:"}</b>{" we write value-first replies in plain language, and you approve the messaging."}</li>
               </ul>
             </div>
             <div className="rm-card rm-card-pain" aria-hidden="true">
@@ -338,6 +399,37 @@ export default function Page() {
           </div>
         </section>
 
+        {/* ================= PROOF ================= */}
+        <section className="gx-section" id="proof" style={{ paddingTop: 0 }}>
+          <div className="gx-wrap gx-split">
+            <div>
+              <span className="gx-label">{"Proof"}</span>
+              <h2 className="gx-h2">{"We practise "}<em>{"what we sell"}</em></h2>
+            </div>
+            <div className="gx-split-body">
+              <p className="gx-statement">
+                {'Our own guide, "How Does Reddit Marketing Help Brands Appear in AI Search", ranks on Google\'s first page for "reddit marketing for ai search", with an average position of 8.8 (Google Search Console, last 3 months to December 2026). We use the same research-first, value-first approach for your brand on Reddit.'}
+              </p>
+              <div className="gx-table-wrap" style={{ marginTop: "20px", marginBottom: "20px" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/services/search-console-reddit-blog.webp"
+                  alt={'Google Search Console showing Effix Labs\' Reddit marketing guide at average position 8.8 for "reddit marketing for ai search".'}
+                  width={2000}
+                  height={666}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ display: "block", width: "100%", height: "auto" }}
+                />
+              </div>
+              <div className="gx-hero-ctas" style={{ justifyContent: "flex-start", marginTop: "12px" }}>
+                {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+                <a href="/blog/reddit-marketing-for-ai-search" className="gx-btn gx-btn-ghost">{"Read the guide"}<span aria-hidden="true">{" →"}</span></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ================= 5. MISTAKES TABLE ================= */}
         <section className="gx-section gx-tint" id="mistakes">
           <div className="gx-wrap">
@@ -374,7 +466,7 @@ export default function Page() {
               <li><span className="gx-svc-n" aria-hidden="true">{"01"}</span><h3 className="gx-svc-t">{"Reddit audit & social listening"}</h3><p>{"Where your brand, competitors and category are already discussed, what people say, and which threads matter most."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"02"}</span><h3 className="gx-svc-t">{"Subreddit & keyword research"}</h3><p>{"The communities your buyers actually use, their rules and culture, and the questions they ask again and again."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"03"}</span><h3 className="gx-svc-t">{"Community content strategy"}</h3><p>{"A plan for each community: what to share, how often, and in which voice, so every post fits."}</p></li>
-              <li><span className="gx-svc-n" aria-hidden="true">{"04"}</span><h3 className="gx-svc-t">{"Helpful comments & native posts"}</h3><p>{"Genuinely useful answers and original posts from clearly identified brand or team accounts that you own, always within "}<a className="rm-ext" href="https://redditinc.com/policies/reddit-rules" target="_blank" rel="noopener noreferrer">{"Reddit’s rules"}</a>{"."}</p></li>
+              <li><span className="gx-svc-n" aria-hidden="true">{"04"}</span><h3 className="gx-svc-t">{"Helpful comments & native posts"}</h3><p>{"Genuinely useful answers and original posts from clearly identified brand accounts that you own, always within "}<a className="rm-ext" href="https://redditinc.com/policies/reddit-rules" target="_blank" rel="noopener noreferrer">{"Reddit’s rules"}</a>{". One account per brand, never shared across clients."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"05"}</span><h3 className="gx-svc-t">{"AMAs & launches"}</h3><p>{"Ask-Me-Anything sessions and launch posts planned with moderators, where communities allow them. See the "}<a className="rm-ext" href="https://www.reddit.com/r/IAmA/wiki/index/" target="_blank" rel="noopener noreferrer">{"r/IAmA guidelines"}</a>{"."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"06"}</span><h3 className="gx-svc-t">{"Branded subreddit setup & moderation"}</h3><p>{"Your own community, set up and moderated so customers have a place to ask, share and help each other, following Reddit’s "}<a className="rm-ext" href="https://redditinc.com/policies/moderator-code-of-conduct" target="_blank" rel="noopener noreferrer">{"Moderator Code of Conduct"}</a>{"."}</p></li>
               <li><span className="gx-svc-n" aria-hidden="true">{"07"}</span><h3 className="gx-svc-t">{"Reddit Ads management"}</h3><p>{"Reddit Ads management for Indian and international audiences. Built in "}<a className="rm-ext" href="https://ads.reddit.com/" target="_blank" rel="noopener noreferrer">{"Reddit Ads Manager"}</a>{" following the "}<a className="rm-ext" href="https://business.reddithelp.com/" target="_blank" rel="noopener noreferrer">{"Reddit Ads Help Center"}</a>{"."}</p></li>
@@ -456,15 +548,16 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ================= 11. REDDIT MARKETING SERVICES IN INDIA (MERGED) ================= */}
+        {/* ================= 11. REDDIT MARKETING FOR US AND INDIAN BRANDS ================= */}
         <section className="gx-section gx-tint" id="audience">
           <div className="gx-wrap gx-split">
             <div>
-              <span className="gx-label">{"India & Bengaluru"}</span>
-              <h2 className="gx-h2">{"Reddit marketing services "}<em>{"in India"}</em></h2>
-              <p className="gx-p">{"We run Reddit marketing for startups and brands across India, from Bengaluru and Mumbai to Delhi NCR, Hyderabad and Pune. We know the Indian communities, like r/india, r/bangalore, r/developersIndia and r/IndiaInvestments, and the global subreddits where Indian SaaS, D2C and fintech brands find buyers abroad. Some city subreddits don't allow promotion at all, so we check every community's rules before we post."}</p>
-              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"Based in Bengaluru"}</h3>
-              <p className="gx-p">{"We're in the same time zone as your team, so we can reply to threads quickly and meet in person in Bengaluru when it helps."}</p>
+              <span className="gx-label">{"US & India"}</span>
+              <h2 className="gx-h2">{"Reddit marketing for "}<em>{"US and Indian brands"}</em></h2>
+              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"For US brands"}</h3>
+              <p className="gx-p">{"We work with US startups, SaaS, D2C and B2B companies in communities like r/SaaS, r/startups, r/smallbusiness and r/Entrepreneur, plus the niche subreddits where your buyers compare tools and ask for recommendations. You get the same disclosed, rules-first approach at a fraction of what many US agencies charge. We're based in India and work remotely. Email us at "}<a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>{" and we'll reply within one business day. If you'd like to talk, you can book a Google Meet call directly with our founder, Nagarjun."}</p>
+              <h3 className="gx-h3" style={{ marginTop: "20px" }}>{"For Indian brands"}</h3>
+              <p className="gx-p">{"We know Indian communities like r/india, r/bangalore, r/developersIndia and r/IndiaInvestments, and the global subreddits where Indian SaaS, D2C and fintech brands find buyers abroad. Some city subreddits don't allow promotion at all, so we check every community's rules before we post."}</p>
             </div>
             <div>
               <h3 className="gx-h3" style={{ marginBottom: "14px" }}>{"Industries we work with"}</h3>
@@ -473,7 +566,7 @@ export default function Page() {
                 <li><b>{"D2C and ecommerce"}</b><span>{"Product reviews, “is it worth it?” and recommendations"}</span></li>
                 <li><b>{"Fintech"}</b><span>{"Trust-heavy questions where transparency matters most"}</span></li>
                 <li><b>{"Edtech"}</b><span>{"Students and professionals comparing options"}</span></li>
-                <li><b>{"Health and wellness, including clinics"}</b><span>{"Careful, compliant participation in sensitive topics"}</span></li>
+                <li><b>{"Health and wellness, including clinics"}</b><span>{"Careful participation in sensitive topics, with your own expert approving anything medical."}</span></li>
                 <li><b>{"Gaming and consumer tech"}</b><span>{"Communities with strong opinions and loyal fans"}</span></li>
                 <li><b>{"B2B services"}</b><span>{"Founders and teams asking for vendor advice"}</span></li>
                 <li><b>{"Real estate"}</b><span>{"Local neighbourhood and buyer questions"}</span></li>
@@ -497,6 +590,7 @@ export default function Page() {
               <div><span className="gx-why-n" aria-hidden="true">{"04"}</span><h3 className="gx-h3">{"Connected to search"}</h3><p className="gx-p-sm">{"Reddit work linked with "}<a href="/services/seo-aeo-services">{"SEO & AEO"}</a>{", "}<a href="/services/content-writing">{"content"}</a>{" and "}<a href="/services/google-business-profile">{"local visibility"}</a>{"."}</p></div>
               <div><span className="gx-why-n" aria-hidden="true">{"05"}</span><h3 className="gx-h3">{"Honest reporting"}</h3><p className="gx-p-sm">{"We report what we can measure, and say so when we can’t."}</p></div>
             </div>
+            <p className="gx-disclaimer">{"You work directly with our founder, Nagarjun, on strategy and every key message."}</p>
             <p className="gx-disclaimer">{"Effix Labs is an independent agency, not affiliated with or endorsed by Reddit, Inc."}</p>
           </div>
         </section>
@@ -506,40 +600,76 @@ export default function Page() {
           tinted
           titlePlain="Transparent "
           titleEm="pricing"
-          lead="Start lean and scale only when the communities and conversations justify it."
+          lead="Start small, and scale only when the communities and conversations justify it."
           tiers={[
             {
-              badge: "Starter Scope",
-              name: "Reddit Visibility Starter",
-              price: "₹9,999",
-              unit: "/ month · starting",
-              summary: "Best for brands starting with subreddit research, monitoring and initial disclosed participation.",
+              badge: "Starter",
+              name: "Reddit Starter",
+              price: "$399 / ₹14,999",
+              unit: "/ month",
+              summary: "US: $399/month | India: ₹14,999/month",
               items: [
-                "Brand mention audit & target subreddit mapping",
-                "Disclosed brand account setup & compliance rules",
-                "Focused monthly thread replies & monitoring",
-                "Monthly visibility & referral summary",
+                "Brand mention audit and 3-5 target subreddits",
+                "Disclosed brand account setup and rules check",
+                "Up to 20 helpful comments and 2 native posts a month",
+                "Monthly report: mentions, sentiment, referral traffic and AI citations",
               ],
-              ctaText: "Start with a Reddit Review →",
+              ctaText: "Start with Starter →",
             },
             {
-              badge: "Full Monthly",
-              name: "Custom Monthly Retainer",
-              price: "Custom",
-              unit: "based on scope",
-              summary: "Full monthly packages vary based on your target communities, engagement volume and goals.",
+              badge: "Growth",
+              name: "Reddit Growth",
+              price: "$799 / ₹29,999",
+              unit: "/ month",
+              summary: "US: $799/month | India: ₹29,999/month",
               items: [
-                "Multi-subreddit organic participation & AMAs",
-                "Branded subreddit setup & moderation",
-                "Reddit Ads strategy & campaign management",
-                "AI search citation & sentiment tracking",
+                "Everything in Starter",
+                "Up to 10 target subreddits",
+                "Up to 40 helpful comments and 4 native posts a month",
+                "Ongoing brand and competitor monitoring, with fast responses to critical threads",
+                "Monthly report and strategy review call",
               ],
-              ctaText: "Request a Custom Scope →",
+              ctaText: "Start with Growth →",
               highlight: true,
             },
+            {
+              badge: "Custom",
+              name: "Custom",
+              price: "Custom",
+              unit: "quote",
+              summary: "Quote after a free Reddit review",
+              items: [
+                "AMAs and launches",
+                "Branded subreddit setup and moderation",
+                "Reddit Ads strategy and management (ad spend billed separately)",
+                "Larger multi-subreddit programmes",
+              ],
+              ctaText: "Request a Custom Scope →",
+            },
+            {
+              badge: "Add-on",
+              name: "Extra 10 comments",
+              price: "$79 / ₹2,999",
+              unit: "once per month",
+              summary: "US: $79 | India: ₹2,999. Available once per month on any plan, to keep your account safe.",
+              items: [],
+              ctaText: "Ask about this add-on →",
+            },
           ]}
-          footnote="All work uses disclosed accounts owned by your brand. Full monthly pricing is scoped after an initial Reddit review."
+          footnote="US clients pay securely by PayPal."
         />
+
+        {/* ================= PRICING DISCLAIMER ================= */}
+        <section className="gx-section" id="pricing-disclaimer" style={{ paddingTop: "48px", paddingBottom: "48px" }}>
+          <div className="gx-wrap">
+            <div className="gx-note" style={{ marginTop: 0 }}>
+              <p className="gx-p-sm" style={{ marginBottom: "10px" }}>
+                <strong>{"Please note:"}</strong>{" Reddit and each subreddit's moderators decide what stays up. Too many comments, or posts that feel promotional, can get content removed or accounts banned, on any plan. That's why we cap comments each month and never trade quality for volume. We follow Reddit's rules and every community's rules, and we do everything we can to keep your account safe, but no one can guarantee that Reddit or a moderator won't remove a post or restrict an account."}
+              </p>
+              <p className="gx-p-sm">{"All work uses disclosed accounts owned by your brand."}</p>
+            </div>
+          </div>
+        </section>
 
         {/* ================= REDDIT MARKETING GUIDES ================= */}
         <section className="gx-section" id="guides" style={{ paddingBottom: 0 }}>
@@ -598,15 +728,21 @@ export default function Page() {
                 </div>
                 {" "}
                 <h2 className="cta-title">
-                  {" Find Your Brand’s Place "}
+                  {" Find your brand's place "}
                   <em>
-                    {"on Reddit."}
+                    {"on Reddit"}
                   </em>
                   {" "}
                 </h2>
                 {" "}
                 <p className="cta-desc">
-                  {" Tell us about your brand and goals. We’ll get back to you within one business day to talk through where you’re mentioned, which communities matter, and where to start. "}
+                  {" Tell us about your brand, your market (US or India) and your goals. We'll reply within one business day with where you're mentioned, which communities matter, and where to start. "}
+                </p>
+                {" "}
+                <p className="cta-desc">
+                  {" Prefer email? Write to us at "}
+                  <a href="mailto:hello@effixlabs.in">{"hello@effixlabs.in"}</a>
+                  {" with your brand, your market (US or India) and what you need. "}
                 </p>
                 {" "}
                 <div className="gx-cta-facts">
