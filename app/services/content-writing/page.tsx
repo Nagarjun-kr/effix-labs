@@ -228,7 +228,7 @@ export default function Page() {
               <div className="cw-b-copy">
                 <span className="cw-b-kicker">{"Content writing"}</span>
                 <p className="cw-b-title"><span className="cw-b-light">{"Words that get found."}</span><br /><strong>{"WRITTEN TO CONVERT."}</strong></p>
-                <p className="cw-b-sub"><b>{"Researched, written and edited by people."}</b>{" Built around what your customers search for, and what they need to hear before they buy."}</p>
+                <p className="cw-b-sub"><b>{"Researched, planned and edited by our team."}</b>{" Built around what your customers search for, and what they need to hear before they buy."}</p>
                 <a href="#process" className="cw-b-btn">{"See how we write"}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"></path></svg></a>
               </div>
               <div className="cw-b-scene" aria-hidden="true">
@@ -309,7 +309,7 @@ export default function Page() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/services/search-console-december-core-update.webp"
-                alt="Google Search Console queries for the Effix Labs blog on the Google December 2026 core update, ranking at average positions 5.2 to 10.8"
+                alt="Google Search Console queries for the Effix Labs blog on the Google December 2026 core update, ranking at average positions 4.6 to 10.8"
                 width={2000}
                 height={852}
                 loading="lazy"

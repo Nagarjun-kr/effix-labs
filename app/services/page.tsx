@@ -55,7 +55,7 @@ const SERVICES = [
     href: "/services/content-writing",
     title: "Content Writing",
     price: "₹7,999 / month for 4 blogs (Starter)",
-    text: "Helpful articles and pages written by experienced writers and fact-checked before delivery.",
+    text: "SEO blogs and pages planned, edited and fact-checked by our team, with AI used only as a drafting helper.",
     icon: "pen" as const,
   },
   {

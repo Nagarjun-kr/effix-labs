@@ -7,7 +7,7 @@ import "@/components/legal.css";
 
 const TITLE = "Privacy Policy | Effix Labs";
 const DESC = "How Effix Labs collects, uses and protects the information you share through our website, enquiry forms and free visibility and SEO audit tools.";
-const UPDATED = "22 November 2026";
+const UPDATED = "24 December 2026";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -64,7 +64,7 @@ export default function PrivacyPage() {
             <h3>When you fill in a form</h3>
             <p>Our contact and enquiry forms ask for your name, email address, company name and, optionally, your phone number, company website, message, the services you are interested in and how you heard about us. We receive exactly what you type.</p>
             <h3>When you use our free tools</h3>
-            <p>The visibility audit (Effix Discover) and the SEO audit tool ask for a website address. We use it to look up public information about that website: public search results, its public pages and its speed scores. We do not ask for your name or email to use the tools.</p>
+            <p>The visibility audit (Effix Discover) and the SEO audit tool ask for a website address. We use it to look up public information about that website: public search results, its public pages and its speed scores. Your first Effix Discover audit needs no name, email or login. To run more audits, we ask for your first name, last name, email and the website to audit, and optionally your phone number and company name. These details go to the Effix Labs team so we can reply and follow up. We don&apos;t sell them or use them for advertising.</p>
             <h3>Technical information</h3>
             <p>Like any website, our servers receive your IP address and basic browser information when you load a page or use a tool. We use the IP address briefly to stop abuse (for example, limiting how many audits can be run in a minute). We do not use it to identify you.</p>
 
@@ -92,7 +92,7 @@ export default function PrivacyPage() {
             <p>The public website does not use advertising or analytics cookies. When you start an audit from the homepage, your browser keeps the website address you typed in temporary session storage so the results page can open it; it is cleared when you close the tab. If we add analytics in the future, we will update this policy first.</p>
 
             <h2 id="keep">How long we keep it</h2>
-            <p>We keep enquiry emails for as long as we need them to talk with you and to keep a record of our work together. You can ask us to delete them at any time. Audit requests are processed when you run them; we do not build a profile of you from them.</p>
+            <p>We keep enquiry emails for as long as we need them to talk with you and to keep a record of our work together. You can ask us to delete them at any time. Audit requests are processed when you run them; we do not build a profile of you from them. Details from the audit unlock form are kept for as long as needed to follow up with you, and you can ask us to delete them at any time.</p>
 
             <h2 id="rights">Your choices and rights</h2>
             <p>You can ask us to show you the information we hold about you, correct it or delete it, and you can withdraw your consent to us contacting you at any time. These rights are recognised under India&rsquo;s Digital Personal Data Protection Act, 2023. To make a request, email <a href="mailto:hello@effixlabs.in">hello@effixlabs.in</a> and we will respond as soon as we can.</p>
