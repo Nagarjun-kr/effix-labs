@@ -64,19 +64,19 @@ DA, PA and spam score are approximate Moz figures from public lists. They shift 
 
 ### 1. [Medium](https://medium.com/)
 
-Free account and a big reading audience. Links are nofollow, so use it for reach and brand mentions, not ranking.
+[Medium](https://medium.com/) gives you a free account and instant access to a large built-in reader network. Every outbound link inside a Medium post automatically carries a `nofollow` tag, so treat it strictly as a distribution and brand-mention channel rather than a direct ranking boost. It also supports canonical URLs under your story settings, making it safe to syndicate your best guides once Google indexes your original page.
 
 ### 2. [Tumblr](https://www.tumblr.com/)
 
-Free microblogging for short text posts. Reports on its link tags disagree, so test before you count on it.
+[Tumblr](https://www.tumblr.com/) is a free microblogging platform suited for short visual posts, infographics, and quick commentary. Link attributes vary depending on where the link sits (standard post body vs. reblogs or older themes), so inspect your live post before counting on link equity. Use it to share visual takeaways or short summaries that link back to your full article.
 
 ### 3. [LiveJournal](https://www.livejournal.com/)
 
-Free journal-style blogging with active communities. Free accounts show ads. Good for story-style posts.
+[LiveJournal](https://www.livejournal.com/) is a free journal-style blogging platform with long-running topic communities. Free accounts display ads, and outbound link tags can vary across post types and account tiers, so run the two-minute inspection test on your published entry. It works best for narrative case studies or behind-the-scenes founder updates rather than stiff corporate copy.
 
 ### 4. [Blogger](https://www.blogger.com/)
 
-Google’s free blog tool, quick to set up. Body links are often reported as dofollow, so it makes a handy second home for original posts.
+[Blogger](https://www.blogger.com/) is Google's free blogging tool, letting you launch a site on a `blogspot.com` subdomain in minutes. Outbound links inside the main post body are clean (`dofollow`) by default, making it one of the few free platforms where links pass standard signals. Avoid spinning up thin throwaway blogs; publish genuine, standalone guides if you use it.
 
 ### 5. [Substack](https://substack.com/)
 
@@ -96,11 +96,11 @@ Any [LinkedIn](https://www.linkedin.com/) member can publish long-form articles 
 
 ### 9. [DEV](https://dev.to/)
 
-Free community for tech and developer topics. It supports canonical URLs for reposts, so your original stays the main version.
+[DEV](https://dev.to/) is a free, high-trust community for developers, technical marketers, and SaaS builders. It includes a dedicated `canonical_url` field in the post editor, so you can safely cross-post technical SEO, web performance, or automation tutorials without competing with your own site. Links in profile bios and article bodies give strong referral visibility among technical readers.
 
 ### 10. [Zupyak](https://www.zupyak.com/)
 
-Free community publishing with a B2B lean. Sign up with email or Google. Good for company news and how-to posts.
+[Zupyak](https://www.zupyak.com/) is a free community publishing platform geared toward B2B topics, startups, and how-to guides. You can sign up quickly with an email or Google account and publish articles without waiting in a multi-week editorial queue. Check your live link attributes after publishing, and stick to helpful educational posts rather than promotional press releases.
 
 ## Bonus Sites for More Reach and AI Visibility
 
