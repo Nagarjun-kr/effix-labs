@@ -317,6 +317,30 @@ export default function Page() {
                 style={{ display: "block", width: "100%", height: "auto" }}
               />
             </div>
+            <div className="gx-table-wrap" style={{ marginTop: "20px" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/services/search-console-performance-overview.webp"
+                alt="Google Search Console performance overview for effixlabs.in over the last 3 months."
+                width={2000}
+                height={1053}
+                loading="lazy"
+                decoding="async"
+                style={{ display: "block", width: "100%", height: "auto" }}
+              />
+            </div>
+            <div className="gx-table-wrap" style={{ marginTop: "20px" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/services/search-console-top-pages.webp"
+                alt="Google Search Console showing Effix Labs' top pages with their clicks, impressions and average Google positions."
+                width={2000}
+                height={604}
+                loading="lazy"
+                decoding="async"
+                style={{ display: "block", width: "100%", height: "auto" }}
+              />
+            </div>
             <p className="gx-source">{"These results are on our own site. Your results depend on your website, your competition and your topic, so we never promise a fixed position. What we do promise is the same process, and real numbers every month."}</p>
           </div>
         </section>
