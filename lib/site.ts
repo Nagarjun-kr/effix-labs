@@ -60,7 +60,7 @@ export function organizationLd(): Json {
     address: clean({ "@type": "PostalAddress", ...ORG.address }),
     areaServed: [
       { "@type": "Country", name: "India" },
-      { "@type": "City", name: "Bengaluru", alternateName: "Bangalore" },
+      { "@type": "Country", name: "United States" },
     ],
     sameAs: ORG.sameAs,
   });

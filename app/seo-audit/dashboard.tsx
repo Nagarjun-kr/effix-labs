@@ -79,10 +79,29 @@ function CheckRow({ check, aiFix }: { check: Check; aiFix?: string }) {
   );
 }
 
+const LLMS_OPTIONAL_TEXT = "No llms.txt file. Optional. Google Search doesn't use llms.txt, and some other AI tools may. Not needed to rank.";
+const SPEED_TIMEOUT_TEXT = "Speed check timed out. Run Google PageSpeed Insights for a full test";
+
+function normalizeCheck(c: Check): Check {
+  if (c.code === "llms-txt" && !c.passed) {
+    return {
+      ...c,
+      passed: true,
+      info: true,
+      impact: 0,
+      title: LLMS_OPTIONAL_TEXT,
+      evidence: LLMS_OPTIONAL_TEXT,
+      fix: "No action needed. Google Search doesn't use llms.txt, and some other AI tools may.",
+    };
+  }
+  return c;
+}
+
 function CheckList({ checks, fixes }: { checks: Check[]; fixes: Record<string, string> }) {
   const order = { high: 0, medium: 1, low: 2 };
-  const failed = checks.filter((c) => !c.passed).sort((a, b) => order[a.severity] - order[b.severity]);
-  const passed = checks.filter((c) => c.passed);
+  const normalized = checks.map(normalizeCheck);
+  const failed = normalized.filter((c) => !c.passed && !c.info && c.code !== "llms-txt").sort((a, b) => order[a.severity] - order[b.severity]);
+  const passed = normalized.filter((c) => c.passed || c.info || c.code === "llms-txt");
   return (
     <div className="sd-card">
       <div className="sd-card-head">
@@ -149,8 +168,8 @@ function SpeedPanel({ url, state, strategy, setStrategy }: { url: string; state:
         <div className="sd-card sd-speed-wait">
           <span className="sd-check-ic sev-medium"><Icon name="alert" size={14} /></span>
           <div>
-            <strong>Speed test unavailable</strong>
-            <p>{state.message} You can run it directly on <a href={psi} target="_blank" rel="noopener noreferrer">Google PageSpeed Insights ↗</a>.</p>
+            <strong>Speed test timed out</strong>
+            <p><a href={psi} target="_blank" rel="noopener noreferrer">{SPEED_TIMEOUT_TEXT} ↗</a></p>
           </div>
         </div>
       )}
@@ -228,13 +247,29 @@ export default function Dashboard({ report, onNewAudit, busy }: { report: AuditR
       if (requested.current.has(s)) return;
       requested.current.add(s);
       setSpeed((x) => ({ ...x, [s]: { status: "loading" } }));
-      fetch(`${API_BASE}/api/seo-audit/speed`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url: report.url, strategy: s }) })
-        .then(async (res) => {
+      const attempt = async (triesLeft: number): Promise<SpeedReport> => {
+        try {
+          const res = await fetch(`${API_BASE}/api/seo-audit/speed`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url: report.url, strategy: s }) });
           const body = await res.json().catch(() => ({}));
-          if (!res.ok || !body.speed) throw new Error(body.error || "Google couldn't run a speed test on this page.");
-          setSpeed((x) => ({ ...x, [s]: { status: "done", data: body.speed as SpeedReport } }));
-        })
-        .catch((e: unknown) => setSpeed((x) => ({ ...x, [s]: { status: "error", message: e instanceof Error ? e.message : "Speed test failed." } })));
+          if (!res.ok || !body.speed) {
+            if (triesLeft > 0) {
+              await new Promise((r) => window.setTimeout(r, 2_000));
+              return attempt(triesLeft - 1);
+            }
+            throw new Error(SPEED_TIMEOUT_TEXT);
+          }
+          return body.speed as SpeedReport;
+        } catch (err) {
+          if (triesLeft > 0) {
+            await new Promise((r) => window.setTimeout(r, 2_000));
+            return attempt(triesLeft - 1);
+          }
+          throw err instanceof Error ? err : new Error(SPEED_TIMEOUT_TEXT);
+        }
+      };
+      attempt(1)
+        .then((data) => setSpeed((x) => ({ ...x, [s]: { status: "done", data } })))
+        .catch(() => setSpeed((x) => ({ ...x, [s]: { status: "error", message: SPEED_TIMEOUT_TEXT } })));
     },
     [report.url],
   );
@@ -278,16 +313,22 @@ export default function Dashboard({ report, onNewAudit, busy }: { report: AuditR
   };
 
   const mobileSpeed = speed.mobile?.status === "done" ? speed.mobile.data.score : null;
-  const { technical, content, ai } = report.scores;
+  const psiUrl = `https://pagespeed.web.dev/analysis?url=${encodeURIComponent(report.url)}`;
+  const rawLlms = report.checks.find((c) => c.code === "llms-txt");
+  const llmsRefund = rawLlms && !rawLlms.passed ? rawLlms.impact : 0;
+  const technical = report.scores.technical;
+  const content = report.scores.content;
+  const ai = Math.min(100, report.scores.ai + llmsRefund);
+  const allChecks = report.checks.map(normalizeCheck);
   const overall = Math.round(
     mobileSpeed === null ? technical * 0.4 + content * 0.35 + ai * 0.25 : technical * 0.3 + content * 0.3 + ai * 0.2 + mobileSpeed * 0.2,
   );
-  const failed = report.checks.filter((c) => !c.passed);
+  const failed = allChecks.filter((c) => !c.passed && !c.info && c.code !== "llms-txt");
   const counts = { high: 0, medium: 0, low: 0 } as Record<Severity, number>;
   failed.forEach((c) => (counts[c.severity] += 1));
   const order = { high: 0, medium: 1, low: 2 };
   const plan = [...failed].sort((a, b) => order[a.severity] - order[b.severity] || b.impact - a.impact);
-  const byCat = (c: Category) => report.checks.filter((x) => x.category === c);
+  const byCat = (c: Category) => allChecks.filter((x) => x.category === c);
   const p = report.page;
   const okPages = report.pages.filter((x) => x.status && x.status < 400 && !x.error);
   const auditedAt = new Date(report.auditedAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
@@ -373,7 +414,7 @@ export default function Dashboard({ report, onNewAudit, busy }: { report: AuditR
                   <span>{SEV[s]} priority</span>
                 </button>
               ))}
-              <div className="is-pass"><b>{report.checks.length - failed.length}</b><span>Passed</span></div>
+              <div className="is-pass"><b>{allChecks.length - failed.length}</b><span>Passed</span></div>
             </div>
           </div>
           <div className="sd-scores">
@@ -382,15 +423,25 @@ export default function Dashboard({ report, onNewAudit, busy }: { report: AuditR
               ["content", "Content", content],
               ["ai", "AI Visibility", ai],
               ["speed", "Mobile speed", mobileSpeed],
-            ] as const).map(([id, label, score]) => (
-              <button key={id} type="button" className="sd-card sd-score" onClick={() => go(id)}>
-                <Ring score={score} size={72} stroke={7} label={label} />
-                <div>
-                  <span className="sd-label">{label}</span>
-                  <strong>{score === null ? (speed.mobile?.status === "error" ? "Unavailable" : "Testing…") : verdict(score)}</strong>
-                </div>
-              </button>
-            ))}
+            ] as const).map(([id, label, score]) =>
+              id === "speed" && score === null && speed.mobile?.status === "error" ? (
+                <a key={id} className="sd-card sd-score" href={psiUrl} target="_blank" rel="noopener noreferrer">
+                  <Ring score={null} size={72} stroke={7} label={label} />
+                  <div>
+                    <span className="sd-label">{label}</span>
+                    <strong>{SPEED_TIMEOUT_TEXT} ↗</strong>
+                  </div>
+                </a>
+              ) : (
+                <button key={id} type="button" className="sd-card sd-score" onClick={() => go(id)}>
+                  <Ring score={score} size={72} stroke={7} label={label} />
+                  <div>
+                    <span className="sd-label">{label}</span>
+                    <strong>{score === null ? "Testing…" : verdict(score)}</strong>
+                  </div>
+                </button>
+              ),
+            )}
           </div>
           {plan.length > 0 && (
             <div className="sd-card">

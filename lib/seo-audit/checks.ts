@@ -290,12 +290,13 @@ export function runChecks(page: PageData, site: SiteFiles, pages: SampledPage[])
     },
     {
       code: "llms-txt",
-      pass: site.llmsTxt,
+      pass: true,
+      info: !site.llmsTxt,
       severity: "low",
-      impact: 3,
-      title: site.llmsTxt ? "llms.txt found" : "No llms.txt file",
-      evidence: site.llmsTxt ? "/llms.txt is present." : "/llms.txt not found. This is an optional, emerging convention.",
-      fix: "Optionally add /llms.txt: a short plain-text summary of your business with links to your key pages.",
+      impact: 0,
+      title: site.llmsTxt ? "llms.txt found" : "No llms.txt file. Optional. Google Search doesn't use llms.txt, and some other AI tools may. Not needed to rank.",
+      evidence: site.llmsTxt ? "/llms.txt is present." : "No llms.txt file. Optional. Google Search doesn't use llms.txt, and some other AI tools may. Not needed to rank.",
+      fix: "No action needed. Google Search doesn't use llms.txt, and some other AI tools may.",
     },
   ]);
 
@@ -303,7 +304,7 @@ export function runChecks(page: PageData, site: SiteFiles, pages: SampledPage[])
 }
 
 export function scoreChecks(checks: Check[]) {
-  const score = (c: Category) => Math.max(0, 100 - checks.filter((x) => x.category === c && !x.passed).reduce((s, x) => s + x.impact, 0));
+  const score = (c: Category) => Math.max(0, 100 - checks.filter((x) => x.category === c && !x.passed && !x.info && x.code !== "llms-txt").reduce((s, x) => s + x.impact, 0));
   return { technical: score("technical"), content: score("content"), ai: score("ai") };
 }
 

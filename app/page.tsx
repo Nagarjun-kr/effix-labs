@@ -43,6 +43,18 @@ function Brand({ name, size = 14 }: { name: string; size?: number }) {
 
 const HOME_FAQS: FaqItem[] = [
   {
+    "q": "What is a brand visibility audit?",
+    "a": [
+      "A brand visibility audit checks where your business appears when people search for it, and what they find there. Instead of eight separate searches, Effix Discover checks eight platforms through Google in one go, gives you a brand presence score, and shows which accounts are yours, which only mention you, and what to fix first."
+    ]
+  },
+  {
+    "q": "What do Official, Likely yours and Possible match mean?",
+    "a": [
+      "Official means your website links to that account. Likely yours means the account uses the same handle as your other profiles but isn't linked yet. Possible match means it uses your name, but nothing confirms it's yours. Mentions only means people talk about your brand there, but no account was found."
+    ]
+  },
+  {
     "q": "What does the free audit check?",
     "a": [
       "It reads your website, finds your brand name and the social profiles you link to, then shows live Google results for your brand on YouTube, Instagram, Facebook, LinkedIn, X, Reddit, Quora and Threads. ",
@@ -56,7 +68,7 @@ const HOME_FAQS: FaqItem[] = [
   {
     "q": "Do I need to log in or pay?",
     "a": [
-      "No. The visibility audit is free and needs no login or signup. Enter your website address and it shows live Google results for your brand on eight platforms: YouTube, Instagram, Facebook, LinkedIn, X, Reddit, Quora and Threads. If you want help acting on what it finds, you can talk to us about our services."
+      "No. Your first audit is free and needs no login or signup. To run more audits, you share your name, email and website once, and that unlocks unlimited free audits. There's never a charge for the audit."
     ]
   },
   {
@@ -74,7 +86,12 @@ const HOME_FAQS: FaqItem[] = [
   {
     "q": "What happens to the website I enter?",
     "a": [
-      "We read that one public page to find your brand name and the profiles it links to. Nothing is saved, and you don’t need an account."
+      "We read that one public page to find your brand name and the profiles it links to. For your first audit, nothing is saved and you don't need an account. If you unlock more audits, the details you share go to the Effix Labs team so we can follow up, as described in our ",
+      {
+        "text": "Privacy Policy",
+        "href": "/privacy"
+      },
+      "."
     ]
   },
   {
@@ -105,7 +122,7 @@ const HOME_FAQS: FaqItem[] = [
     "a": [
       "Through clearly identified accounts, with client relationships disclosed and each community’s rules followed. We focus on useful, relevant answers and never use undisclosed promotion. See our ",
       {
-        "text": "Reddit marketing services in India",
+        "text": "Reddit marketing services",
         "href": "/services/reddit-marketing"
       },
       " approach."
@@ -114,7 +131,7 @@ const HOME_FAQS: FaqItem[] = [
   {
     "q": "Who writes your content?",
     "a": [
-      "People do. Experienced writers research, write and edit every piece, and an editor fact-checks it before delivery. We may use tools to help with research, and we cite reliable sources for factual claims. See our ",
+      "We plan every piece ourselves: the keyword research, the brief and the angle. AI may help with drafting, then our team edits, fact-checks and adds real experience before delivery. You never get raw AI output. See our ",
       {
         "text": "content writing services",
         "href": "/services/content-writing"
@@ -125,13 +142,13 @@ const HOME_FAQS: FaqItem[] = [
   {
     "q": "Do you work with businesses in India and abroad?",
     "a": [
-      "Yes. We work with businesses across India, including Bengaluru, and with businesses abroad. Our services cover SEO & AEO, Google Business Profile optimisation, Reddit marketing, content writing, and website design and development, and every project starts with evidence of where your brand shows up today."
+      "Yes. We work with businesses across India and in the United States. Our services cover SEO & AEO, Google Business Profile optimisation, Reddit marketing, content writing, and website design and development, and every project starts with evidence of where your brand shows up today."
     ]
   },
   {
     "q": "How much do Effix Labs services cost?",
     "a": [
-      "Monthly retainers start at ₹7,999/month for Google Business Profile optimisation and ₹7,999/month for content writing (Starter, 4 blogs). Reddit marketing starts at ₹14,999/month (India) or $399/month (US). SEO starts at ₹14,999/month (India) or $499/month (US). SEO with AEO starts at ₹19,999/month (India) or $699/month (US). Websites start at ₹14,999 one-time (India) or $399 (US). See our ",
+      "Google Business Profile optimisation and content writing start at ₹7,999 a month. Reddit marketing starts at ₹14,999 a month ($399 in the US). SEO starts at ₹14,999 a month ($499), and SEO with AEO at ₹19,999 a month ($699). Websites start at ₹14,999 one-time ($399). See our ",
       {
         "text": "services overview",
         "href": "/services"
@@ -372,7 +389,7 @@ export default function Page() {
               <div className="search-guarantee-row">
                 {" "}
                 <span>
-                  {"First audit free · No login required. Checks your brand on eight platforms through Google."}
+                  {"First audit free, no login. For more audits, just share your name and email. Checks your brand on eight platforms through Google."}
                 </span>
                 {" "}
                 <span className="hero-talk">
@@ -419,6 +436,68 @@ export default function Page() {
           {" "}
           <div className="window-bottom-transition-fade" aria-hidden="true"></div>
           {" "}
+        </section>
+        {" "}
+        {" "}
+        <section className="section-padding q3-section" id="audit-shows">
+          <div className="container">
+            <div className="q3-head">
+              <span className="dq-eyebrow">{"Effix Discover"}</span>
+              <h2 className="section-heading-editorial">
+                {"What your free brand visibility audit "}<em className="q3-em">{"shows"}</em>
+              </h2>
+              <p className="section-intro-text">
+                {"Checking your brand on every platform usually means eight separate Google searches, then working out which accounts are really yours. Effix Discover does it in one go. Enter your website and it searches Google for your brand on YouTube, Instagram, Facebook, LinkedIn, X, Reddit, Quora and Threads, then gives you a brand presence score and one clear report in about a minute."}
+              </p>
+            </div>
+            <div className="q3-grid">
+              <article className="q3-card">
+                <div className="q3-card-top"><span className="q3-num">{"01"}</span><span className="q3-tag">{"Score"}</span></div>
+                <h3 className="q3-q">{"Brand presence score"}</h3>
+                <p className="q3-a">{"A score out of 8 showing how many platforms have an account using your name, and how many are confirmed."}</p>
+              </article>
+              <article className="q3-card">
+                <div className="q3-card-top"><span className="q3-num">{"02"}</span><span className="q3-tag">{"Status"}</span></div>
+                <h3 className="q3-q">{"A status for every platform"}</h3>
+                <p className="q3-a">{"Each platform is marked Official, Likely yours, Possible match, Mentions only or Not found, so you can see at a glance what's really yours."}</p>
+              </article>
+              <article className="q3-card">
+                <div className="q3-card-top"><span className="q3-num">{"03"}</span><span className="q3-tag">{"Profiles"}</span></div>
+                <h3 className="q3-q">{"Linked profiles"}</h3>
+                <p className="q3-a">{"Which social profiles your website links to, and which accounts use your handle but aren't linked yet."}</p>
+              </article>
+              <article className="q3-card">
+                <div className="q3-card-top"><span className="q3-num">{"04"}</span><span className="q3-tag">{"Priorities"}</span></div>
+                <h3 className="q3-q">{"Top opportunities"}</h3>
+                <p className="q3-a">{"Clear fixes ranked by priority, such as linking a missing profile or checking another account that uses your name."}</p>
+              </article>
+              <article className="q3-card">
+                <div className="q3-card-top"><span className="q3-num">{"05"}</span><span className="q3-tag">{"Evidence"}</span></div>
+                <h3 className="q3-q">{"The evidence"}</h3>
+                <p className="q3-a">{"The actual Google results behind every finding, so you can open and check each one yourself."}</p>
+              </article>
+            </div>
+            <div className="q3-foot">
+              <p>{"First audit free with no login. Unlock unlimited audits with your name and email. Built in-house by Effix Labs."}</p>
+              <a href="#audit" className="q3-cta">{"Run a Visibility Audit"} <span aria-hidden="true">{"→"}</span></a>
+            </div>
+            <figure style={{ margin: "32px 0 0" }}>
+              <div style={{ borderRadius: "28px", overflow: "hidden", background: "#fff", border: "1px solid #ececec", boxShadow: "0 1px 2px rgba(21, 21, 21, 0.03), 0 30px 60px -48px rgba(21, 21, 21, 0.35)" }}>
+                <img
+                  src="/images/effix-discover-report-sample.webp"
+                  alt="Effix Discover brand visibility report for effixlabs.in showing a brand presence score of 4 out of 8, 40 Google search results, 4 linked profiles and 6 opportunities"
+                  width={2000}
+                  height={1134}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ display: "block", width: "100%", height: "auto" }}
+                />
+              </div>
+              <figcaption style={{ marginTop: "12px", textAlign: "center", fontSize: "13.5px", color: "#6b6b6b" }}>
+                {"Sample report for our own brand, Effix Labs. Your results depend on what Google shows for your brand."}
+              </figcaption>
+            </figure>
+          </div>
         </section>
         {" "}
         {" "}

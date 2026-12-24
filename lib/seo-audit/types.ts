@@ -9,6 +9,7 @@ export type Check = {
   code: string;
   category: Category;
   passed: boolean;
+  info?: boolean; // optional informational note; never lowers scores or enters the action plan
   severity: Severity;
   title: string; // what we checked, phrased as the problem when failed
   evidence: string; // what we actually found
