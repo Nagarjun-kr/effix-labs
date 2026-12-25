@@ -13,13 +13,13 @@ import "./sa.css";
 
 export const metadata: Metadata = {
   "title": "SEO & AEO Services for US & Indian Businesses | Effix Labs",
-  "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page, earned link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
+  "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page SEO, link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/seo-aeo-services"
   },
   "openGraph": {
     "title": "SEO & AEO Services for US & Indian Businesses | Effix Labs",
-    "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page, earned link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
+    "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page SEO, link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
     "url": "https://effixlabs.in/services/seo-aeo-services",
     "type": "website",
     "images": [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "SEO & AEO Services for US & Indian Businesses | Effix Labs",
-    "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page, earned link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
+    "description": "Rank higher on Google and get cited in AI answers. Technical SEO, on-page SEO, link building and AEO for US and Indian businesses. From $499 or ₹14,999 a month.",
     "images": [
       "https://effixlabs.in/images/services/service-03-seo-aeo.jpg"
     ]
