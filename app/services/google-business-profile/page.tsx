@@ -14,14 +14,14 @@ import "./gb-banner.css";
 import "./gb-process.css";
 
 export const metadata: Metadata = {
-  "title": "Google My Business (GMB) Optimisation Services in India | Effix Labs",
-  "description": "Google My Business (GMB) optimisation and management in India. Rank higher on Google Maps with genuine reviews, regular posts and honest reporting. From ₹7,999/month.",
+  "title": "Google My Business (GMB) Optimisation in India | Effix Labs",
+  "description": "Google My Business (GMB) optimisation in India. Get found on Google Maps with genuine reviews, regular posts and honest reports. From ₹7,999/month.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/google-business-profile"
   },
   "openGraph": {
-    "title": "Google My Business (GMB) Optimisation Services in India | Effix Labs",
-    "description": "Google My Business (GMB) optimisation and management in India. Rank higher on Google Maps with genuine reviews, regular posts and honest reporting. From ₹7,999/month.",
+    "title": "Google My Business (GMB) Optimisation in India | Effix Labs",
+    "description": "Google My Business (GMB) optimisation in India. Get found on Google Maps with genuine reviews, regular posts and honest reports. From ₹7,999/month.",
     "url": "https://effixlabs.in/services/google-business-profile",
     "type": "website",
     "images": [
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Google My Business (GMB) Optimisation Services in India | Effix Labs",
-    "description": "Google My Business (GMB) optimisation and management in India. Rank higher on Google Maps with genuine reviews, regular posts and honest reporting. From ₹7,999/month.",
+    "title": "Google My Business (GMB) Optimisation in India | Effix Labs",
+    "description": "Google My Business (GMB) optimisation in India. Get found on Google Maps with genuine reviews, regular posts and honest reports. From ₹7,999/month.",
     "images": [
       "https://effixlabs.in/images/services/service-01-gbp.jpg"
     ]

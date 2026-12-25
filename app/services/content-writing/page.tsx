@@ -14,13 +14,13 @@ import "./cw-flow.css";
 
 export const metadata: Metadata = {
   "title": "SEO & AEO Content Writing Services | Effix Labs",
-  "description": "Articles that answer real customer questions, written by experienced writers and fact-checked. Built to rank on Google and earn citations in AI answers.",
+  "description": "Content writing services in India for blogs and web pages. Planned, edited and fact-checked by our team, with AI as a drafting helper. Talk to us today",
   "alternates": {
     "canonical": "https://effixlabs.in/services/content-writing"
   },
   "openGraph": {
     "title": "SEO & AEO Content Writing Services | Effix Labs",
-    "description": "Articles that answer real customer questions, written by experienced writers and fact-checked. Built to rank on Google and earn citations in AI answers.",
+    "description": "Content writing services in India for blogs and web pages. Planned, edited and fact-checked by our team, with AI as a drafting helper. Talk to us today",
     "url": "https://effixlabs.in/services/content-writing",
     "type": "website",
     "images": [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "SEO & AEO Content Writing Services | Effix Labs",
-    "description": "Articles that answer real customer questions, written by experienced writers and fact-checked. Built to rank on Google and earn citations in AI answers.",
+    "description": "Content writing services in India for blogs and web pages. Planned, edited and fact-checked by our team, with AI as a drafting helper. Talk to us today",
     "images": [
       "https://effixlabs.in/images/services/service-04-content-writing.jpg"
     ]

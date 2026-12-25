@@ -12,13 +12,13 @@ import "../reddit-marketing/rm.css";
 import "./wd.css";
 
 export const metadata: Metadata = {
-  "title": "Website Design & Development for US & Indian Businesses | Effix Labs",
+  "title": "Website Design & Development for US & India | Effix Labs",
   "description": "Fast, mobile-friendly, SEO-ready websites for US and Indian businesses. Our own site scores 96 on mobile in Google PageSpeed. From $399 or ₹14,999.",
   "alternates": {
     "canonical": "https://effixlabs.in/services/website-design-development"
   },
   "openGraph": {
-    "title": "Website Design & Development for US & Indian Businesses | Effix Labs",
+    "title": "Website Design & Development for US & India | Effix Labs",
     "description": "Fast, mobile-friendly, SEO-ready websites for US and Indian businesses. Our own site scores 96 on mobile in Google PageSpeed. From $399 or ₹14,999.",
     "url": "https://effixlabs.in/services/website-design-development",
     "type": "website",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Website Design & Development for US & Indian Businesses | Effix Labs",
+    "title": "Website Design & Development for US & India | Effix Labs",
     "description": "Fast, mobile-friendly, SEO-ready websites for US and Indian businesses. Our own site scores 96 on mobile in Google PageSpeed. From $399 or ₹14,999.",
     "images": [
       "https://effixlabs.in/images/services/service-05-web-dev.jpg"
