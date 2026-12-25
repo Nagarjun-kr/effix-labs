@@ -524,7 +524,7 @@ export default function Page() {
               <span className="gx-label gx-label-dark">{"Why Effix Labs"}</span>
               <h2 className="gx-h2">{"Why choose us as your Google Business Profile "}<em>{"agency"}</em></h2>
             </div>
-            <div className="gx-why">
+            <div className="gx-why gx-why-6">
               <div><span className="gx-why-n" aria-hidden="true">{"01"}</span><h3 className="gx-h3">{"Evidence first"}</h3><p className="gx-p-sm">{"We start with an audit and show you what we found before recommending anything."}</p></div>
               <div><span className="gx-why-n" aria-hidden="true">{"02"}</span><h3 className="gx-h3">{"Guideline-safe"}</h3><p className="gx-p-sm">{"No fake reviews, no keyword-stuffed names, no duplicate listings, nothing that risks suspension."}</p></div>
               <div><span className="gx-why-n" aria-hidden="true">{"03"}</span><h3 className="gx-h3">{"Honest about results"}</h3><p className="gx-p-sm">{"Google controls rankings. We improve what you can control and report what we can measure."}</p></div>
