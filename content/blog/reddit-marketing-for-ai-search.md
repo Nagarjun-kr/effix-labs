@@ -64,7 +64,7 @@ Three facts explain most of it.
 | Website SEO and AEO | Ranking and getting cited from your own pages | Medium | High | Needs steady work |
 | Reddit Ads | Fast reach inside chosen communities | Fast | High on targeting | Paid reach does not build the discussion itself |
 
-Our take: run them together. Google says its AI features rely on the same SEO fundamentals as regular search, so your own site still carries the weight. Reddit adds what your site can't: other people talking about you. Our [SEO & AEO services](/services/seo-aeo-services) cover the site side.
+Our take: run them together. Google says its AI features rely on the same SEO fundamentals as regular search, so your own site still carries the weight. Reddit adds what your site can't: other people talking about you. Our [SEO & AEO services](/services/seo-aeo-services) cover the site side. To understand how AI tools split one question into many searches, read [what query fan-out means](/blog/what-is-query-fan-out).
 
 ## What actually works on Reddit
 

@@ -1,5 +1,6 @@
 // SEO & AEO Services — service page (shares the GBP/Reddit design system).
 import type { Metadata } from "next";
+import Link from "next/link";
 import LegacyScripts from "@/components/LegacyScripts";
 import ServiceFaq, { faqPageLd, type FaqItem } from "@/components/ServiceFaq";
 import ServicePricing from "@/components/ServicePricing";
@@ -355,7 +356,7 @@ export default function Page() {
             <div className="gx-head">
               <span className="gx-label sa-label">{"SEO vs AEO"}</span>
               <h2 className="gx-h2">{"What are SEO & AEO services, "}<em>{"and why you need both"}</em></h2>
-              <p className="gx-lead">{"SEO (search engine optimisation) helps your pages rank in search results. AEO (answer engine optimisation) helps your business become the answer that AI tools and featured snippets quote. Same foundations, different finish line."}</p>
+              <p className="gx-lead">{"SEO (search engine optimisation) helps your pages rank in search results. AEO (answer engine optimisation) helps your business become the answer that AI tools and featured snippets quote. Same foundations, different finish line. Read "}<Link href="/blog/what-is-query-fan-out">{"what query fan-out means"}</Link>{" for AI search."}</p>
             </div>
             <div className="sa-lanes">
               <article className="sa-lane">

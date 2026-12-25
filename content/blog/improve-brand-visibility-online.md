@@ -39,7 +39,7 @@ Search your brand name on Google. Then ask an AI tool about it. What comes back 
 
 ## What changed in 2027
 
-Google says its AI features, like AI Overviews and AI Mode, are rooted in its core Search ranking and quality systems. So good SEO still counts. What changed is how a search runs. Google describes "query fan-out": the model fires off related searches behind a single question. Your brand now has to show up for the question and its close cousins.
+Google says its AI features, like AI Overviews and AI Mode, are rooted in its core Search ranking and quality systems. So good SEO still counts. What changed is how a search runs. Google describes "query fan-out": the model fires off related searches behind a single question. Your brand now has to show up for the question and its close cousins. Read [what query fan-out means](/blog/what-is-query-fan-out) for the full guide.
 
 ## What it means to improve brand visibility online
 
