@@ -4,8 +4,12 @@ import { SITE_URL, SERVICE_SLUGS } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-// lastModified is given only where we know the real date (blog posts and the blog index). Static pages leave it out:
-// stamping every page with the build time on each daily rebuild would teach Google to ignore the field.
+// Use the last meaningful edit to each service, never the daily build time.
+// Update the date when the page content, structured data or relevant links change.
+const serviceUpdates: Partial<Record<(typeof SERVICE_SLUGS)[number], string>> = {
+  "seo-aeo-services": "2026-12-25",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getPosts();
   const postDate = (p: (typeof posts)[number]) => new Date(p.updated ?? p.date);
@@ -13,7 +17,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/services`, changeFrequency: "monthly", priority: 0.9 },
-    ...SERVICE_SLUGS.map((slug) => ({ url: `${SITE_URL}/services/${slug}`, changeFrequency: "monthly" as const, priority: 0.8 })),
+    ...SERVICE_SLUGS.map((slug) => ({
+      url: `${SITE_URL}/services/${slug}`,
+      lastModified: serviceUpdates[slug],
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     { url: `${SITE_URL}/blog`, lastModified: newest, changeFrequency: "weekly", priority: 0.8 },
     ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}`, lastModified: postDate(p), changeFrequency: "monthly" as const, priority: 0.7 })),
     { url: `${SITE_URL}/casestudy/`, changeFrequency: "monthly", priority: 0.7 },
